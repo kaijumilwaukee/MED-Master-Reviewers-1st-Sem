@@ -2,7 +2,7 @@
 
 | Subject | Prelims | Midterms | Finals |
 | --- | --- | --- | --- |
-| PATHO20 | | | |
+| PATHO20 | [Prelims](PATHO20-1S-Prelims.html) | | |
 | PHARM20 | | | |
 | MED20 | | | |
 | SURG20 | | | |
