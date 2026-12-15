@@ -321,7 +321,7 @@ window.__resources = window.__resources || {}; window.FIGURE_ASSETS = {};
 Object.keys(window.__REVIEWER_FIGS).forEach(function(k){ window.__resources["fig:" + k] = window.__REVIEWER_FIGS[k]; window.FIGURE_ASSETS[k] = k; });
 </script>
 <script>
-// GENERATED from dc-runtime/src/*.ts — do not edit. Rebuild with `cd dc-runtime && bun run build`.
+// GENERATED from dc-runtime/src/*.ts — do not edit. Rebuild with cd dc-runtime && bun run build.
 "use strict";
 (() => {
   var __defProp = Object.defineProperty;
@@ -1053,7 +1053,7 @@ Object.keys(window.__REVIEWER_FIGS).forEach(function(k){ window.__resources["fig
         style: hostStyle || { display: "contents" }
       } : null;
       if (!C) {
-        const error = urlBindable ? "x-import `from` cannot contain {{ \u2026 }} \u2014 module URLs are resolved at parse time; use a literal URL" : host.resolveExternalError(url, name);
+        const error = urlBindable ? "x-import from cannot contain {{ \u2026 }} \u2014 module URLs are resolved at parse time; use a literal URL" : host.resolveExternalError(url, name);
         const ph = host.placeholder({
           key: wrapper ? void 0 : key,
           name,
@@ -1225,15 +1225,15 @@ Object.keys(window.__REVIEWER_FIGS).forEach(function(k){ window.__resources["fig
         /** When a construct throws, remember the (class, registry.ver, props)
          *  triple so render-time reconcile doesn't re-attempt it on every parent
          *  re-render. A registry bump (new class, template, external module
-         *  resolving via bumpAll) changes `ver` and breaks the memo so an
+         *  resolving via bumpAll) changes ver and breaks the memo so an
          *  env-dependent constructor can self-heal. */
         __publicField(this, "__failedLogic", null);
         __publicField(this, "__failedUserProps", null);
         __publicField(this, "__failedVer", -1);
         /** Per-instance constructor error — kept here (not on the registry entry)
          *  so one instance's successful construct can't hide a sibling's failure,
-         *  and a construct can never wipe an eval error `updateJs` recorded on
-         *  `r.logicError`. */
+         *  and a construct can never wipe an eval error updateJs recorded on
+         *  r.logicError. */
         __publicField(this, "__ctorError", null);
         __publicField(this, "logic");
         this.__name = props.__name;
@@ -1258,7 +1258,7 @@ Object.keys(window.__REVIEWER_FIGS).forEach(function(k){ window.__resources["fig
           info?.componentStack || ""
         );
       }
-      /** Instantiate the logic class (or the no-op base) and adopt `prevState`
+      /** Instantiate the logic class (or the no-op base) and adopt prevState
        *  over its initial state — used both at mount and on hot-swap. */
       __makeLogic(Logic, prevState) {
         const L = Logic || StreamableLogic;
@@ -1598,7 +1598,7 @@ Object.keys(window.__REVIEWER_FIGS).forEach(function(k){ window.__resources["fig
           Object.keys(mod),
           "window globals:",
           Object.keys(globals),
-          ". The module must `module.exports = {" + name + "}` or set `window." + name + "`."
+          ". The module must `module.exports = {" + name + "} or set window." + name + "`."
         );
       }
       return null;
@@ -2028,7 +2028,7 @@ Object.keys(window.__REVIEWER_FIGS).forEach(function(k){ window.__resources["fig
         const Cls = evalDcLogic(src);
         if (r.jsSeq !== seq) return;
         if (typeof Cls !== "function") {
-          r.logicError = name + ".dc.html: <script data-dc-script> must define `class Component extends DCLogic`";
+          r.logicError = name + ".dc.html: <script data-dc-script> must define class Component extends DCLogic";
         } else {
           r.logicError = null;
           r.Logic = Cls;
@@ -2202,11 +2202,11 @@ Object.keys(window.__REVIEWER_FIGS).forEach(function(k){ window.__resources["fig
       /** Name of the component currently mounted as the page root — DC tools
        *  push their template-stream here when targeting "the open page". */
       __dcRootName: () => rootName,
-      /** Editor bridge — the encoded, `data-dc-tpl`-annotated template source.
+      /** Editor bridge — the encoded, data-dc-tpl-annotated template source.
        *  The host editor parses this into its own template DOM so it can map a
-       *  rendered node (carrying the same `data-dc-tpl`) back to the source
-       *  node that emitted it. Returns the encoded form (`sc-camel-*` attrs,
-       *  `<sc-raw-*>`/`<sc-helmet>` tags); the editor decodes on serialize. */
+       *  rendered node (carrying the same data-dc-tpl) back to the source
+       *  node that emitted it. Returns the encoded form (sc-camel-* attrs,
+       *  `<sc-raw-*>/<sc-helmet>` tags); the editor decodes on serialize. */
       __dcAnnotatedTemplate: (name) => runtime.annotatedTemplate(name),
       /** Editor bridge — the *original* (decoded) template source. */
       __dcTemplateSource: (name) => runtime.templateSource(name),
@@ -2216,7 +2216,7 @@ Object.keys(window.__REVIEWER_FIGS).forEach(function(k){ window.__resources["fig
       },
       __dcRegistry: runtime.registry.entries,
       getDC: (name) => runtime.getDC(name),
-      // `DCLogic` is the documented base class name; `StreamableLogic` is the
+      // DCLogic is the documented base class name; StreamableLogic is the
       // implementation alias kept for any project that already references it.
       DCLogic: runtime.StreamableLogic,
       StreamableLogic: runtime.StreamableLogic
@@ -2265,7 +2265,7 @@ Object.keys(window.__REVIEWER_FIGS).forEach(function(k){ window.__resources["fig
  *                that's an ellipse — set equal width and height for a true
  *                circle.
  *   radius       Corner radius in px for 'rounded'.       (default 12)
- *   mask         Any CSS clip-path value. Overrides `shape` — use this for
+ *   mask         Any CSS clip-path value. Overrides shape — use this for
  *                hexagons, blobs, arbitrary polygons.
  *   fit          Initial framing baseline: cover | contain.   (default 'cover')
  *                cover starts the image filling the frame (overflow cropped);
@@ -3174,7 +3174,7 @@ Object.keys(window.__REVIEWER_FIGS).forEach(function(k){ window.__resources["fig
     }
 
     // Reframing (pan/resize) is available on any filled slot — the user can
-    // always reposition/scale. `fit` only sets the initial baseline (see
+    // always reposition/scale. fit only sets the initial baseline (see
     // _geom): contain starts fully-visible, cover starts frame-filling.
     _reframes() {
       return this.hasAttribute('data-filled');
@@ -3203,7 +3203,7 @@ Object.keys(window.__REVIEWER_FIGS).forEach(function(k){ window.__resources["fig
       }
     }
 
-    // Baseline geometry, shared by clamp/apply/resize. `base` is the scale at
+    // Baseline geometry, shared by clamp/apply/resize. base is the scale at
     // view-scale s=1: cover = fill the frame (overflow on the looser axis),
     // contain = fit fully inside (letterboxed). Zooming a contain image past
     // s where it overflows naturally becomes a crop. Null until the img has
@@ -3305,7 +3305,7 @@ Object.keys(window.__REVIEWER_FIGS).forEach(function(k){ window.__resources["fig
     _render() {
       // Shape / mask. Presets use border-radius so the dashed ring can
       // follow the rounded outline; clip-path is only applied for an
-      // explicit `mask` (the ring is hidden there since a rectangle
+      // explicit mask (the ring is hidden there since a rectangle
       // dashed border chopped by an arbitrary polygon looks broken).
       const mask = this.getAttribute('mask');
       const shape = (this.getAttribute('shape') || 'rounded').toLowerCase();
@@ -3328,7 +3328,7 @@ Object.keys(window.__REVIEWER_FIGS).forEach(function(k){ window.__resources["fig
 
       // Content. The sidecar is also writable by the agent's write_file
       // tool, so its value isn't guaranteed canvas-originated — only accept
-      // data:image/ URLs from it. The `src` attribute is author-controlled
+      // data:image/ URLs from it. The src attribute is author-controlled
       // (Claude wrote it into the HTML) so it passes through unchanged.
       let stored = this.id ? getSlot(this.id) : this._local;
       if (stored && stored.u && !/^data:image\//i.test(stored.u)) stored = null;
@@ -3716,7 +3716,7 @@ window.ACRONYMS = {
   }
 
   // A samplex patch is subject-wide (same array on every module of the subject)
-  // unless it names a module `id`, in which case only that module gets it.
+  // unless it names a module id, in which case only that module gets it.
   function mergeSamplex(p){
     if(!p || !p.code || !p.samplex) return;
     if(window.__sxPractice) window.__sxPractice(p);
@@ -3730,7 +3730,7 @@ window.ACRONYMS = {
 
   // Additive quiz patch: appends items to an existing module's bank without
   // restating the module. Idempotent — every appended item carries the patch
-  // tag in `_p`, and a bank already holding that tag is left alone.
+  // tag in _p, and a bank already holding that tag is left alone.
   function mergeQuiz(p){
     if(!p || !p.code || !p.id || !p.tag) return;
     var list = window.SUBJECTS;
@@ -4000,20 +4000,20 @@ window.SUBJECTS = (window.SUBJECTS || []).filter(function(s){ return s.code === 
         {t:"note", label:"Source note", text:"References listed by the trans: notes from the discussion by Dr. Joed Ticse, Robbins, Cotran, and Kumar (2025) Pathologic Basis of Disease, Chapter 1 (11th ed.), and Batch 2028 notes. Lines the trans marks with the notepad icon carry {OT} and lines marked with the book icon carry {BK}."},
         {t:"figure", slot:"m1-f1", label:"Figure No. 1", caption:"Landmarks in genetics and genomics, ending with the completion of the Human Genome Project (HGP).", describes:"A timeline from 1990 to 2003 along a DNA double helix. Read it left to right: each panel marks a milestone in sequencing, ending at the right edge with the finished human genome sequence in 2003."},
         {t:"prose", text:"The **genome** is the complete set of DNA in an organism, including all of its chromosomes and genes, essentially the full instruction manual for building and running the body. {OT}"},
-        {t:"prose", text:"The **Human Genome Project (HGP)** published a draft of the human genome in `2001` and the complete sequence in `2003`."},
+        {t:"prose", text:"The **Human Genome Project (HGP)** published a draft of the human genome in 2001 and the complete sequence in 2003."},
         {t:"flow", label:"Diagram 1", title:"The Human Genome Project in two milestones", style:"vertical", nodes:[
           {t:"2001: first major milestone", sub:"A draft of the human genome was published"},
           {t:"2003: completion", sub:"The entire human genome sequence was published, marking the official completion of the HGP"}
         ], caption:"Both milestones are {OT} lines in the trans."},
         {t:"list", items:[
-          "The human genome has `3.2 billion` base pairs.",
-          "Of these, only about `~20,000` genes are **protein-coding genes**."
+          "The human genome has 3.2 billion base pairs.",
+          "Of these, only about ~20,000 genes are **protein-coding genes**."
         ]},
         {t:"case", label:"Question", kind:"question", prompt:"Where did the DNA samples for the Human Genome Project come from? {OT}", answer:"About 20 anonymous volunteers gave DNA samples, but the majority of the genome came from just one individual, of mixed ancestry but mostly of European descent. The sex was not revealed to avoid bias."},
         {t:"case", label:"Question", kind:"question", prompt:"Was there racial bias? {OT}", answer:"The reference genome lacked diversity. It did not fully represent African, Asian, Indigenous, or other non-European populations."},
-        {t:"case", label:"Question", kind:"question", prompt:"Do all humans have the same genome? {OT}", answer:"Not exactly, but we share a common blueprint. About `99.9%` of our DNA is identical, and the `0.1%` variation explains our differences."},
+        {t:"case", label:"Question", kind:"question", prompt:"Do all humans have the same genome? {OT}", answer:"Not exactly, but we share a common blueprint. About 99.9% of our DNA is identical, and the 0.1% variation explains our differences."},
         {t:"head", text:"Non-coding DNA: the “architectural planning”"},
-        {t:"prose", text:"Most of the genome does not code for protein. **Non-coding regions** provide the “architectural planning”: they decide when, where and how much the coding genes are used. The trans lists `5` major classes of functional non-protein coding sequences."},
+        {t:"prose", text:"Most of the genome does not code for protein. **Non-coding regions** provide the “architectural planning”: they decide when, where and how much the coding genes are used. The trans lists 5 major classes of functional non-protein coding sequences."},
         {t:"table", title:"Five major classes of functional non-protein coding sequences", head:["Class","What the trans says"], rows:[
           ["**Promoters and enhancers**","Promoters are DNA sequences located near the gene that initiate transcription, while enhancers are distant regulatory elements that boost transcription levels by interacting with promoters {OT}"],
           ["**Binding sites for chromatin factors**","Binding sites for factors that organize or maintain chromatin structures"],
@@ -4024,13 +4024,13 @@ window.SUBJECTS = (window.SUBJECTS || []).filter(function(s){ return s.code === 
         {t:"note", label:"AI suggests", text:"The trans writes “Centrosomes – chromosome tethers”. The structural DNA region that tethers a chromosome is the **centromere** (the trans itself later says centromeres are attachment sites for kinetochores); the centrosome is the cytoplasmic microtubule-organizing center, not a region of DNA."},
         {t:"head", text:"Genetic variations"},
         {t:"prose", text:"The most common forms of DNA variation in the genome are **single nucleotide polymorphisms (SNPs)** and **copy number variations (CNVs)**."},
-        {t:"prose", text:"**Mutations** are variations that are seen in less than `1%` of the population, but they do not necessarily mean disease. A mutation becomes ==pathological only if it brings about a structural or functional defect==."},
+        {t:"prose", text:"**Mutations** are variations that are seen in less than 1% of the population, but they do not necessarily mean disease. A mutation becomes ==pathological only if it brings about a structural or functional defect==."},
         {t:"figure", slot:"m1-f2", label:"Figure No. 2", caption:"SNPs and CNVs side by side: a single changed base versus a changed number of copies of a large DNA segment.", describes:"Top left: four versions of a short DNA stretch that differ at one base (the SNP). Top right: a CNV panel comparing an ancestral haplotype with a gene deletion and a gene duplication (Gene A to Gene A+). Bottom: the size spectrum from single nucleotide changes up to whole-chromosome changes, and how scientists identify SNPs by sequencing and primer extension."},
         {t:"table", head:["Feature","Single nucleotide polymorphisms (SNPs)","Copy number variations (CNVs)"], rows:[
           ["What varies (key)","A **single nucleotide** position","The **number of copies** of large contiguous stretches of DNA"],
-          ["Size","One base","`100 bp` to millions of base pairs"],
+          ["Size","One base","100 bp to millions of base pairs"],
           ["Form","**Biallelic**","**Duplication** or **deletion** of segments {OT}"],
-          ["Where found","Across the genome: exons, introns, intergenic regions, coding regions","`50%` are involved in gene coding sequences"],
+          ["Where found","Across the genome: exons, introns, intergenic regions, coding regions","50% are involved in gene coding sequences"],
           ["Significance","SNPs in non-coding regions influence disease susceptibility; “neutral” variants have no effect on gene function but may be useful markers for some diseases","May be involved in human phenotypic diversity"]
         ], caption:"SNP = one base changed; CNV = copies of a whole segment gained or lost."},
         {t:"figrow", figs:[
@@ -4094,7 +4094,7 @@ window.SUBJECTS = (window.SUBJECTS || []).filter(function(s){ return s.code === 
           ["**Chromatin domains** (light microscopic level)","~~Euchromatin~~: dispersed, transcriptionally active. ~~Heterochromatin~~: densely packed, transcriptionally inactive {BK}"],
           ["**Chromosome structure** (visible during mitosis)","Paired chromatids connected at the **centromere**. Centromeres are attachment sites for kinetochores for accurate chromosome segregation during metaphase. **Telomeres** are repetitive DNA sequences capping chromatid ends. Chromatids are organized into a short “p” arm and a long “q” arm {BK}"],
           ["**Chromatin fiber composition**","Repeating **nucleosomes** (DNA wrapped around histone octamers) linked by DNA linker segments {BK}"],
-          ["**Transcriptional control regions**","**Promoters**: noncoding DNA upstream (on the same strand) of the gene; the site where transcription initiates. **Enhancers**: regulatory DNA elements that act over distances up to `~100 kb`; they loop back to promoters to boost pre-mRNA transcription {BK}"],
+          ["**Transcriptional control regions**","**Promoters**: noncoding DNA upstream (on the same strand) of the gene; the site where transcription initiates. **Enhancers**: regulatory DNA elements that act over distances up to ~100 kb; they loop back to promoters to boost pre-mRNA transcription {BK}"],
           ["**Pre-mRNA to mature mRNA**","Introns are removed (spliced out) and exons remain. Mature mRNA includes the **open reading frame (ORF)**, which encodes the protein, and the **5′ and 3′ UTRs**, noncoding regulatory regions flanking the ORF {BK}"]
         ]},
         {t:"head", text:"Histone organization"},
@@ -4114,8 +4114,8 @@ window.SUBJECTS = (window.SUBJECTS || []).filter(function(s){ return s.code === 
           "**Histone proteins** have an effect on transcription. {OT}",
           "**Genetic consistency, functional diversity**: nearly all cells contain the same DNA, but differentiated cells vary in structure and function due to lineage-specific gene expression. Differences in gene expression are regulated by epigenetic factors (“above genetics”). {BK}",
           "**Chromatin structure and transcription**: only “unwound” chromatin regions are transcriptionally active. Chromatin organization regulates gene transcription independent of DNA sequences (e.g., promoters and enhancers), and variation in chromatin structure helps define cellular identity. {BK}",
-          "**Histones and nucleosomes**: a nucleosome is `147 base pairs (bp)` of DNA wrapped around histone core proteins. Histones are low-molecular-weight, highly conserved proteins, and the structure resembles “beads on a string” (nucleosomes linked by short DNA segments). {BK}",
-          "**DNA packaging efficiency**: naked human DNA is `~1.8 meters` long per cell. By coiling around histones (like thread on spools), DNA is compacted into a nucleus `~7–8 µm` in diameter. {BK}"
+          "**Histones and nucleosomes**: a nucleosome is 147 base pairs (bp) of DNA wrapped around histone core proteins. Histones are low-molecular-weight, highly conserved proteins, and the structure resembles “beads on a string” (nucleosomes linked by short DNA segments). {BK}",
+          "**DNA packaging efficiency**: naked human DNA is ~1.8 meters long per cell. By coiling around histones (like thread on spools), DNA is compacted into a nucleus ~7–8 µm in diameter. {BK}"
         ]},
         {t:"head", text:"Processes involving histones and DNA"},
         {t:"table", head:["Process","Target","Effect"], rows:[
@@ -4128,7 +4128,7 @@ window.SUBJECTS = (window.SUBJECTS || []).filter(function(s){ return s.code === 
         {t:"head", text:"Different RNAs {OT}"},
         {t:"note", label:"Doc's note", text:"Skipped by Doc. These RNAs are not directly part of translation but affect translation. {OT}"},
         {t:"table", title:"Table No. 1 · Classical Types of RNAs {OT}", head:["Type","Key features"], rows:[
-          ["**Micro-RNA (miRNA)**","Composed of `22` nucleotides on average. Modulates the translation of target mRNAs into their corresponding proteins (**posttranscriptional silencing**). `1000` miRNA genes are encoded in the human genome. Each miRNA regulates multiple protein-encoding genes, so it can regulate entire programs of gene expression"],
+          ["**Micro-RNA (miRNA)**","Composed of 22 nucleotides on average. Modulates the translation of target mRNAs into their corresponding proteins (**posttranscriptional silencing**). 1000 miRNA genes are encoded in the human genome. Each miRNA regulates multiple protein-encoding genes, so it can regulate entire programs of gene expression"],
           ["**Small interfering RNAs (siRNA)**","Short RNA sequences that can be introduced experimentally into cells. Synthetic siRNAs may be used to study gene function (knockdown technology in mice)"],
           ["**Long noncoding RNA (lncRNA)**","Longer than micro-RNA (and siRNA). `>200` nucleotides in length. Modulates gene expression in many different ways, for example by binding to regions of chromatin and restricting RNA polymerase access to coding genes"]
         ], caption:"Length order: miRNA shortest, lncRNA longest; siRNA sits in between per the trans."},
@@ -4156,14 +4156,14 @@ window.SUBJECTS = (window.SUBJECTS || []).filter(function(s){ return s.code === 
         {t:"head", text:"Intracellular organelles"},
         {t:"figure", slot:"m1-f8", label:"Figure No. 8", caption:"Basic subcellular constituents of cells: relative volumes of intracellular organelles in a hepatocyte.", describes:"A small table listing each compartment of a hepatocyte with its percent of total cell volume, number per cell and role in the cell. It is typed out below."},
         {t:"table", fromFig:"Figure No. 8", title:"Relative volumes of intracellular organelles (hepatocyte)", head:["Compartment","% total volume","Number per cell","Role in the cell"], rows:[
-          ["Cytosol","`54%`","`1`","Metabolism, transport, protein translation"],
-          ["**Mitochondria**","`22%`","`1700`","Energy generation, apoptosis"],
-          ["Rough ER","`9%`","`1`","Synthesis of membrane and export protein"],
-          ["Smooth ER, Golgi","`6%`","`1`","Protein modification, sorting, catabolism"],
-          ["Nucleus","`6%`","`1`","Cell regulation, proliferation, DNA transcription"],
-          ["Endosomes","`1%`","`200`","Intracellular transport and export"],
-          ["Lysosomes","`1%`","`300`","Cellular catabolism"],
-          ["Peroxisomes","`1%`","`400`","Very-long-chain fatty acid metabolism"]
+          ["Cytosol","54%","1","Metabolism, transport, protein translation"],
+          ["**Mitochondria**","22%","1700","Energy generation, apoptosis"],
+          ["Rough ER","9%","1","Synthesis of membrane and export protein"],
+          ["Smooth ER, Golgi","6%","1","Protein modification, sorting, catabolism"],
+          ["Nucleus","6%","1","Cell regulation, proliferation, DNA transcription"],
+          ["Endosomes","1%","200","Intracellular transport and export"],
+          ["Lysosomes","1%","300","Cellular catabolism"],
+          ["Peroxisomes","1%","400","Very-long-chain fatty acid metabolism"]
         ], caption:"Mitochondria are the most numerous organelle in the hepatocyte."},
         {t:"head", text:"Plasma membrane: protection and nutrient acquisition"},
         {t:"figure", slot:"m1-f9", label:"Figure No. 9", caption:"Plasma membrane organization and asymmetry.", describes:"A: the lipid bilayer, with phosphatidylcholine and sphingomyelin mostly in the outer leaflet, phosphatidylethanolamine and phosphatidylserine mostly in the inner leaflet, phosphatidylinositol and cholesterol in both, glycolipids facing outside, and a lipid raft. B: the proteins carried by the membrane: transmembrane proteins, a GPI-linked protein, a lipid-linked protein, an extracellular protein and a cytosolic protein."},
@@ -4191,7 +4191,7 @@ window.SUBJECTS = (window.SUBJECTS || []).filter(function(s){ return s.code === 
         {t:"head", text:"Cytoskeleton"},
         {t:"prose", text:"The **cytoskeleton** gives the cell shape, maintains polarity, organizes intracellular organelles and lets the cell migrate. There are three major classes: actin microfilaments, intermediate filaments and microtubules."},
         {t:"table", title:"Table No. 3 · Major classes of cytoskeletal proteins", head:["Feature","Actin microfilaments","Intermediate filaments","Microtubules"], rows:[
-          ["Diameter (key)","`5–9 nm`","`10 nm`","`25 nm`"],
+          ["Diameter (key)","5–9 nm","10 nm","25 nm"],
           ["Structure","Globular **G-actin** noncovalently polymerizes into long **F-actin** filaments; new subunits are added or lost at the (+) end","Rope-like fibers found predominantly in polymerized form; large, heterogenous family (e.g., **lamins**, **desmins**, **neurofilaments**, **GFAP**); do not actively reorganize like actin","Noncovalently polymerized dimers of α- and β-**tubulin**"],
           ["Function","Contraction in muscle cells; control of cell shape and movement in non-muscle cells","Impart tensile strength so cells bear mechanical stress; maintain nuclear morphology; structural components of skin and hair","Connecting cables for “molecular motor” proteins that use ATP to move vesicles, organelles and other molecules; form motile cilia or flagella; transportation"]
         ], caption:"Thin, middle, thick: actin, intermediate filaments, microtubules."},
@@ -4326,7 +4326,7 @@ window.SUBJECTS = (window.SUBJECTS || []).filter(function(s){ return s.code === 
         {t:"head", text:"Tyrosine kinase receptors", lvl:2},
         {t:"figure", slot:"m1-f16", label:"Figure No. 16", caption:"Tyrosine kinase receptor mechanism.", describes:"(1) A ligand binds the extracellular ligand-binding domain. (2) Two receptor chains dimerize. (3) Their catalytic kinase domains autophosphorylate. (4) A downstream signaling molecule binds the phosphotyrosine peptides through its SH2 domain. Imatinib mesylate is shown binding the ATP-binding domain."},
         {t:"list", items:[
-          "**Tyrosine kinase receptors** are dimers composed of `2` different molecules but considered as one entity: there are two receptors and a ligand.",
+          "**Tyrosine kinase receptors** are dimers composed of 2 different molecules but considered as one entity: there are two receptors and a ligand.",
           "Compared to a GPCR, the trans says this does not use energy; the two receptors need each other to act, and cause **autophosphorylation** once the ligand binds, since they are considered as one.",
           "They are involved in the development of **cancer**, since they are important in the regulation of the cell cycle."
         ]},
@@ -4364,7 +4364,7 @@ window.SUBJECTS = (window.SUBJECTS || []).filter(function(s){ return s.code === 
         ], caption:"Two basic forms of ECM."},
         {t:"head", text:"Components"},
         {t:"table", head:["Component","Structure","Role"], rows:[
-          ["**Collagen**","`3` separate polypeptide chains configured into a triple helix","See fibrillar versus non-fibrillar below"],
+          ["**Collagen**","3 separate polypeptide chains configured into a triple helix","See fibrillar versus non-fibrillar below"],
           ["Fibrillar collagen","Type I, II, III and V","Comprises a major proportion of connective tissue, and of healing wounds and scars"],
           ["Non-fibrillar collagen","Type IV","Basement membranes; regulates collagen fibril diameters and collagen-collagen interactions; provides anchoring fibrils that maintain structures of stratified squamous epithelium"],
           ["**Elastin**","Central core of elastin with an associated mesh-like network of ~~fibrillin~~ glycoproteins","Ability to elastically recoil and return to baseline structure after physical stress"],
@@ -4416,7 +4416,7 @@ window.SUBJECTS = (window.SUBJECTS || []).filter(function(s){ return s.code === 
           ["Nickname","“The Guardian of the Genome”","Gatekeeper of S phase entry"],
           ["Gene type","Tumor suppressor gene","Tumor suppressor gene"],
           ["How it stops the cycle (key)","Induces **p21**, a CDK inhibitor present in almost every stage, which arrests the cell cycle; a problem with p53 means p21 no longer checks and stops the cycle","**Active (hypophosphorylated)** RB binds ~~E2F~~ transcription factors and blocks S phase entry; p16 inhibits CDK4/6, so RB remains active"],
-          ["Where it acts","`3` checkpoints: G1/S, intra-S phase, G2/M","G1 to S: **inactive (phosphorylated)** RB releases E2F and promotes transcription of S-phase genes; RB is phosphorylated by cyclin D-CDK4/6"]
+          ["Where it acts","3 checkpoints: G1/S, intra-S phase, G2/M","G1 to S: **inactive (phosphorylated)** RB releases E2F and promotes transcription of S-phase genes; RB is phosphorylated by cyclin D-CDK4/6"]
         ], caption:"p53 works through p21; RB works by holding E2F until cyclin D-CDK4/6 phosphorylates it."},
         {t:"flow", label:"Diagram 6", title:"How RB gates the G1 to S transition", nodes:[
           {t:"Active RB", sub:"Hypophosphorylated RB binds E2F; S phase entry blocked"},
@@ -4462,13 +4462,13 @@ window.SUBJECTS = (window.SUBJECTS || []).filter(function(s){ return s.code === 
       title: "VII. Final Review",
       blocks: [
         {t:"key", label:"Must remember", items:[
-          "Human genome: `3.2 billion` base pairs, `~20,000` protein-coding genes, `99.9%` identical between people.",
+          "Human genome: 3.2 billion base pairs, ~20,000 protein-coding genes, 99.9% identical between people.",
           "Epigenetics = heritable change in gene expression **without** a change in DNA sequence: acetylation opens chromatin, DNA methylation silences.",
-          "SNP = one base, biallelic; CNV = copies of a large segment (`100 bp` to millions), e.g., more ~~AMY1~~ copies in high-starch diets.",
+          "SNP = one base, biallelic; CNV = copies of a large segment (100 bp to millions), e.g., more ~~AMY1~~ copies in high-starch diets.",
           "Channels are rapid and follow the gradient; carriers use ATP, go against the gradient and are slow.",
           "Intermediate filaments identify the origin of poorly differentiated tumors; **E-cadherin** is lost in invasive lobular carcinoma. {MK}",
           "Intracellular (steroid) receptors are slow but sustained; surface receptors (GPCR, tyrosine kinase) are rapid.",
-          "p53 induces p21 and acts at `3` checkpoints; active (hypophosphorylated) RB holds E2F until cyclin D-CDK4/6 phosphorylates it.",
+          "p53 induces p21 and acts at 3 checkpoints; active (hypophosphorylated) RB holds E2F until cyclin D-CDK4/6 phosphorylates it.",
           "Totipotent (zygote) is the only stem cell that forms the placenta. {MK}"
         ]}
       ]
@@ -4477,17 +4477,17 @@ window.SUBJECTS = (window.SUBJECTS || []).filter(function(s){ return s.code === 
   summary: [
     "## I. Human Genome",
     "**Genome** → complete set of DNA in an organism, its full instruction manual",
-    "HGP → draft `2001`, completion `2003`",
-    "- `3.2 billion` base pairs, `~20,000` protein-coding genes",
+    "HGP → draft 2001, completion 2003",
+    "- 3.2 billion base pairs, ~20,000 protein-coding genes",
     "- About 20 anonymous volunteers, mostly one individual of mixed, mainly European ancestry",
     "- Reference genome lacked diversity (African, Asian, Indigenous under-represented)",
-    "People share `99.9%` of DNA → the `0.1%` variation explains differences",
-    "Non-coding DNA → `5` classes",
+    "People share 99.9% of DNA → the 0.1% variation explains differences",
+    "Non-coding DNA → 5 classes",
     "- Promoters and enhancers, chromatin factor binding sites, regulatory RNAs, mobile elements (transposons), structural regions (telomeres)",
-    "**Mutation** → variant in less than `1%` of the population, pathological only with a structural or functional defect",
+    "**Mutation** → variant in less than 1% of the population, pathological only with a structural or functional defect",
     "**SNP** → single nucleotide, biallelic, non-coding SNPs affect disease susceptibility",
     "- Some SNPs raise Type 2 Diabetes risk → personalized medicine and targeted screening",
-    "**CNV** → copies of a large segment, `100 bp` to millions, duplication or deletion, `50%` in coding sequences",
+    "**CNV** → copies of a large segment, 100 bp to millions, duplication or deletion, 50% in coding sequences",
     "- More ~~AMY1~~ copies → more amylase, seen in high-starch diets",
     "## II. Epigenetics",
     "**Epigenetics** → heritable gene expression change without altering the DNA sequence",
@@ -4496,19 +4496,19 @@ window.SUBJECTS = (window.SUBJECTS || []).filter(function(s){ return s.code === 
     "Exons → coding, introns → noncoding and spliced out",
     "Euchromatin → dispersed, active, acetylated",
     "Heterochromatin → dense, inactive, methylated",
-    "Nucleosome → `147 bp` of DNA around a histone octamer",
-    "- DNA `~1.8 meters` per cell packed into a nucleus `~7–8 µm`",
-    "Enhancers act up to `~100 kb` away and loop back to promoters",
+    "Nucleosome → 147 bp of DNA around a histone octamer",
+    "- DNA ~1.8 meters per cell packed into a nucleus ~7–8 µm",
+    "Enhancers act up to ~100 kb away and loop back to promoters",
     "Histone acetylation (HAT) → opens chromatin, more transcription, reversed by HDAC",
     "Histone methylation → lysine and arginine, activation or repression",
     "Histone phosphorylation → serine",
     "DNA methylation → regulatory elements, transcriptional silencing",
-    "miRNA → `22` nucleotides, posttranscriptional silencing, `1000` genes",
+    "miRNA → 22 nucleotides, posttranscriptional silencing, 1000 genes",
     "siRNA → synthetic, knockdown studies",
     "lncRNA → `>200` nucleotides",
     "CRISPR-Cas9 → guide RNA plus Cas9 cleavage, repaired by non-homologous end-joining or homologous recombination",
     "## III. Cellular Housekeeping",
-    "Mitochondria → `22%` of hepatocyte volume, `1700` per cell",
+    "Mitochondria → 22% of hepatocyte volume, 1700 per cell",
     "Passive diffusion → nonpolar, hydrophobic (estradiol, Vit D), polar `<75 Da`",
     "Transporters → ions and molecules `<1000 Da`, highly specific",
     "- Channels → rapid, with the gradient, aquaporins",
@@ -4516,9 +4516,9 @@ window.SUBJECTS = (window.SUBJECTS || []).filter(function(s){ return s.code === 
     "Caveolae → potocytosis, caveolin, internalize receptors and integrins",
     "Receptor-mediated endocytosis → clathrin-coated, to the early endosome",
     "Transcytosis → apical to basolateral movement across epithelium",
-    "Actin → `5–9 nm`, G-actin to F-actin, contraction and shape",
-    "Intermediate filaments → `10 nm`, tensile strength, tumor origin",
-    "Microtubules → `25 nm`, tubulin, kinesin anterograde, dynein retrograde",
+    "Actin → 5–9 nm, G-actin to F-actin, contraction and shape",
+    "Intermediate filaments → 10 nm, tensile strength, tumor origin",
+    "Microtubules → 25 nm, tubulin, kinesin anterograde, dynein retrograde",
     "Tight junctions → occludin, claudin, zonulin, polarity",
     "Belt desmosomes → E-cadherin, lost in invasive lobular carcinoma",
     "Hemidesmosomes → integrins, cell to ECM",
@@ -4560,7 +4560,7 @@ window.SUBJECTS = (window.SUBJECTS || []).filter(function(s){ return s.code === 
     "G2/M → cyclin B-CDK1 (MPF)",
     "INK4 (p15, p16, p18, p19) → inhibit CDK4 and CDK6",
     "CIP/KIP (p21, p27, p57) → inhibit all CDKs",
-    "p53 → induces p21, `3` checkpoints, Guardian of the Genome",
+    "p53 → induces p21, 3 checkpoints, Guardian of the Genome",
     "RB → hypophosphorylated binds E2F, phosphorylated releases it",
     "Asymmetric division → one daughter differentiates, one self-renews",
     "Symmetric division → both self-renew, embryogenesis and marrow repopulation",
@@ -4579,35 +4579,35 @@ window.SUBJECTS = (window.SUBJECTS || []).filter(function(s){ return s.code === 
   quiz: [
     {key:"exam", label:"Recall and Understanding", items:[
       {q:"In what year was the entire human genome sequence published, marking completion of the HGP?", lvl:1, opts:["1990","2001","2003","2010"], a:2,
-       r:"The draft came out in `2001` and the complete sequence in `2003`. `1990` is the start of the timeline in Figure No. 1. (Sec. I)"},
-      {q:"About how many protein-coding genes does the human genome contain?", lvl:1, opts:["`~20,000`","`~3,200`","`~200,000`","`~1,000`"], a:0,
-       r:"`3.2 billion` base pairs hold only `~20,000` protein-coding genes; `1000` is the number of miRNA genes. (Sec. I)"},
+       r:"The draft came out in 2001 and the complete sequence in 2003. 1990 is the start of the timeline in Figure No. 1. (Sec. I)"},
+      {q:"About how many protein-coding genes does the human genome contain?", lvl:1, opts:["~20,000","~3,200","~200,000","~1,000"], a:0,
+       r:"3.2 billion base pairs hold only ~20,000 protein-coding genes; 1000 is the number of miRNA genes. (Sec. I)"},
       {q:"Which class of non-coding sequence is also called “jumping genes”?", lvl:1, opts:["Distant enhancer elements","Telomeric repeat regions","Non-coding regulatory RNAs","Mobile genetic elements"], a:3,
        r:"**Mobile genetic elements** (transposons) can move around the genome. Telomeres are structural chromosome ends. (Sec. I)"},
-      {q:"What separates a mutation from a polymorphism in the trans?", lvl:1, opts:["Mutations always cause disease","Mutations are seen in less than `1%`","Mutations involve whole chromosomes","Mutations occur only in introns"], a:1,
-       r:"A **mutation** is a variation seen in less than `1%` of the population and is not necessarily disease-causing. (Sec. I)"},
+      {q:"What separates a mutation from a polymorphism in the trans?", lvl:1, opts:["Mutations always cause disease","Mutations are seen in less than 1%","Mutations involve whole chromosomes","Mutations occur only in introns"], a:1,
+       r:"A **mutation** is a variation seen in less than 1% of the population and is not necessarily disease-causing. (Sec. I)"},
       {q:"A CNV differs from an SNP because a CNV involves:", lvl:2, opts:["One base change at a biallelic site","Histone marks without sequence change","Copies of large contiguous DNA stretches","Spliced-out intronic sequences only"], a:2,
-       r:"A **CNV** is a different number of large contiguous stretches of DNA (`100 bp` to millions); an SNP is a single nucleotide variant. (Sec. I)"},
+       r:"A **CNV** is a different number of large contiguous stretches of DNA (100 bp to millions); an SNP is a single nucleotide variant. (Sec. I)"},
       {q:"Why do populations with high-starch diets tend to carry more AMY1 copies?", lvl:2, opts:["Starch damages DNA and duplicates genes","More copies give more amylase for digestion","AMY1 copies silence other digestive genes","Starch induces epigenetic methylation"], a:1,
        r:"More ~~AMY1~~ copies give more amylase protein, an adaptation to digest starch efficiently (Doc JTT). (Sec. I)"},
       {q:"Epigenetic changes are best defined as heritable changes that:", lvl:1, opts:["Change gene expression, not DNA sequence","Alter the base sequence of the affected gene","Occur only in germ cells","Add or delete large chromosome segments"], a:0,
        r:"**Epigenetics** changes gene expression while the DNA sequence stays the same. Segment gain or loss is a CNV. (Sec. II)"},
       {q:"Which histone change opens chromatin and increases transcription?", lvl:2, opts:["Deacetylation by HDAC","DNA methylation of promoters","Acetylation by HAT","Lysine methylation alone"], a:2,
        r:"**HAT** acetylates lysines and opens chromatin; HDAC reverses it, DNA methylation silences, and lysine methylation can go either way. (Sec. II)"},
-      {q:"How many base pairs of DNA wrap around the histone core of one nucleosome?", lvl:1, opts:["`22 bp`","`200 bp`","`75 bp`","`147 bp`"], a:3,
-       r:"A nucleosome is `147 bp` of DNA around histone core proteins. `22` nucleotides is the miRNA length. (Sec. II) {BK}"},
+      {q:"How many base pairs of DNA wrap around the histone core of one nucleosome?", lvl:1, opts:["22 bp","200 bp","75 bp","147 bp"], a:3,
+       r:"A nucleosome is 147 bp of DNA around histone core proteins. 22 nucleotides is the miRNA length. (Sec. II) {BK}"},
       {q:"DNA methylation typically targets gene regulatory elements and results in:", lvl:1, opts:["Chromatin opening","Transcriptional silencing","Increased translation","Exon skipping during mRNA splicing"], a:1,
        r:"**DNA methylation** typically gives transcriptional silencing. (Sec. II)"},
-      {q:"Which RNA is longer than `200` nucleotides and can restrict RNA polymerase access to genes?", lvl:1, opts:["Micro-RNA","Small interfering RNA","Long noncoding RNA","Transfer RNA"], a:2,
-       r:"**Long noncoding RNA** is `>200` nucleotides and can bind chromatin to block RNA polymerase. miRNA is `22` nucleotides. (Sec. II)"},
+      {q:"Which RNA is longer than 200 nucleotides and can restrict RNA polymerase access to genes?", lvl:1, opts:["Micro-RNA","Small interfering RNA","Long noncoding RNA","Transfer RNA"], a:2,
+       r:"**Long noncoding RNA** is `>200` nucleotides and can bind chromatin to block RNA polymerase. miRNA is 22 nucleotides. (Sec. II)"},
       {q:"In CRISPR gene editing, which enzyme cuts the DNA at the targeted site?", lvl:1, opts:["Cas9 nuclease","Telomerase","Histone deacetylase","Reverse transcriptase"], a:0,
        r:"**Cas9 nuclease**, guided by the guide RNA, cleaves DNA at specific sites. (Sec. II)"},
       {q:"Which transport type is fast and works only when a concentration gradient can drive the solute?", lvl:2, opts:["Carriers","Receptor-mediated endocytosis","Exocytosis","Channels"], a:3,
        r:"**Channels** are hydrophilic pores used when gradients drive movement; they are rapid. Carriers use ATP and are slow. (Sec. III)"},
       {q:"Caveolae-mediated endocytosis is also called:", lvl:1, opts:["Phagocytosis","Potocytosis","Transcytosis","Pinocytosis"], a:1,
        r:"Caveolae-mediated uptake is **potocytosis** or cellular sipping; pinocytosis is “cellular drinking”. (Sec. III)"},
-      {q:"Which cytoskeletal element has a diameter of `10 nm` and helps identify tumor origin?", lvl:1, opts:["Intermediate filaments","Actin microfilaments","Microtubules","Spectrin membrane skeleton"], a:0,
-       r:"**Intermediate filaments** are `10 nm`; Doc said they identify the origin of poorly differentiated cancers. Actin is `5–9 nm`, microtubules `25 nm`. (Sec. III)"},
+      {q:"Which cytoskeletal element has a diameter of 10 nm and helps identify tumor origin?", lvl:1, opts:["Intermediate filaments","Actin microfilaments","Microtubules","Spectrin membrane skeleton"], a:0,
+       r:"**Intermediate filaments** are 10 nm; Doc said they identify the origin of poorly differentiated cancers. Actin is 5–9 nm, microtubules 25 nm. (Sec. III)"},
       {q:"Which motor protein carries cargo retrogradely along microtubules?", lvl:1, opts:["Kinesin","Myosin","Dynein","Tubulin"], a:2,
        r:"**Dynein** is retrograde and **kinesin** anterograde. (Sec. III)"},
       {q:"Which junction protein is lost in invasive lobular carcinoma?", lvl:1, opts:["Connexin","Occludin and claudin","Integrin","E-cadherin"], a:3,
@@ -4647,7 +4647,7 @@ window.SUBJECTS = (window.SUBJECTS || []).filter(function(s){ return s.code === 
     ]},
     {key:"cases", label:"Case-based", items:[
       {q:"A geneticist finds a variant at one base position, present in 30% of a population, that sits in an intron and alters no protein. It travels with a higher diabetes risk. What is it, and how is it used?", lvl:3, opts:["A mutation, used as a cure target","A CNV, used for gene dosage","An SNP, used as a risk marker","An epigenetic mark, used to silence genes"], a:2,
-       r:"Single base, common, non-coding and tied to disease risk: an **SNP**. Some SNPs raise Type 2 Diabetes risk and serve personalized medicine and screening. A mutation is under `1%`. (Sec. I)"},
+       r:"Single base, common, non-coding and tied to disease risk: an **SNP**. Some SNPs raise Type 2 Diabetes risk and serve personalized medicine and screening. A mutation is under 1%. (Sec. I)"},
       {q:"Two identical twins differ in disease at 60 years. One smoked and drank heavily. Their DNA sequences are identical. What best explains the difference?", lvl:3, opts:["New SNPs formed in adulthood","Epigenetic changes in gene expression","Loss of AMY1 gene copies","Mobile elements deleted the genes"], a:1,
        r:"Same sequence, different expression with environment and age: **epigenetics**, the way behaviour and environment change how genes work. (Sec. II)"},
       {q:"A drug inhibits HDAC in tumor cells. Which change in chromatin is expected?", lvl:3, opts:["More condensation and silencing","Loss of nucleosomes entirely","Methylation of DNA promoters","More acetylation and open chromatin"], a:3,
@@ -4685,11 +4685,11 @@ window.SUBJECTS = (window.SUBJECTS || []).filter(function(s){ return s.code === 
     ]},
     {key:"prof", label:"Professor-style (Unit Test pattern)", items:[
       {q:"A 4-year-old Filipino boy with ALL is enrolled in a study of GSTM1 and NQO1 genotypes. His leukemia cells show no structural change in these genes, only a common variant at one base. No change in the protein was found. Which statement fits the variant most directly?", lvl:3, opts:["A mutation that caused the leukemia","An SNP marking susceptibility","A CNV doubling detoxifying enzymes","An epigenetic silencing mark"], a:1,
-       r:"Pattern: cause-directed. A common single-base variant without protein change is an **SNP**; Figure No. 3 shows such polymorphisms as disease markers. A mutation is under `1%`; a CNV changes copy number. (Sec. I)"},
+       r:"Pattern: cause-directed. A common single-base variant without protein change is an **SNP**; Figure No. 3 shows such polymorphisms as disease markers. A mutation is under 1%; a CNV changes copy number. (Sec. I)"},
       {q:"A population study finds two groups with identical AMY1 sequence but one group has six AMY1 copies and higher salivary amylase. No SNP differs. Which variation explains the enzyme difference?", lvl:3, opts:["Histone acetylation","Biallelic SNP","Copy number variation","Transposon insertion"], a:2,
        r:"Pattern: cause-directed. Same sequence, more copies, more protein: a **CNV**. (Sec. I)"},
-      {q:"A student claims a new variant found in 0.5% of people must be disease-causing. No structural or functional defect has been shown. What is the best response?", lvl:3, opts:["It is pathological because it is rare","It is an SNP because it is rare","Pathology cannot be decided without a defect","It is a CNV because it is under `1%`"], a:2,
-       r:"Pattern: not enough data. A **mutation** (under `1%`) is pathological only if it brings a structural or functional defect; without that, no conclusion. (Sec. I)"},
+      {q:"A student claims a new variant found in 0.5% of people must be disease-causing. No structural or functional defect has been shown. What is the best response?", lvl:3, opts:["It is pathological because it is rare","It is an SNP because it is rare","Pathology cannot be decided without a defect","It is a CNV because it is under 1%"], a:2,
+       r:"Pattern: not enough data. A **mutation** (under 1%) is pathological only if it brings a structural or functional defect; without that, no conclusion. (Sec. I)"},
       {q:"A patient asks: “If I have the same DNA in every cell, why is my liver cell not a neuron?” Which answer is most accurate?", lvl:3, opts:["Each cell has lost different genes","Epigenetic factors set lineage-specific expression","Mobile genetic elements move genes between cell types","Neurons have extra copies of every gene"], a:1,
        r:"Pattern: counseling question. Nearly all cells contain the same DNA; differentiated cells differ through **lineage-specific gene expression** regulated by epigenetic factors. {BK} (Sec. II)"},
       {q:"A tumor shows a silenced tumor suppressor gene with an intact sequence. Its promoter is heavily marked. No deletion, no SNP. Which mark is most directly responsible?", lvl:3, opts:["Histone acetylation","DNA methylation","Lysine phosphorylation","Gene duplication"], a:1,
@@ -4800,8 +4800,8 @@ window.SUBJECTS = (window.SUBJECTS || []).filter(function(s){ return s.code === 
   tables: [
     {title: "Genetic variation", head: ["Variant", "What varies", "Key point"], rows: [
       ["**SNP**", "Single nucleotide, biallelic", "Non-coding SNPs affect disease susceptibility"],
-      ["**CNV**", "Copies of `100 bp` to millions of bp", "~~AMY1~~ copies track starch diet"],
-      ["**Mutation**", "Variant in under `1%`", "Pathological only with a defect"]
+      ["**CNV**", "Copies of 100 bp to millions of bp", "~~AMY1~~ copies track starch diet"],
+      ["**Mutation**", "Variant in under 1%", "Pathological only with a defect"]
     ]},
     {title: "Epigenetic marks", head: ["Mark", "Target", "Effect"], rows: [
       ["Histone acetylation (HAT)", "Lysine", "Opens chromatin, more transcription"],
@@ -4811,9 +4811,9 @@ window.SUBJECTS = (window.SUBJECTS || []).filter(function(s){ return s.code === 
       ["DNA methylation", "Regulatory elements", "Transcriptional silencing"]
     ]},
     {title: "Cytoskeleton", head: ["Filament", "Diameter", "Signature"], rows: [
-      ["Actin microfilaments", "`5–9 nm`", "G-actin to F-actin, contraction"],
-      ["Intermediate filaments", "`10 nm`", "Tensile strength, tumor origin"],
-      ["Microtubules", "`25 nm`", "Tubulin, kinesin and dynein"]
+      ["Actin microfilaments", "5–9 nm", "G-actin to F-actin, contraction"],
+      ["Intermediate filaments", "10 nm", "Tensile strength, tumor origin"],
+      ["Microtubules", "25 nm", "Tubulin, kinesin and dynein"]
     ]},
     {title: "Cell junctions", head: ["Junction", "Protein", "Function"], rows: [
       ["Tight (occluding)", "Occludin, claudin, zonulin", "Barrier and polarity"],
@@ -4971,13 +4971,13 @@ if (window.__dcApplyPatches) window.__dcApplyPatches();
         ]},
         {t:"list", items:[
           "The endometrium forms a **polypoid** structure and appears thickened.",
-          "The thickness of a normal endometrium varies: a **proliferative** endometrium measures only `0.2 to 0.5 cm` (`2-5 mm`); a **secretory** endometrium can reach `1.0 cm`.",
+          "The thickness of a normal endometrium varies: a **proliferative** endometrium measures only 0.2 to 0.5 cm (2-5 mm); a **secretory** endometrium can reach 1.0 cm.",
           "When the endometrium becomes disorganized and produces polypoid structures, this is hyperplasia."
         ]},
         {t:"table", head:["Feature","Proliferative","Secretory","Hyperplasia"], rows:[
           ["Gland orientation (key)","Perpendicular to the horizontal myometrium","Still perpendicular, irregular but oriented","Organization absent; glands arranged haphazardly"],
           ["Gland shape","Tubular, spherical","Irregular, crowded with secretions (as in the breast)","Different shapes and distances; some back to back with moderate stroma"],
-          ["Thickness","`0.2 to 0.5 cm`","Up to `1.0 cm`","Thickened, polypoid"]
+          ["Thickness","0.2 to 0.5 cm","Up to 1.0 cm","Thickened, polypoid"]
         ], caption:"Loss of gland orientation is what marks hyperplasia."},
         {t:"note", label:"AI suggests", text:"The trans says proliferative glands are “usually tubular, so they are parallel to the myometrium” right after saying glands are perpendicular to the myometrium. The surrounding lines (“still, they are perpendicular” in the secretory phase) suggest the intended reading is that tubular proliferative glands run **perpendicular** to the horizontal myometrium."},
         {t:"head", text:"Batch 2028 notes on endometrial hyperplasia", lvl:2},
@@ -4985,7 +4985,7 @@ if (window.__dcApplyPatches) window.__dcApplyPatches();
           "There is no maturation and continuous proliferation stimulated by hormones.",
           "**Estrogen** is continuously produced and is ==not opposed by progesterone==, so proliferation does not stop in the middle of the cycle.",
           "The endometrium produces some **pseudopolyps**, creating hyperplasia.",
-          "On histologic section, glands are increased as well as the stroma. Normally, in the proliferative phase, glands and stroma are in a `1:1` ratio; in hyperplasia there are irregular and disorganized glands."
+          "On histologic section, glands are increased as well as the stroma. Normally, in the proliferative phase, glands and stroma are in a 1:1 ratio; in hyperplasia there are irregular and disorganized glands."
         ]},
         {t:"head", text:"Benign prostatic hyperplasia", lvl:2},
         {t:"figrow", figs:[
@@ -5307,8 +5307,8 @@ if (window.__dcApplyPatches) window.__dcApplyPatches();
     "Lactating breast → prolactin, temporary, regresses",
     "Compensatory → liver after hepatectomy",
     "Endometrial hyperplasia → unopposed estrogen, polypoid, disorganized glands",
-    "- Proliferative `0.2 to 0.5 cm`, secretory up to `1.0 cm`",
-    "- Normal gland to stroma `1:1`",
+    "- Proliferative 0.2 to 0.5 cm, secretory up to 1.0 cm",
+    "- Normal gland to stroma 1:1",
     "BPH → androgen, TURP fragments, crowded branching glands {OT}",
     "Wart → HPV, hyperkeratosis, parakeratosis, acanthosis",
     "Mechanism → growth factor-driven proliferation of mature cells, sometimes stem cells {BK}",
@@ -5393,7 +5393,7 @@ if (window.__dcApplyPatches) window.__dcApplyPatches();
        r:"**Compensatory hyperplasia**: the decrease in cell mass is the stimulus. (Sec. III)"},
       {q:"Why does unopposed estrogen cause endometrial hyperplasia?", lvl:2, opts:["Estrogen converts glands to squamous cells","Estrogen causes glandular atrophy","Estrogen blocks prolactin release","Proliferation continues without progesterone"], a:3,
        r:"Estrogen is continuously produced and **not opposed by progesterone**, so proliferation does not stop mid-cycle. (Sec. III)"},
-      {q:"Which histologic feature marks endometrial hyperplasia?", lvl:2, opts:["Glands perpendicular to the myometrium","Loss of gland orientation","Glands in a strict `1:1` ratio","Squamous epithelium on the surface"], a:1,
+      {q:"Which histologic feature marks endometrial hyperplasia?", lvl:2, opts:["Glands perpendicular to the myometrium","Loss of gland orientation","Glands in a strict 1:1 ratio","Squamous epithelium on the surface"], a:1,
        r:"In hyperplasia this organization is absent and glands are arranged haphazardly. (Sec. III)"},
       {q:"Why is BPH usually seen as fragments on a slide?", lvl:2, opts:["The tissue is removed by TURP","Hyperplasia breaks the glands","Androgen dissolves the stroma","The prostate autolyzes quickly"], a:0,
        r:"The prostate undergoes **Transurethral Resection of the Prostate (TURP)**, so it arrives in fragments. (Sec. III)"},
@@ -5495,8 +5495,8 @@ if (window.__dcApplyPatches) window.__dcApplyPatches();
        r:"Pattern: adverse effect to culprit. Estrogen **not opposed by progesterone** keeps the endometrium proliferating. Links to PHARM20 hormone therapy. (Sec. III)"},
       {q:"A lactating mother stops breastfeeding; months later her breast glands shrink back. Which explains the regression?", lvl:3, opts:["Prolactin falls","Androgen rises","Estrogen falls in the uterus","TNF causes cachexia"], a:0,
        r:"Pattern: cause-directed. Breast hyperplasia is driven by **prolactin**; when it drops, tissue regresses. (Sec. III)"},
-      {q:"A pathology resident reports a proliferative endometrium measuring `1.0 cm`. Which is the best comment?", lvl:3, opts:["Normal proliferative thickness","Too thick for proliferative phase","Typical of atrophy","Confirms metaplasia"], a:1,
-       r:"Pattern: safety and threshold. Proliferative endometrium measures only `0.2 to 0.5 cm`; `1.0 cm` is the secretory maximum, so this is too thick for proliferative. (Sec. III)"},
+      {q:"A pathology resident reports a proliferative endometrium measuring 1.0 cm. Which is the best comment?", lvl:3, opts:["Normal proliferative thickness","Too thick for proliferative phase","Typical of atrophy","Confirms metaplasia"], a:1,
+       r:"Pattern: safety and threshold. Proliferative endometrium measures only 0.2 to 0.5 cm; 1.0 cm is the secretory maximum, so this is too thick for proliferative. (Sec. III)"},
       {q:"An endometrial biopsy shows glands that are crowded but still perpendicular to the myometrium, with secretions. Hyperplasia or not?", lvl:4, opts:["Hyperplasia, glands crowded","Not hyperplasia: secretory pattern","Hyperplasia, secretions present","Cannot judge without staining"], a:1,
        r:"Pattern: same class, one discriminator. Secretory endometrium is crowded and irregular but **still perpendicular**; hyperplasia loses the orientation. (Sec. III)"},
       {q:"A young woman's hand wart is excised. She asks whether it can turn into cancer. What is the accurate answer?", lvl:3, opts:["Never, warts are benign","Always, warts are malignant","High-risk HPV strains can","Only if calcified"], a:2,
@@ -5650,7 +5650,7 @@ if (window.__dcApplyPatches) window.__dcApplyPatches();
       title: "II. Cell Injury: Disease Process and Stressors",
       blocks: [
         {t:"head", text:"Pathology {OT}"},
-        {t:"prose", text:"**Pathology** is the study of disease. It has `4` main aspects of the disease process; the pathogenesis is what explains the clinical manifestations, and the morphologic changes are what is seen microscopically."},
+        {t:"prose", text:"**Pathology** is the study of disease. It has 4 main aspects of the disease process; the pathogenesis is what explains the clinical manifestations, and the morphologic changes are what is seen microscopically."},
         {t:"table", title:"Table No. 1 · Four Main Aspects of Disease Process", head:["Aspect","Definition"], rows:[
           ["**Etiology**","The cause or origin of a disease. It may be genetic (inherited or acquired mutations) or environmental (e.g., infections, chemicals, nutrition, physical factors). Most diseases are multifactorial, resulting from interactions between genes and the environment"],
           ["**Pathogenesis**","The mechanism of disease: the sequence of molecular, biochemical and cellular events that occurs after the cause, leading to disease development. Also referred to as **pathophysiology**"],
@@ -6013,7 +6013,7 @@ if (window.__dcApplyPatches) window.__dcApplyPatches();
           "The mitochondrial pathway is responsible for apoptosis in ==most physiologic and pathologic situations==.",
           "It is triggered by increased permeability of the outer mitochondrial membrane, releasing death-inducing pro-apoptotic proteins into the cytoplasm.",
           "The key organelle, the mitochondrion, stores **cytochrome c**, essential for oxidative phosphorylation and ATP production; release of cytochrome c and other pro-apoptotic proteins signals cell death.",
-          "Control: anti-apoptotic proteins (BCL2, BCL-xL, MCL1) possess `4` BH domains, sit in the outer mitochondrial and ER membranes and keep the membrane impermeable; pro-apoptotic BAX and BAK (BH1-BH3) oligomerize on activation and allow cytochrome c release; BH3-only proteins are regulated by survival signals and stress and can inhibit BCL2 and activate BAX/BAK.",
+          "Control: anti-apoptotic proteins (BCL2, BCL-xL, MCL1) possess 4 BH domains, sit in the outer mitochondrial and ER membranes and keep the membrane impermeable; pro-apoptotic BAX and BAK (BH1-BH3) oligomerize on activation and allow cytochrome c release; BH3-only proteins are regulated by survival signals and stress and can inhibit BCL2 and activate BAX/BAK.",
           "Activation: when survival signals are present, BCL2 and BCL-xL block apoptosis. Cell stress or damage activates BH3-only proteins, which inhibit BCL2 and free BAX and BAK, giving mitochondrial outer membrane permeabilization and release of cytochrome c and **Smac/DIABLO**.",
           "**Apoptosome**: cytochrome c binds **Apaf-1** (apoptosis-activating factor-1) to form a multimeric complex that binds and activates **caspase-9** (initiator); active caspase-9 activates executioner caspases (e.g., caspase-3), which cleave target proteins, producing the morphologic and biochemical features of apoptosis.",
           "**Inhibitors of apoptosis proteins (IAPs)** normally block inappropriate caspase activation. Smac/DIABLO binds and neutralizes IAPs, permitting apoptosis; without IAP inhibition, the caspase cascade is blocked and the cell survives."
@@ -6101,8 +6101,8 @@ if (window.__dcApplyPatches) window.__dcApplyPatches();
         ]},
         {t:"note", label:"Links to", text:"M1 Cell Cycle: the cyclins, CDK inhibitors and p53 that enforce these checkpoints."},
         {t:"head", text:"Mitochondrial damage"},
-        {t:"prose", text:"ATP depletion of `5-10%` will have a detrimental effect on the cell (as written; see the note below): reduced plasma membrane energy-dependent sodium potassium ATPase pump activity, altered cellular energy metabolism, and reduced protein synthesis. Mitochondrial damage leads to **necrosis** with concomitant release of ROS, to **ROS formation**, and to **apoptosis**."},
-        {t:"note", label:"AI suggests", text:"“ATP depletion of 5-10%” likely compresses the Robbins statement that ATP depleted **to** `5-10%` of normal levels has widespread effects; a 5-10% fall alone is not the critical threshold."},
+        {t:"prose", text:"ATP depletion of 5-10% will have a detrimental effect on the cell (as written; see the note below): reduced plasma membrane energy-dependent sodium potassium ATPase pump activity, altered cellular energy metabolism, and reduced protein synthesis. Mitochondrial damage leads to **necrosis** with concomitant release of ROS, to **ROS formation**, and to **apoptosis**."},
+        {t:"note", label:"AI suggests", text:"“ATP depletion of 5-10%” likely compresses the Robbins statement that ATP depleted **to** 5-10% of normal levels has widespread effects; a 5-10% fall alone is not the critical threshold."},
         {t:"figure", slot:"m2.2-f38", label:"Figure No. 38", caption:"Role of mitochondria in cell injury and death.", describes:"Injury to mitochondria opens the permeability transition pore, depleting ATP and producing ROS (necrosis), while leakage of cytochrome c and other proteins triggers apoptosis."},
         {t:"head", text:"Membrane damage"},
         {t:"list", items:[
@@ -6952,7 +6952,7 @@ if (window.__dcApplyPatches) window.__dcApplyPatches();
       id: "m3.1-s4",
       title: "IV. Acute Inflammation: Vascular and Cellular Events",
       blocks: [
-        {t:"prose", text:"Acute inflammation has `3` major components: dilation of small vessels, increased permeability of the microvasculature, and **emigration** of leukocytes."},
+        {t:"prose", text:"Acute inflammation has 3 major components: dilation of small vessels, increased permeability of the microvasculature, and **emigration** of leukocytes."},
         {t:"head", text:"Vascular events"},
         {t:"list", items:[
           "When there is injury, the first thing that happens is **vasodilation**, increased blood flow (redness, heat). A straight red line on scratched skin is vasodilation, a small inflammation from physical injury.",
@@ -7005,7 +7005,7 @@ if (window.__dcApplyPatches) window.__dcApplyPatches();
         {t:"figure", slot:"m3.1-f22", label:"Figure No. 22", caption:"Gradient and chemotaxis.", describes:"A round leukocyte polarizes, protruding a leading edge toward the higher concentration of chemoattractant and contracting its rear edge, moving along the gradient."},
         {t:"head", text:"Neutrophils and phagocytosis"},
         {t:"columns", head:["Neutrophil functions","Steps of phagocytosis"], cols:[
-          ["Phagocytosis of microbes","Killing via reactive oxygen species (ROS)","Degranulation: enzymes (e.g., elastase)","Short-lived (`~24-48 hrs`)"],
+          ["Phagocytosis of microbes","Killing via reactive oxygen species (ROS)","Degranulation: enzymes (e.g., elastase)","Short-lived (~24-48 hrs)"],
           ["Recognition and attachment of the particle","Engulfment with formation of a phagocytic vacuole (phagosome)","Killing of the microbe: granules with myeloperoxidase and other enzymes, lysosomes and phagolysosomes; soluble debris released"]
         ]},
         {t:"prose", text:"The two major phagocytes are **neutrophils** and **macrophages**. Lysosomal enzymes enter the phagolysosome and kill the bacteria; the debris goes out. Even the white cell dies, which is why there is pus."},
@@ -7060,7 +7060,7 @@ if (window.__dcApplyPatches) window.__dcApplyPatches();
         {t:"list", items:[
           "**TNF and IL-1** promote adhesion of leukocytes to endothelium and their migration through vessels. They are produced mainly by activated macrophages and dendritic cells; TNF is also produced by T lymphocytes and mast cells.",
           "Their most important roles: **endothelial activation** and **activation of leukocytes** and other cells; they also induce systemic reactions and regulate energy balance by promoting lipid and protein mobilization and **suppressing appetite**.",
-          "**Chemokines** act primarily as chemoattractants; there are about `40` different chemokines in `4` major groups."
+          "**Chemokines** act primarily as chemoattractants; there are about 40 different chemokines in 4 major groups."
         ]},
         {t:"table", head:["Chemokine group","Acts on"], rows:[
           ["**C-X-C**","Primarily neutrophils (e.g., **IL-8**)"],
@@ -7070,7 +7070,7 @@ if (window.__dcApplyPatches) window.__dcApplyPatches();
         ]},
         {t:"head", text:"Complement system"},
         {t:"list", items:[
-          "A collection of plasma proteins (more than `20`) that function mainly in host defense against microbes, participating in both innate and adaptive immunity.",
+          "A collection of plasma proteins (more than 20) that function mainly in host defense against microbes, participating in both innate and adaptive immunity.",
           "Present in inactive forms in plasma and activated by proteolytic enzymes in an enzymatic cascade. ==The critical step is proteolysis of the third component, C3==, through the **classical**, **alternative** or **lectin** pathway.",
           "Three main functions: **inflammation**; **opsonization and phagocytosis** (invaders are tagged so the macrophage can recognize them); **cell lysis**. It releases alarm proteins, attracts white cells to the battle site and tags invaders for destruction."
         ]},
@@ -7256,7 +7256,7 @@ if (window.__dcApplyPatches) window.__dcApplyPatches();
     "PECAM-1 (CD31) → transmigration",
     "C5a, IL-8, LTB4 → chemotaxis",
     "IgG, C3b → opsonins for phagocytosis",
-    "Neutrophils → ROS, elastase, live `~24-48 hrs`",
+    "Neutrophils → ROS, elastase, live ~24-48 hrs",
     "Respiratory burst → phagocyte oxidase makes superoxide from NADPH",
     "NOS → eNOS, nNOS, iNOS",
     "Termination → neutrophil apoptosis, leukotrienes switch to lipoxins",
@@ -7321,7 +7321,7 @@ if (window.__dcApplyPatches) window.__dcApplyPatches();
       {q:"Which molecule mediates leukocyte rolling?", lvl:1, opts:["Selectins","Integrins","PECAM-1 (CD31)","C3b"], a:0, r:"**Selectins** act as brakes for margination and rolling. (Sec. IV)"},
       {q:"Transmigration (diapedesis) depends on:", lvl:1, opts:["E-selectin","Lipoxins from platelets","IL-8","PECAM-1 (CD31)"], a:3, r:"Leukocytes go out by diapedesis because of **PECAM-1 (CD31)**. (Sec. IV)"},
       {q:"Which set lists chemoattractants for leukocytes?", lvl:1, opts:["IgG, C3b","Histamine, serotonin","Thromboxane, PGI2","C5a, IL-8, LTB4"], a:3, r:"Chemotaxis: **C5a, IL-8, LTB4**; IgG and C3b are opsonins. (Sec. IV)"},
-      {q:"About how long do neutrophils live?", lvl:1, opts:["`~24-48 hrs`","Several weeks","Several months","Years"], a:0, r:"Neutrophils are short-lived (`~24-48 hrs`). (Sec. IV)"},
+      {q:"About how long do neutrophils live?", lvl:1, opts:["~24-48 hrs","Several weeks","Several months","Years"], a:0, r:"Neutrophils are short-lived (~24-48 hrs). (Sec. IV)"},
       {q:"The respiratory burst produces superoxide via:", lvl:2, opts:["Phagocyte oxidase on NADPH","Myeloperoxidase on hypochlorite","Catalase on H2O2","iNOS on arginine"], a:0, r:"**Phagocyte oxidase** oxidizes NADPH to superoxide, with oxygen consumption. (Sec. IV)"},
       {q:"Which switch helps terminate acute inflammation?", lvl:2, opts:["Lipoxins to leukotrienes","Neutrophils changing into platelets","Leukotrienes to lipoxins","IL-10 to TNF"], a:2, r:"A switch from proinflammatory **leukotrienes** to anti-inflammatory **lipoxins** is a stop signal. (Sec. IV)"},
       {q:"The major source of histamine is:", lvl:1, opts:["Platelets","Neutrophils","Hepatocytes","Mast cells"], a:3, r:"**Mast cells** are the major source of histamine. (Sec. V)"},
@@ -7506,7 +7506,7 @@ if (window.__dcApplyPatches) window.__dcApplyPatches();
           "Examples: parenchyma of solid organs (**liver, kidney, pancreas**); **endothelial cells** (angiogenesis); **fibroblasts** (ECM); **smooth muscle cells**. Doc: the last three are the cells involved in wound healing."
         ]},
         {t:"note", label:"AI suggests", text:"The two “terminally differentiated, nonproliferative” lines under Stable tissues repeat the Permanent tissues definition word for word. They contradict “quiescent, can divide if stimulated” and Table No. 1; read stable tissue as quiescent G0 cells that do re-enter the cycle."},
-        {t:"note", label:"Doc said", text:"The liver can regenerate up to `70%`; according to Robbins, following acute injury it can regenerate up to `90%` of its mass after partial hepatectomy. This is why a person can donate part of their liver and both donor and recipient recover full liver volume."},
+        {t:"note", label:"Doc said", text:"The liver can regenerate up to 70%; according to Robbins, following acute injury it can regenerate up to 90% of its mass after partial hepatectomy. This is why a person can donate part of their liver and both donor and recipient recover full liver volume."},
         {t:"list", items:[
           "Liver regeneration is mediated by hepatocyte proliferation driven by growth factors and cytokines such as **HGF and IL-6**. {OT}",
           "If hepatocyte proliferation is impaired, liver progenitor (**oval**) cells can contribute. {OT}",
@@ -7544,7 +7544,7 @@ if (window.__dcApplyPatches) window.__dcApplyPatches();
           {t:"Termination phase", sub:"Hepatocytes return to quiescence; stop signals poorly understood, likely antiproliferative TGF-β family cytokines"}
         ]},
         {t:"list", items:[
-          "In humans, resection of up to `90%` of the liver can be corrected by proliferation of residual hepatocytes; this classic model is used experimentally to study the initiation and control of regeneration. {BK}",
+          "In humans, resection of up to 90% of the liver can be corrected by proliferation of residual hepatocytes; this classic model is used experimentally to study the initiation and control of regeneration. {BK}",
           "It is triggered by the combined actions of cytokines and polypeptide growth factors. During replication numerous genes are activated, encoding transcription factors, cell cycle regulators, regulators of energy metabolism and others. {BK}"
         ]},
         {t:"figure", slot:"m3.2-f2", label:"Figure No. 2", caption:"Liver regeneration by proliferation of hepatocytes.", describes:"After partial hepatectomy, IL-6 primes quiescent hepatocytes, HGF and TGF-α drive them through the cell cycle, and the liver returns to its original mass before cells become quiescent again."},
@@ -7567,7 +7567,7 @@ if (window.__dcApplyPatches) window.__dcApplyPatches();
         {t:"table", title:"Table No. 2 · Steps in Scar Formation Summary", head:["Step","Timing","Features"], rows:[
           ["**Hemostasis**","Minutes","Stop bleeding: platelet plug (primary hemostasis), fibrin clot (secondary hemostasis)"],
           ["**Inflammation**","6 to 48 hours","Complement breakdown products, platelet chemokines and other mediators recruit **neutrophils, then monocytes/macrophages**; they eliminate microbes and clear debris; as agents and necrotic cells are cleared, inflammation resolves"],
-          ["**Cell proliferation**","Up to `10` days (“up to days” in the table)","**Epithelial cells** migrate over the wound to cover it; **endothelial cells and pericytes** form new vessels (angiogenesis); **fibroblasts** migrate in and lay down collagen fibers that form the scar"],
+          ["**Cell proliferation**","Up to 10 days (“up to days” in the table)","**Epithelial cells** migrate over the wound to cover it; **endothelial cells and pericytes** form new vessels (angiogenesis); **fibroblasts** migrate in and lay down collagen fibers that form the scar"],
           ["**Formation of granulation tissue**","Not stated","Fibroblast proliferation and new thin-walled, delicate capillaries in a loose ECM, often with admixed macrophages; blue stain shows abundant background collagen (fibrosis)"],
           ["**Deposition of connective tissue**","Not stated","Granulation tissue is gradually replaced with collagen, forming a stable fibrous scar (mediated by **M2 macrophages**)"]
         ], caption:"Hemostasis, inflammation, proliferation, granulation tissue, connective tissue."},
@@ -7612,7 +7612,7 @@ if (window.__dcApplyPatches) window.__dcApplyPatches();
           ["**MMPs**","Degrade ECM to permit remodeling and extension of the vascular tube"]
         ], caption:"VEGF starts the sprout; PDGF and TGF-β stabilize it."},
         {t:"head", text:"Deposition of connective tissue"},
-        {t:"prose", text:"Connective tissue is laid down in `2` steps: migration and proliferation of fibroblasts into the injury, and deposition of ECM proteins produced by these cells."},
+        {t:"prose", text:"Connective tissue is laid down in 2 steps: migration and proliferation of fibroblasts into the injury, and deposition of ECM proteins produced by these cells."},
         {t:"table", head:["Phase","Detail"], rows:[
           ["**Deposition phase**","Fibroblast migration and proliferation, then ECM protein production (collagen, fibronectin). Key mediators: PDGF, FGF-2 and **TGF-β (most important)**, which stimulates fibroblast activity and collagen synthesis, inhibits ECM degradation, and is anti-inflammatory (limits lymphocyte and leukocyte activity)"],
           ["**Scar maturation**","Fibroblast and vessel numbers fall, so the scar becomes **pale and avascular**. Fibroblasts differentiate into **myofibroblasts**, which cause **wound contraction**"]
@@ -7737,7 +7737,7 @@ if (window.__dcApplyPatches) window.__dcApplyPatches();
     "Labile → continuously dividing, high capacity {OT}",
     "- Needs intact stem cell pool",
     "Stable → quiescent G0, divides if stimulated, moderate",
-    "- Liver regrows up to `70%`, Robbins up to `90%`",
+    "- Liver regrows up to 70%, Robbins up to 90%",
     "Permanent → neurons, cardiac muscle, scar only",
     "- Skeletal muscle → satellite cells {OT}",
     "Stem cell niches → intestinal crypts, canal of Hering",
@@ -7748,7 +7748,7 @@ if (window.__dcApplyPatches) window.__dcApplyPatches();
     "## III. Repair by Scarring",
     "Hemostasis → minutes",
     "Inflammation → neutrophils then macrophages, 6 to 48 hours",
-    "Proliferation → up to `10` days, epithelium, vessels, fibroblasts",
+    "Proliferation → up to 10 days, epithelium, vessels, fibroblasts",
     "Granulation tissue → pink, soft, granular, fibroblasts and capillaries",
     "- Amount depends on defect size and inflammation",
     "Connective tissue → M2 macrophages, stable fibrous scar",
@@ -7995,7 +7995,7 @@ if (window.__dcApplyPatches) window.__dcApplyPatches();
           "A series of amplifying enzymatic reactions leading to deposition of an insoluble fibrin clot. Mediated by **plasma proteins** made by the liver that circulate inactive and are activated during clotting {BK}; all stay inactive normally to prevent unwanted clotting, except tissue factor.",
           "**Tissue factor** acts as a ‘surveillance’ activator: present and ready, but hidden in subendothelial tissue and exposed only after injury (the trans says it is constitutively expressed on cells within blood vessels; see the note below).",
           "Each step involves an **enzyme** (active factor), a **substrate** (inactive proenzyme) and a **cofactor** (accelerator).",
-          "Reactions occur on the negatively charged phospholipid surface of activated platelets and require calcium, which binds γ-carboxylated glutamic acid residues on factors **II, VII, IX and X** (vitamin K dependent; mnemonic `1972`). **Vitamin K** is essential for this γ-carboxylation; its inhibition by coumadin/warfarin produces an anticoagulant effect."
+          "Reactions occur on the negatively charged phospholipid surface of activated platelets and require calcium, which binds γ-carboxylated glutamic acid residues on factors **II, VII, IX and X** (vitamin K dependent; mnemonic 1972). **Vitamin K** is essential for this γ-carboxylation; its inhibition by coumadin/warfarin produces an anticoagulant effect."
         ]},
         {t:"note", label:"AI suggests", text:"“Constitutively expressed on cells within blood vessels” conflicts with the next line (hidden in subendothelial tissue). Tissue factor is expressed constitutively on cells beneath the endothelium (subendothelial and adventitial cells), which is why it meets blood only after injury."},
         {t:"figure", slot:"m4.1-f3", label:"Figure No. 3", caption:"Coagulation factors.", describes:"A table of the clotting factors with molecular weight, description and function. Name and function are typed out below; the molecular weights are left in the image."},
@@ -8065,15 +8065,15 @@ if (window.__dcApplyPatches) window.__dcApplyPatches();
         {t:"head", text:"Hemorrhagic disorders"},
         {t:"list", items:[
           "Excessive bleeding because hemostatic mechanisms are blunted or insufficient: primary hemostasis (platelets) versus secondary hemostasis (coagulation factors).",
-          "Clinical significance depends on the **volume, rate and location** of bleeding: losing `20%` of blood volume may have little impact in healthy adults, but bleeding trivial in subcutaneous tissue can cause death in the brain. Chronic or recurrent external blood loss can lead to **iron deficiency anemia**."
+          "Clinical significance depends on the **volume, rate and location** of bleeding: losing 20% of blood volume may have little impact in healthy adults, but bleeding trivial in subcutaneous tissue can cause death in the brain. Chronic or recurrent external blood loss can lead to **iron deficiency anemia**."
         ]},
         {t:"table", head:["Lesion","Size","Causes or setting"], rows:[
-          ["**Petechiae**","Minute, `1-2 mm` (the summary line says less than `3 mm`)","Into skin, mucous membranes or serosa; thrombocytopenia, defective platelet function, loss of vascular wall support (vitamin C deficiency). Defect of **primary** hemostasis"],
-          ["**Purpura**","Slightly larger, `3-5 mm` (summary line `3-10 mm`)","Same causes as petechiae plus trauma, vasculitis and increased vascular fragility"],
+          ["**Petechiae**","Minute, 1-2 mm (the summary line says less than 3 mm)","Into skin, mucous membranes or serosa; thrombocytopenia, defective platelet function, loss of vascular wall support (vitamin C deficiency). Defect of **primary** hemostasis"],
+          ["**Purpura**","Slightly larger, 3-5 mm (summary line 3-10 mm)","Same causes as petechiae plus trauma, vasculitis and increased vascular fragility"],
           ["**Hemarthrosis**","Bigger manifestations compared to primary hemostasis","Bleeding into the intrasynovial space; defects of **secondary** hemostasis manifest in soft tissues (tendons, muscles, nerves)"],
-          ["**Ecchymoses** (pasa, bruise)","`1-2 cm` subcutaneous hematomas","Generalized defect involving small vessels; RBCs phagocytosed by macrophages; color changes as hemoglobin (red) becomes bilirubin then hemosiderin"]
+          ["**Ecchymoses** (pasa, bruise)","1-2 cm subcutaneous hematomas","Generalized defect involving small vessels; RBCs phagocytosed by macrophages; color changes as hemoglobin (red) becomes bilirubin then hemosiderin"]
         ], caption:"Petechiae and purpura are flat, non-blanching hemorrhages differing in size."},
-        {t:"note", label:"Source note", text:"The trans gives two size ranges: petechiae `1-2 mm` and purpura `3-5 mm` in the body text, but less than 3 mm and `3-10 mm` in the summary line under Figure No. 11. Both are kept."},
+        {t:"note", label:"Source note", text:"The trans gives two size ranges: petechiae 1-2 mm and purpura 3-5 mm in the body text, but less than 3 mm and 3-10 mm in the summary line under Figure No. 11. Both are kept."},
         {t:"figrow", figs:[
           {slot:"m4.1-f10", label:"Figure No. 10", caption:"Punctate petechial hemorrhages of the colonic mucosa.", describes:"Colonic mucosa dotted with tiny red pinpoint hemorrhages."},
           {slot:"m4.1-f11", label:"Figure No. 11", caption:"Petechiae and purpura.", describes:"Skin with pinpoint petechiae and slightly larger purpuric spots."},
@@ -8110,8 +8110,8 @@ if (window.__dcApplyPatches) window.__dcApplyPatches();
         {t:"prose", text:"**Hypercoagulability** is an alteration in coagulation factors, either **primary (genetic)** or **secondary (acquired)**."},
         {t:"figure", slot:"m4.1-f17", label:"Figure No. 17", caption:"Hypercoagulability states.", describes:"A table of primary (genetic) causes such as factor V Leiden, prothrombin mutation and antithrombin, protein C or S deficiency, and secondary (acquired) causes such as prolonged immobilization, myocardial infarction, atrial fibrillation, surgery, cancer, oral contraceptives, pregnancy, HIT and antiphospholipid syndrome."},
         {t:"table", head:["Disorder","Mechanism","Risk and notes"], rows:[
-          ["**Factor V Leiden**","Mutation makes factor V resistant to cleavage and inactivation by protein C, so it stays active: **activated protein C resistance**","Homozygous `12x`, heterozygous `4-8x` thrombosis risk; autosomal dominant; European descent, rarely seen in the Philippines"],
-          ["**Prothrombin gene mutation**","Single nucleotide change (**20210A**) in the 3′-untranslated region, raising prothrombin levels","Homozygous `7-fold`, heterozygous `2-4 fold`; rare in the Philippines"],
+          ["**Factor V Leiden**","Mutation makes factor V resistant to cleavage and inactivation by protein C, so it stays active: **activated protein C resistance**","Homozygous 12x, heterozygous 4-8x thrombosis risk; autosomal dominant; European descent, rarely seen in the Philippines"],
+          ["**Prothrombin gene mutation**","Single nucleotide change (**20210A**) in the 3′-untranslated region, raising prothrombin levels","Homozygous 7-fold, heterozygous 2-4 fold; rare in the Philippines"],
           ["**Homocysteinemia**","Inherited deficiency of **MTHFR** (methylenetetrahydrofolate reductase) and cystathionine beta-synthetase; homocysteine accumulates instead of becoming methionine","Damages endothelium (less NO: vasoconstriction, prothrombotic), generates ROS, promotes platelet aggregation and procoagulant release, enhances fibrin deposition, inhibits fibrinolysis, and causes intimal thickening and atherosclerosis"]
         ]},
         {t:"figure", slot:"m4.1-f18", label:"Figure No. 18", caption:"Protein C mechanism.", describes:"Thrombin bound to thrombomodulin activates protein C, which with protein S cleaves factors Va and VIIIa; factor V Leiden resists this cleavage."},
@@ -8147,7 +8147,7 @@ if (window.__dcApplyPatches) window.__dcApplyPatches();
         {t:"head", text:"Clinical features"},
         {t:"table", head:["Feature","Venous thrombosis","Arterial and cardiac thrombosis"], rows:[
           ["Sites","Superficial (saphenous) or deep (popliteal, iliac, femoral veins of the legs)","Coronary, cerebral, femoral; emboli to brain, kidney and spleen"],
-          ["Main drivers","Stasis and hypercoagulable states; about `50%` asymptomatic, recognized only after embolization","**Atherosclerosis** (major risk factor), myocardial infarction, rheumatic heart disease"],
+          ["Main drivers","Stasis and hypercoagulable states; about 50% asymptomatic, recognized only after embolization","**Atherosclerosis** (major risk factor), myocardial infarction, rheumatic heart disease"],
           ["Predisposing factors","Bed rest, immobilization, congestive heart failure, trauma, surgery (bedridden post-op patients), burns, pregnancy, advanced age (elderly are encouraged to walk), tumor (**Trousseau syndrome**)","Not listed"]
         ]},
         {t:"figure", slot:"m4.1-f20", label:"Figure No. 20", caption:"Arterial thrombosis.", describes:"An artery with a dark red thrombus occluding its lumen."},
@@ -8168,29 +8168,29 @@ if (window.__dcApplyPatches) window.__dcApplyPatches();
         {t:"prose", text:"An **embolus** is a detached intravascular solid, liquid or gaseous mass carried by blood from its origin to a distant site, where it often obstructs flow and causes dysfunction or infarction. It may be a thrombus, fat droplets, air bubbles, atherosclerotic debris, tumor fragments, bone marrow elements or foreign bodies. Consequences depend on the size and position of the lodged embolus."},
         {t:"head", text:"Pulmonary embolism"},
         {t:"list", items:[
-          "Incidence `60 to 120` per 100,000 (USA); `29 to 78` per 100,000 (PH).",
+          "Incidence 60 to 120 per 100,000 (USA); 29 to 78 per 100,000 (PH).",
           "Originates from **leg DVT**: fragments travel through progressively larger veins and the right heart into the pulmonary arteries. They may occlude the main pulmonary artery, straddle the bifurcation (**saddle embolus**) or pass into smaller branches.",
           "**Paradoxical embolism** (rare): a DVT clot bypasses the pulmonary circulation through a **patent foramen ovale** and enters the systemic circulation (brain, organs)."
         ]},
         {t:"table", title:"Major functional consequences of pulmonary embolism", head:["Situation","Consequence"], rows:[
           ["Most emboli","Clinically silent"],
-          ["Obstruction of `60%` or more of the pulmonary circulation","Sudden death, acute right heart failure (**cor pulmonale**) or cardiovascular collapse; blood is not oxygenated"],
+          ["Obstruction of 60% or more of the pulmonary circulation","Sudden death, acute right heart failure (**cor pulmonale**) or cardiovascular collapse; blood is not oxygenated"],
           ["Medium-sized arteries with vascular rupture","Pulmonary hemorrhage"],
           ["Small end-arteriolar branches","Often produce hemorrhage or infarction"],
           ["Multiple emboli over time","Pulmonary hypertension and right ventricular failure"]
         ]},
         {t:"head", text:"Systemic thromboembolism"},
         {t:"list", items:[
-          "`80%` arise from **intracardiac mural thrombi**: two-thirds with left ventricular wall infarcts, another one-fourth with left atrial dilation and fibrillation (turbulent flow).",
-          "Others: aortic aneurysms, atherosclerotic plaques, valvular vegetations, venous thrombi (paradoxical emboli); `10% to 15%` of unknown origin.",
-          "Most lodge in the **lower extremities (`75%`)** or **brain (`10%`)**, but also intestines, kidneys, spleen and upper extremities. Systemic means heart to aorta to brain or limbs, unlike PE from leg DVT to the lungs."
+          "80% arise from **intracardiac mural thrombi**: two-thirds with left ventricular wall infarcts, another one-fourth with left atrial dilation and fibrillation (turbulent flow).",
+          "Others: aortic aneurysms, atherosclerotic plaques, valvular vegetations, venous thrombi (paradoxical emboli); 10% to 15% of unknown origin.",
+          "Most lodge in the **lower extremities (75%)** or **brain (10%)**, but also intestines, kidneys, spleen and upper extremities. Systemic means heart to aorta to brain or limbs, unlike PE from leg DVT to the lungs."
         ]},
         {t:"head", text:"Fat embolism"},
         {t:"list", items:[
-          "Microscopic fat globules, sometimes with hematopoietic marrow, in the vasculature, typically after **long bone fractures** (usually femur), rarely soft tissue trauma and burns. Occurs in some `90%` of severe skeletal injuries.",
-          "**Fat embolism syndrome**: pulmonary insufficiency, neurologic symptoms, anemia and thrombocytopenia; fatal in `5% to 15%`.",
-          "Typically `1 to 3` days after injury: sudden tachypnea, dyspnea, tachycardia, irritability and restlessness, progressing to delirium or coma.",
-          "Thrombocytopenia from platelet adhesion to fat globules and aggregation or splenic sequestration; anemia from red cell aggregation or hemolysis; a diffuse **petechial rash** (`20% to 50%`) is a useful diagnostic clue.",
+          "Microscopic fat globules, sometimes with hematopoietic marrow, in the vasculature, typically after **long bone fractures** (usually femur), rarely soft tissue trauma and burns. Occurs in some 90% of severe skeletal injuries.",
+          "**Fat embolism syndrome**: pulmonary insufficiency, neurologic symptoms, anemia and thrombocytopenia; fatal in 5% to 15%.",
+          "Typically 1 to 3 days after injury: sudden tachypnea, dyspnea, tachycardia, irritability and restlessness, progressing to delirium or coma.",
+          "Thrombocytopenia from platelet adhesion to fat globules and aggregation or splenic sequestration; anemia from red cell aggregation or hemolysis; a diffuse **petechial rash** (20% to 50%) is a useful diagnostic clue.",
           "Free fatty acids from the globules injure endothelium; platelet activation and granulocyte recruitment complete the vascular assault."
         ]},
         {t:"figrow", figs:[
@@ -8202,7 +8202,7 @@ if (window.__dcApplyPatches) window.__dcApplyPatches();
         {t:"note", label:"Source note", text:"The trans repeats the heading “Fat Embolism” over this part, but its content (gas bubbles, decompression sickness) is air embolism."},
         {t:"list", items:[
           "Gas bubbles coalesce into frothy masses that obstruct flow and cause distal ischemic injury; requires communication between vessels and outside air and a negative pressure gradient that “sucks” air in.",
-          "More than `100 mL` of air is generally needed for a clinical effect in the pulmonary circulation {MK}; `300 to 500 mL` over several seconds may be fatal.",
+          "More than 100 mL of air is generally needed for a clinical effect in the pulmonary circulation {MK}; 300 to 500 mL over several seconds may be fatal.",
           "Bubbles induce intense inflammation with cytokines that may injure alveoli; in the CNS they cause memory loss, ataxia, visual disturbances and sudden coma.",
           "**Decompression sickness**: sudden decrease in atmospheric pressure (scuba and deep-sea divers, underwater construction workers, unpressurized aircraft with rapid ascent; also rapid decompression in space travel {BK}). Breathing air at high pressure dissolves more gas, particularly **nitrogen**; rapid ascent lets nitrogen come out of solution in tissues and blood. {BK}",
           "A chronic form of decompression sickness is **caisson disease**."
@@ -8223,7 +8223,7 @@ if (window.__dcApplyPatches) window.__dcApplyPatches();
       id: "m4.1-s7",
       title: "VII. Infarction",
       blocks: [
-        {t:"prose", text:"An **infarct** is an area of ischemic necrosis caused by occlusion of either the arterial supply or the venous drainage. Roughly `40%` of US deaths are from cardiovascular disease, mostly myocardial or cerebral infarction; pulmonary infarction is common, bowel infarction frequently fatal, and gangrene a serious problem in diabetics. {BK} Arterial thrombosis or embolism underlies most infarctions."},
+        {t:"prose", text:"An **infarct** is an area of ischemic necrosis caused by occlusion of either the arterial supply or the venous drainage. Roughly 40% of US deaths are from cardiovascular disease, mostly myocardial or cerebral infarction; pulmonary infarction is common, bowel infarction frequently fatal, and gangrene a serious problem in diabetics. {BK} Arterial thrombosis or embolism underlies most infarctions."},
         {t:"list", items:["Other causes: local vasospasm, hemorrhage into an atheromatous plaque, extrinsic vessel compression, torsion of a vessel, traumatic vascular rupture, vascular compromise by edema or entrapment.","Infarcts are classified by color and infection: **red (hemorrhagic)** or **white (anemic)**, and **septic** or **bland**. {BK}"]},
         {t:"table", head:["Feature","Red infarct","White infarct"], rows:[
           ["Occlusion","**Venous** (e.g., testicular torsion); or reperfusion of a previous arterial occlusion (e.g., after angioplasty)","**Arterial**"],
@@ -8238,8 +8238,8 @@ if (window.__dcApplyPatches) window.__dcApplyPatches();
         ]},
         {t:"head", text:"Morphology"},
         {t:"list", items:[
-          "**Coagulative necrosis** is dominant. If occlusion occurred minutes to hours before death, histologic changes may be absent: it takes `4 to 12` hours for microscopic evidence of necrosis. {BK}",
-          "Acute inflammation appears at the margins within a few hours, well defined within `1 to 2` days; a reparative response then begins at the preserved margins, and most infarcts are ultimately replaced by **scar**. {BK}",
+          "**Coagulative necrosis** is dominant. If occlusion occurred minutes to hours before death, histologic changes may be absent: it takes 4 to 12 hours for microscopic evidence of necrosis. {BK}",
+          "Acute inflammation appears at the margins within a few hours, well defined within 1 to 2 days; a reparative response then begins at the preserved margins, and most infarcts are ultimately replaced by **scar**. {BK}",
           "**Liquefactive necrosis**: brain. **Septic infarctions**: microbes seed necrotic tissue (rare)."
         ]},
         {t:"figrow", figs:[
@@ -8253,7 +8253,7 @@ if (window.__dcApplyPatches) window.__dcApplyPatches();
         {t:"table", head:["Factor","Effect"], rows:[
           ["**Anatomy of the vascular supply**","Dual circulation (lungs, liver, hand and forearm) resists infarction; end-arterial supply (kidney, spleen) is prone"],
           ["**Rate of occlusion**","Slow occlusions rarely infarct because collaterals form; in the heart, small interarteriolar anastomoses enlarge if a coronary artery blocks gradually"],
-          ["**Tissue vulnerability to hypoxia**","Neurons die after `3-4 minutes`, myocardial cells last `20-30 minutes`, cardiac fibroblasts survive many hours; brain and heart are most vulnerable"],
+          ["**Tissue vulnerability to hypoxia**","Neurons die after 3-4 minutes, myocardial cells last 20-30 minutes, cardiac fibroblasts survive many hours; brain and heart are most vulnerable"],
           ["**Hypoxemia**","Low blood oxygen content (any cause) increases the likelihood and extent of infarction"]
         ]},
         {t:"note", label:"Links to", text:"M2.2 Patterns of necrosis: coagulative everywhere solid except the brain, which liquefies."},
@@ -8283,7 +8283,7 @@ if (window.__dcApplyPatches) window.__dcApplyPatches();
         {t:"table", title:"Major factors in the pathogenesis of septic shock", head:["Factor","Mechanisms"], rows:[
           ["**Inflammatory and counter-inflammatory responses**","Hyperinflammation: PAMPs and DAMPs recognized by TLRs, GPCRs, C-type lectin receptors; NF-κB upregulates TNF, IL-1, IL-2, IL-18, IFN-γ; release of HMGB1, CRP, procalcitonin, ROS, prostaglandin, PAF; endothelial activation; complement (C3a, C5a, C3b); coagulation activation. Counter-regulation: Th1 to Th2 shift, soluble TNF receptor, IL-1 receptor antagonist, IL-10, lymphocyte apoptosis and anergy; oscillation between hyperinflammatory and immunosuppressed states"],
           ["**Endothelial activation and injury**","Widespread leakage and protein-rich edema; impaired nutrient delivery; cytokines loosen tight junctions; **IV fluids can worsen edema**; NO, C3a, C5a and PAF cause vasodilation and systemic hypotension; heterogeneous capillary flow, loss of autoregulation, O2 supply-demand mismatch"],
-          ["**Procoagulant state and DIC**","DIC in up to `50%` of septic patients: more tissue factor; less TFPI, thrombomodulin and protein C; more PAI-1 (less fibrinolysis); NETs activate coagulation; stasis and microthrombi cause ischemia; full DIC consumes factors and platelets, giving thrombosis plus bleeding"],
+          ["**Procoagulant state and DIC**","DIC in up to 50% of septic patients: more tissue factor; less TFPI, thrombomodulin and protein C; more PAI-1 (less fibrinolysis); NETs activate coagulation; stasis and microthrombi cause ischemia; full DIC consumes factors and platelets, giving thrombosis plus bleeding"],
           ["**Metabolic abnormalities**","Hyperglycemia and insulin resistance (TNF, IL-1, glucagon, GH, glucocorticoids, catecholamines) raise glucose, triglycerides and lactate, reduce neutrophil killing and increase adhesion molecules; early glucocorticoid surge, later adrenal insufficiency or necrosis (DIC: **Waterhouse-Friderichsen syndrome**); **lactic acidosis** from impaired oxidative phosphorylation"],
           ["**Organ dysfunction**","Hypotension, edema, microthrombi reduce O2; mitochondrial damage impairs O2 use; cytokines depress myocardial contractility; endothelial leak causes **ARDS**; multiorgan failure (kidney, liver, lungs, heart) is the major cause of death"]
         ]},
@@ -8302,7 +8302,7 @@ if (window.__dcApplyPatches) window.__dcApplyPatches();
         {t:"table", head:["Feature","Hypovolemic and cardiogenic","Septic"], rows:[
           ["Skin (key)","**Cool, clammy, cyanotic**","**Warm and flushed** (peripheral vasodilation)"],
           ["Other signs","Hypotension, weak rapid pulse, tachypnea","Not detailed"],
-          ["Prognosis","Hypovolemic shock in young healthy patients: `90%` survival with management (blood transfusion)","Septic or cardiogenic: poorer outcomes even with advanced care"]
+          ["Prognosis","Hypovolemic shock in young healthy patients: 90% survival with management (blood transfusion)","Septic or cardiogenic: poorer outcomes even with advanced care"]
         ]},
         {t:"list", items:["Life-threatening factors: the primary event (MI, severe hemorrhage, infection); rapid involvement of heart, lungs and brain; if prolonged, worsening renal failure with progressive oliguria, metabolic acidosis and electrolyte imbalance. Prognosis depends on type, duration and cause."]},
         {t:"note", label:"Links to", text:"M3.1 Mediators: TNF, IL-1, NO, C3a and C5a reappear here as systemic drivers of septic shock."},
@@ -8356,14 +8356,14 @@ if (window.__dcApplyPatches) window.__dcApplyPatches();
     "Thrombomodulin + EPCR → protein C with S inactivates Va, VIIIa",
     "Heparin-like molecules → antithrombin III",
     "TFPI → inhibits TF-VIIa",
-    "Petechiae → `1-2 mm`, primary hemostasis",
-    "Purpura → `3-5 mm`",
+    "Petechiae → 1-2 mm, primary hemostasis",
+    "Purpura → 3-5 mm",
     "Hemarthrosis → secondary hemostasis",
-    "Ecchymoses → `1-2 cm`, hemoglobin to bilirubin to hemosiderin",
+    "Ecchymoses → 1-2 cm, hemoglobin to bilirubin to hemosiderin",
     "## V. Thrombosis",
     "Virchow → endothelial injury, abnormal flow, hypercoagulability",
     "Stasis → major contributor to venous thrombi",
-    "Factor V Leiden → APC resistance, `12x` homozygous, rare in PH",
+    "Factor V Leiden → APC resistance, 12x homozygous, rare in PH",
     "Prothrombin 20210A → high prothrombin",
     "Homocysteinemia → MTHFR, endothelial damage",
     "Test inherited causes if under 50 years",
@@ -8378,26 +8378,26 @@ if (window.__dcApplyPatches) window.__dcApplyPatches();
     "## VI. Embolism",
     "PE → leg DVT, saddle embolus",
     "Paradoxical embolism → patent foramen ovale",
-    "PE obstructing `60%` → cor pulmonale, sudden death",
-    "Systemic emboli → `80%` mural thrombi, `75%` legs, `10%` brain",
-    "Fat embolism → long bone fracture, `1 to 3` days, petechiae",
-    "Air embolism → over `100 mL` {MK}, decompression sickness, caisson disease",
+    "PE obstructing 60% → cor pulmonale, sudden death",
+    "Systemic emboli → 80% mural thrombi, 75% legs, 10% brain",
+    "Fat embolism → long bone fracture, 1 to 3 days, petechiae",
+    "Air embolism → over 100 mL {MK}, decompression sickness, caisson disease",
     "Amniotic fluid embolism → DIC, fetal squames, lanugo, vernix",
     "## VII. Infarction",
     "Red → venous occlusion, spongy, dual circulation, reperfusion",
     "White → arterial, end-arterial solid organ",
-    "Necrosis visible after `4 to 12` hours {BK}",
-    "Neurons `3-4 minutes`, myocytes `20-30 minutes`",
+    "Necrosis visible after 4 to 12 hours {BK}",
+    "Neurons 3-4 minutes, myocytes 20-30 minutes",
     "## VIII. Shock",
     "Cardiogenic → pump failure, Hypovolemic → volume loss",
     "Septic → dysregulated host response to infection",
     "Toxic shock → superantigens, polyclonal T cells",
     "Septic triggers → gram positive > gram negative > fungi",
-    "DIC in up to `50%` of sepsis",
+    "DIC in up to 50% of sepsis",
     "Waterhouse-Friderichsen → adrenal necrosis",
     "Stages → nonprogressive, progressive (lactic acidosis), irreversible",
     "Skin → cool and clammy in hypovolemic, warm in septic",
-    "Hypovolemic young patients → `90%` survival",
+    "Hypovolemic young patients → 90% survival",
     "## Commonly confused",
     "PT vs PTT → extrinsic/warfarin vs intrinsic/heparin",
     "Bernard-Soulier vs Glanzmann → GpIb vs GpIIb/IIIa",
@@ -8416,7 +8416,7 @@ if (window.__dcApplyPatches) window.__dcApplyPatches();
       {q:"Deficiency of GpIIb/IIIa causes:", lvl:1, opts:["Bernard-Soulier disease","Type 1 von Willebrand disease","Hemophilia A","Glanzmann thrombasthenia"], a:3, r:"**Glanzmann thrombasthenia** is GpIIb/IIIa deficiency. (Sec. II)"},
       {q:"Which is found in dense granules?", lvl:1, opts:["ADP and serotonin","P-selectin and vWF","PDGF and TGF-β","Fibrinogen and factor V"], a:0, r:"Dense granules: **ADP, ATP, calcium, serotonin, histamine**. (Sec. II)"},
       {q:"ADP activates platelets through which receptors?", lvl:1, opts:["PAR-1 and PAR-4","TLR2 and TLR4","GpIb and GpVI","P2Y1 and P2Y12"], a:3, r:"ADP acts via **P2Y1, P2Y12**; thrombin via PAR-1. (Sec. II)"},
-      {q:"Which factors are vitamin K dependent?", lvl:1, opts:["V, VIII, XI, XII","I, III, IV, XIII","II, VII, IX, X","VIII, IX, XI, XII"], a:2, r:"Mnemonic `1972`: II, VII, IX, X. (Sec. III)"},
+      {q:"Which factors are vitamin K dependent?", lvl:1, opts:["V, VIII, XI, XII","I, III, IV, XIII","II, VII, IX, X","VIII, IX, XI, XII"], a:2, r:"Mnemonic 1972: II, VII, IX, X. (Sec. III)"},
       {q:"The PT monitors which therapy?", lvl:1, opts:["Heparin","Aspirin","Clopidogrel","Warfarin"], a:3, r:"**PT** (extrinsic + common) monitors warfarin. (Sec. III)"},
       {q:"Why does the PTT detect hemophilia A and B?", lvl:2, opts:["It measures factors VIII and IX","It measures factor VII and tissue factor","It measures platelet count","It measures fibrinolysis and plasmin"], a:0, r:"PTT tests the intrinsic pathway, including factors **VIII, IX** and XI. (Sec. III)"},
       {q:"In vivo, the main activator of factor X is the complex of:", lvl:2, opts:["IXa and VIIIa","XIIa and kininogen","Xa and Va","Thrombin and XIII"], a:0, r:"The **IXa-VIIIa** complex is the main activator of factor X in vivo. (Sec. III)"},
@@ -8431,7 +8431,7 @@ if (window.__dcApplyPatches) window.__dcApplyPatches();
       {q:"The three elements of Virchow's triad are:", lvl:1, opts:["Fever, rash, anemia and joint pain","Pain, pallor, pulselessness and paresthesia","Endothelial injury, abnormal flow, hypercoagulability","Hypoxia, acidosis, sepsis and hypothermia"], a:2, r:"**Endothelial injury**, **stasis or turbulent flow**, and **hypercoagulability**. (Sec. V)"},
       {q:"The major contributor to venous thrombi is:", lvl:1, opts:["Turbulence","Endothelial injury","Atherosclerosis","Stasis"], a:3, r:"**Stasis** is the major contributor to venous thrombi. (Sec. V)"},
       {q:"Factor V Leiden makes factor V resistant to:", lvl:1, opts:["Activated protein C","Antithrombin III and heparin","Plasmin","Thrombomodulin"], a:0, r:"Factor V Leiden = **activated protein C resistance**. (Sec. V)"},
-      {q:"Heterozygous factor V Leiden raises thrombosis risk by about:", lvl:1, opts:["`4-8x`","`12x`","Less than `2x`","More than `20x`"], a:0, r:"Heterozygous `4-8x`; homozygous `12x`. (Sec. V)"},
+      {q:"Heterozygous factor V Leiden raises thrombosis risk by about:", lvl:1, opts:["4-8x","12x","Less than 2x","More than 20x"], a:0, r:"Heterozygous 4-8x; homozygous 12x. (Sec. V)"},
       {q:"HIT antibodies recognize complexes of heparin and:", lvl:1, opts:["Fibrinogen bound to GpIIb/IIIa","Antithrombin","Platelet factor 4","Activated protein C"], a:2, r:"Antibodies recognize **heparin-PF4** complexes. (Sec. V)"},
       {q:"In vitro, antiphospholipid antibodies cause:", lvl:2, opts:["Shortened PT","Normal PTT","Low fibrinogen","Prolonged PTT"], a:3, r:"They interfere with phospholipids: **Prolongs the PTT in vitro**. (Sec. V)"},
       {q:"Lines of Zahn indicate a thrombus formed:", lvl:1, opts:["In flowing blood before death","After death, as blood settles","Inside a circulating fat embolus","Only within valve vegetations"], a:0, r:"**Lines of Zahn** form in flowing blood: antemortem. (Sec. V)"},
@@ -8439,11 +8439,11 @@ if (window.__dcApplyPatches) window.__dcApplyPatches();
       {q:"DIC is best described as:", lvl:2, opts:["A single inherited genetic disease","Localized arterial thrombosis","A consumptive coagulopathy complication","Isolated qualitative platelet dysfunction"], a:2, r:"DIC is a **complication** with widespread microthrombi and consumption of factors and platelets. (Sec. V)"},
       {q:"A saddle embolus lodges at the:", lvl:1, opts:["Carotid bifurcation","Aortic arch and its major branches","Common femoral artery","Pulmonary artery bifurcation"], a:3, r:"A **saddle embolus** straddles the pulmonary artery bifurcation. (Sec. VI)"},
       {q:"Paradoxical embolism requires:", lvl:1, opts:["A patent foramen ovale","A mural thrombus","Atrial fibrillation only","A fat globule"], a:0, r:"A DVT clot bypasses the lungs through a **patent foramen ovale**. (Sec. VI)"},
-      {q:"Most systemic emboli arise from:", lvl:1, opts:["Deep veins of the legs","Valvular vegetations","Aortic aneurysms","Intracardiac mural thrombi"], a:3, r:"`80%` arise from **intracardiac mural thrombi**. (Sec. VI)"},
-      {q:"Fat embolism syndrome typically appears:", lvl:1, opts:["Within the first few minutes of injury","After 2 weeks","1 to 3 days after injury","Only after surgery"], a:2, r:"Typically `1 to 3` days after injury. (Sec. VI)"},
-      {q:"About how much air is generally needed for a clinical pulmonary effect?", lvl:1, opts:["Any amount, even `5 mL`","About `20 mL` or less","Exactly `50 mL`","More than `100 mL`"], a:3, r:"More than `100 mL`. {MK} (Sec. VI)"},
+      {q:"Most systemic emboli arise from:", lvl:1, opts:["Deep veins of the legs","Valvular vegetations","Aortic aneurysms","Intracardiac mural thrombi"], a:3, r:"80% arise from **intracardiac mural thrombi**. (Sec. VI)"},
+      {q:"Fat embolism syndrome typically appears:", lvl:1, opts:["Within the first few minutes of injury","After 2 weeks","1 to 3 days after injury","Only after surgery"], a:2, r:"Typically 1 to 3 days after injury. (Sec. VI)"},
+      {q:"About how much air is generally needed for a clinical pulmonary effect?", lvl:1, opts:["Any amount, even 5 mL","About 20 mL or less","Exactly 50 mL","More than 100 mL"], a:3, r:"More than 100 mL. {MK} (Sec. VI)"},
       {q:"White infarcts occur in:", lvl:1, opts:["Solid end-arterial organs","Spongy organs with dual blood supply","Venous occlusions","Reperfused tissue"], a:0, r:"**White** infarcts: arterial occlusion in solid end-arterial organs (heart, spleen, kidney). (Sec. VII)"},
-      {q:"How long does it take for necrosis to be visible microscopically?", lvl:1, opts:["`4 to 12` hours","`1 to 2` minutes","`1 to 2` weeks","`30` days"], a:0, r:"It takes `4 to 12` hours. {BK} (Sec. VII)"},
+      {q:"How long does it take for necrosis to be visible microscopically?", lvl:1, opts:["4 to 12 hours","1 to 2 minutes","1 to 2 weeks","30 days"], a:0, r:"It takes 4 to 12 hours. {BK} (Sec. VII)"},
       {q:"The main problem in cardiogenic shock is:", lvl:1, opts:["Low blood volume","Infection","Pump failure","IgE reaction"], a:2, r:"Cardiogenic shock: **pump failure**. (Sec. VIII)"},
       {q:"Septic shock patients may have skin that is:", lvl:1, opts:["Cold and clammy","Cyanotic and mottled","Pale and dry","Warm and flushed"], a:3, r:"Peripheral vasodilation makes septic skin **warm and flushed**. (Sec. VIII)"}
     ]},
@@ -8459,12 +8459,12 @@ if (window.__dcApplyPatches) window.__dcApplyPatches();
       {q:"A bedridden post-op patient collapses suddenly with acute right heart strain. A large clot is found at the pulmonary bifurcation. What happened?", lvl:3, opts:["Saddle pulmonary embolus from DVT","Fat embolism","Air embolism","Paradoxical embolism to brain"], a:0, r:"Leg DVT embolized and straddles the bifurcation (**saddle embolus**). (Sec. VI)"},
       {q:"A patient with a DVT and a patent foramen ovale has a sudden stroke. Mechanism?", lvl:4, opts:["Paradoxical embolism","Fat embolism","Left ventricular mural thrombus only","Air embolism"], a:0, r:"A venous clot crosses the **patent foramen ovale** into the systemic circulation. (Sec. VI)"},
       {q:"A patient with atrial fibrillation has sudden cold, pulseless leg. Source of embolus?", lvl:3, opts:["Leg deep vein thrombus","Pulmonary artery thrombus","Left atrial mural thrombus","Amniotic fluid debris"], a:2, r:"Systemic emboli mostly from **intracardiac mural thrombi** (left atrial dilation and fibrillation), most lodging in the legs. (Sec. VI)"},
-      {q:"Two days after a femur fracture, a man becomes dyspneic and confused with a petechial rash. Diagnosis?", lvl:3, opts:["Pulmonary thromboembolism","Air embolism","DIC from sepsis","Fat embolism syndrome"], a:3, r:"Long bone fracture, `1 to 3` days, respiratory, neurologic signs and petechiae: **fat embolism syndrome**. (Sec. VI)"},
+      {q:"Two days after a femur fracture, a man becomes dyspneic and confused with a petechial rash. Diagnosis?", lvl:3, opts:["Pulmonary thromboembolism","Air embolism","DIC from sepsis","Fat embolism syndrome"], a:3, r:"Long bone fracture, 1 to 3 days, respiratory, neurologic signs and petechiae: **fat embolism syndrome**. (Sec. VI)"},
       {q:"A diver ascends rapidly and develops joint pain and confusion. Mechanism?", lvl:3, opts:["Nitrogen bubbles leaving solution","Oxygen toxicity in the brain","Fat globules from marrow","Thrombus from the leg veins"], a:0, r:"**Decompression sickness**: dissolved nitrogen comes out of solution on rapid ascent. {BK} (Sec. VI)"},
       {q:"During labor, a woman develops sudden dyspnea, cyanosis, shock, seizures and DIC; autopsy shows fetal squames in lung vessels. Diagnosis?", lvl:3, opts:["Pulmonary thromboembolism","Septic shock","Amniotic fluid embolism","Eclampsia"], a:2, r:"Fetal squames, lanugo and DIC: **amniotic fluid embolism**. (Sec. VI)"},
       {q:"A twisted testis is dark, swollen and blood-filled. Infarct type and mechanism?", lvl:3, opts:["White, arterial","Septic, bacterial","Red, venous occlusion","White, end-arterial occlusion"], a:2, r:"**Testicular torsion** gives a red infarct from venous occlusion. (Sec. VII)"},
       {q:"An embolus blocks a renal artery branch; a pale wedge-shaped infarct forms. Why pale?", lvl:3, opts:["Dual circulation","Venous congestion of the kidney","Reperfusion of the tissue","Dense end-arterial tissue"], a:3, r:"Solid end-arterial organ: **white** infarct; density limits seepage of blood. (Sec. VII)"},
-      {q:"A trauma patient lost 2 L of blood; he is cold, clammy, tachycardic and hypotensive. Shock type and prognosis if young and treated?", lvl:3, opts:["Hypovolemic, about 90% survival","Septic, poor survival","Cardiogenic, poor survival despite care","Neurogenic, unknown"], a:0, r:"**Hypovolemic** shock; young healthy patients have `90%` survival with transfusion. (Sec. VIII)"},
+      {q:"A trauma patient lost 2 L of blood; he is cold, clammy, tachycardic and hypotensive. Shock type and prognosis if young and treated?", lvl:3, opts:["Hypovolemic, about 90% survival","Septic, poor survival","Cardiogenic, poor survival despite care","Neurogenic, unknown"], a:0, r:"**Hypovolemic** shock; young healthy patients have 90% survival with transfusion. (Sec. VIII)"},
       {q:"A septic patient's lactate rises, BP falls despite fluids, and platelets drop with oozing. Which stage and complication?", lvl:4, opts:["Nonprogressive, compensated","Compensated, no risk","Irreversible, recovery likely","Progressive, with DIC"], a:3, r:"Lactic acidosis, falling tone and endothelial injury with DIC: **progressive** shock. (Sec. VIII)"},
       {q:"A young woman using tampons develops fever, diffuse rash and hypotension. Mechanism?", lvl:3, opts:["IgE-mediated mast cell degranulation","Myocardial pump failure","Superantigen polyclonal T-cell activation","Spinal cord injury and loss of tone"], a:2, r:"**Toxic shock syndrome**: superantigens cause polyclonal T-cell activation and massive cytokines. (Sec. VIII)"},
       {q:"A child with meningococcemia dies with bilateral adrenal hemorrhage and DIC. Name the syndrome.", lvl:3, opts:["Trousseau migratory syndrome","Caisson disease","Bernard-Soulier syndrome","Waterhouse-Friderichsen syndrome"], a:3, r:"Adrenal necrosis from DIC in sepsis: **Waterhouse-Friderichsen syndrome**. (Sec. VIII)"}
@@ -8495,11 +8495,11 @@ if (window.__dcApplyPatches) window.__dcApplyPatches();
       {q:"A small PE blocks a distal end-arteriolar branch. Which outcome is described?", lvl:3, opts:["Always silent","Often hemorrhage or infarction","Immediate cor pulmonale","Immediate severe pulmonary hypertension"], a:1, r:"Pattern: symptom to serious outcome. Obstruction of small end-arteriolar branches often produces **hemorrhage or infarction**. (Sec. VI)"},
       {q:"A patient has had many small PEs over years. Which long-term consequence?", lvl:3, opts:["Primary lung carcinoma","Pulmonary hypertension and RV failure","Emphysema with air trapping","Chronic asthma with remodeling"], a:1, r:"Pattern: symptom to serious outcome. Multiple emboli over time cause **pulmonary hypertension** and right ventricular failure. (Sec. VI)"},
       {q:"A patient asks why his doctor makes him walk the day after surgery. Best answer?", lvl:3, opts:["To build muscle","To prevent venous stasis and DVT","To lower blood sugar","To heal the surgical incision faster"], a:1, r:"Pattern: counseling question. Bed rest and immobilization cause **stasis**; walking prevents DVT and PE. (Sec. V)"},
-      {q:"A central line is disconnected and the patient becomes acutely dyspneic and hypotensive. Which embolus and threshold?", lvl:3, opts:["Fat, any volume","Air, generally over 100 mL","Thrombus causing 60% obstruction","Amniotic fluid"], a:1, r:"Pattern: cause-directed. A negative pressure gradient sucks air in; over `100 mL` causes pulmonary effects. {MK} (Sec. VI)"},
+      {q:"A central line is disconnected and the patient becomes acutely dyspneic and hypotensive. Which embolus and threshold?", lvl:3, opts:["Fat, any volume","Air, generally over 100 mL","Thrombus causing 60% obstruction","Amniotic fluid"], a:1, r:"Pattern: cause-directed. A negative pressure gradient sucks air in; over 100 mL causes pulmonary effects. {MK} (Sec. VI)"},
       {q:"A fat embolism patient has low platelets. Which mechanism?", lvl:3, opts:["Bone marrow failure from the fracture","Platelet adhesion to fat globules and sequestration","Antibodies against heparin and PF4","Vitamin K deficiency from trauma"], a:1, r:"Pattern: adverse effect to culprit. **Platelet adhesion to fat globules**, aggregation or splenic sequestration. (Sec. VI)"},
       {q:"A lung infarct is hemorrhagic though its artery was blocked. Why red, not white?", lvl:3, opts:["Venous occlusion of the lung","Dual circulation lets blood seep in","Septic seeding by bacteria","Postmortem settling of blood"], a:1, r:"Pattern: same class, one discriminator. The lung's **dual circulation** and spongy tissue let blood into the necrotic zone. (Sec. VII)"},
       {q:"A coronary artery narrows slowly over years without infarction. Why?", lvl:3, opts:["Myocytes are resistant to hypoxia","Collaterals enlarge with slow occlusion","The heart has a dual supply","Fibroblasts replace myocytes"], a:1, r:"Pattern: barrier to infarction. With slow occlusion, **interarteriolar anastomoses** enlarge and maintain flow. {OT} (Sec. VII)"},
-      {q:"Cardiac arrest lasts 5 minutes before ROSC. Which cells are most likely irreversibly injured?", lvl:3, opts:["Cardiac fibroblasts","Neurons","Myocardial cells","Hepatocytes"], a:1, r:"Pattern: tissue vulnerability. **Neurons** die after `3-4 minutes`; myocytes last `20-30 minutes`. {OT} (Sec. VII)"},
+      {q:"Cardiac arrest lasts 5 minutes before ROSC. Which cells are most likely irreversibly injured?", lvl:3, opts:["Cardiac fibroblasts","Neurons","Myocardial cells","Hepatocytes"], a:1, r:"Pattern: tissue vulnerability. **Neurons** die after 3-4 minutes; myocytes last 20-30 minutes. {OT} (Sec. VII)"},
       {q:"A septic patient's BP falls after 6 L of IV fluid and his lungs fill. Which mechanism explains the edema?", lvl:4, opts:["Left heart failure from fluid","Cytokine-loosened tight junctions leak","Lymphatic obstruction in the lung","Low albumin and oncotic pressure"], a:1, r:"Pattern: adverse effect. Cytokines loosen tight junctions; **IV fluids can worsen edema** (ARDS). Links to MED20 sepsis. (Sec. VIII)"},
       {q:"A septic patient's glucose is high without diabetes. Which mediators drive it?", lvl:3, opts:["Insulin and glucagon only","TNF, IL-1, glucocorticoids, catecholamines","Histamine from mast cells","Vitamin K and coagulation factors"], a:1, r:"Pattern: cause-directed. **TNF, IL-1**, glucagon, GH, glucocorticoids and catecholamines cause hyperglycemia and insulin resistance. (Sec. VIII)"},
       {q:"Which organism class most often triggers septic shock per the trans?", lvl:3, opts:["Fungi such as Candida species","Gram positive bacteria","Emerging viruses","Protozoan parasites"], a:1, r:"Pattern: less common indication. Triggers: **gram positive > gram negative** > fungi > viruses. (Sec. VIII)"},
@@ -11486,7 +11486,7 @@ function PKEY(k){ return "reviewer:" + PERIOD + ":" + k; }
    REVIEWER SHELL — engine. Do not edit below the SUBJECT object.
    Per subject, replace ONLY the SUBJECT object.
 
-   Block types allowed inside a section's `blocks` array:
+   Block types allowed inside a section's blocks array:
      {t:'head',  text}
      {t:'prose', text}                        **violet** ~~teal~~ inline
      {t:'list',  items:[str]}
@@ -11498,7 +11498,7 @@ function PKEY(k){ return "reviewer:" + PERIOD + ":" + k; }
      {t:'test',  name, kind, subtitle, rows:[[label,value]], caption}
      {t:'case',  label, prompt, findings:[[label,value]], answer, rationale}
    ============================================================ */
-/* School subject colours — set `accent` to match the subject:
+/* School subject colours — set accent to match the subject:
      Pharmacology .................. PHARM20 .... #5D3FD3
      Medicine ...................... MED20 ...... #C41E3A
      General and Systemic Pathology  PATHO20 .... #0F52BA
@@ -11525,7 +11525,7 @@ var TEMPLATE_MOD = {
       blocks: [
         {t:"prose", text:"**Head** is a subtopic heading inside a section — it breaks a long section into named parts without creating a new section. **Prose** is the default block for running explanation. Both examples appear immediately below."},
         {t:"head", text:"This is a head block"},
-        {t:"prose", text:"This is a prose block. It carries inline marks: **legend A** for drugs and key terms, ~~legend B~~ for enzymes and organisms, `2 g q12h` for dosing, and end-of-sentence pills. {MK}"},
+        {t:"prose", text:"This is a prose block. It carries inline marks: **legend A** for drugs and key terms, ~~legend B~~ for enzymes and organisms, 2 g q12h for dosing, and end-of-sentence pills. {MK}"},
         {t:"note", label:"How to ask", text:"\"add a heading for X\" · \"write this as prose\""}
       ]
     },
@@ -11537,7 +11537,7 @@ var TEMPLATE_MOD = {
         {t:"list", items:[
           "First item — a **named term** with its explanation.",
           "Second item — enzymes and organisms take ~~legend B~~.",
-          "Third item — a value renders as `1 g daily`."
+          "Third item — a value renders as 1 g daily."
         ]},
         {t:"note", label:"How to ask", text:"\"make these bullets\" · \"list these out\""}
       ]
@@ -11562,7 +11562,7 @@ var TEMPLATE_MOD = {
         {t:"table", head:["Column one","Column two","Column three"], rows:[
           ["**A named drug**","Its mechanism","Its clinical use"],
           ["**A second drug**","A different mechanism","A different use"],
-          ["**A third drug**","~~enzyme target~~","Dose `500 mg q8h`"]
+          ["**A third drug**","~~enzyme target~~","Dose 500 mg q8h"]
         ], caption:"The caption tells the reader which column carries the discrimination."},
         {t:"note", label:"How to ask", text:"\"type this out as a table\" · \"table with columns A, B, C\""}
       ]
@@ -11571,7 +11571,7 @@ var TEMPLATE_MOD = {
       id: "tpl-profile",
       title: "Profile cards",
       blocks: [
-        {t:"prose", text:"One named drug, organism, lab test or physical exam sign profiled on its own card. Use a table or comparison card instead when several are compared side by side. `kind` sets the header colour: Drug purple, Causative agent (Bacteria, Virus, Fungi, Parasite, Prion, Toxin) berry, Disease (Disorder, Syndrome, Condition, Lesion, Tumor, Defect) blue, Test green, Sign (PE, Maneuver) red; the card outline follows the same colour; any other kind takes the subject accent. An entity with no `kind` is read as Drug only if it has coverage, ADME or drug rows (Mechanism, Dose, Adverse effects); otherwise Disease."},
+        {t:"prose", text:"One named drug, organism, lab test or physical exam sign profiled on its own card. Use a table or comparison card instead when several are compared side by side. kind sets the header colour: Drug purple, Causative agent (Bacteria, Virus, Fungi, Parasite, Prion, Toxin) berry, Disease (Disorder, Syndrome, Condition, Lesion, Tumor, Defect) blue, Test green, Sign (PE, Maneuver) red; the card outline follows the same colour; any other kind takes the subject accent. An entity with no kind is read as Drug only if it has coverage, ADME or drug rows (Mechanism, Dose, Adverse effects); otherwise Disease."},
         {t:"entity", kind:"Drug", name:"Vancomycin", subtitle:"Glycopeptide · IV (oral for ~~C. difficile~~)",
           covers:["Gram +","MRSA","C. difficile"], misses:["Gram −"],
           rows:[
@@ -11611,7 +11611,7 @@ var TEMPLATE_MOD = {
           ["Pitfall","Often negative in the elderly"]
         ]},
         {t:"note", label:"Row colours", text:"The row label picks the colour. Teal core: Principle, Mechanism, Definition. Slate procedure: Method, Technique, Specimen, Medium, Stain, Position. Green clinical: Uses, Indications, Treatment, Drug of choice. Purple PK: Absorption, Distribution, Metabolism, Excretion, Half-life, Route, Dose. Blue interpretation: Interpretation, Diagnosis, Indicates, Sensitivity, Specificity. Plum biology: Morphology, Virulence, Colony, Habitat, Transmission, Disease. Amber caution: Limitation, Resistance, Interactions, False positives, Pitfall. Rust danger: Toxicity, Adverse effects, Contraindications. Gold strip: Note, Pearl, or the caption. Gray: anything else. The higher-risk colour wins a tie; force one with a third item, e.g. `[\"Pearl\",\"…\",\"danger\"]`."},
-        {t:"note", label:"Row rules", text:"`covers`/`misses` become chips. Write all four ADME rows; they group into one grid. Method or Technique written `1. … 2. … 3. …` becomes numbered steps. Tests and signs carry both Positive and Negative rows as `seen → meaning`; the arrow splits them into the results grid. {MK} in the Note or caption raises the Must know tag. One takeaway per card; leave out any row the source lacks."},
+        {t:"note", label:"Row rules", text:"covers/misses become chips. Write all four ADME rows; they group into one grid. Method or Technique written 1. … 2. … 3. … becomes numbered steps. Tests and signs carry both Positive and Negative rows as seen → meaning; the arrow splits them into the results grid. {MK} in the Note or caption raises the Must know tag. One takeaway per card; leave out any row the source lacks."},
         {t:"note", label:"How to ask", text:"\"profile this drug\" · \"make this a test card\" · \"sign card for Murphy's\""}
       ]
     },
@@ -11644,7 +11644,7 @@ var TEMPLATE_MOD = {
           {label:"Second route", steps:["Shared starting point","~~Second mechanism~~","Its consequence","**Same end result**"]},
           {label:"Third route", steps:["Shared starting point","~~Third mechanism~~","Its consequence","**Same end result**"]}
         ], note:"Each column carries its own full path from start to end, so the routes can be read down rather than across. Use this when the paths are long enough that the horizontal version would wrap."},
-        {t:"prose", text:"A flowchart can also carry a figure beside it, equal height, when the two are read against each other. Add a `fig` to the mech block — the flowchart stays on the left."},
+        {t:"prose", text:"A flowchart can also carry a figure beside it, equal height, when the two are read against each other. Add a fig to the mech block — the flowchart stays on the left."},
         {t:"mech", title:"Flowchart with a figure beside it", steps:[
           "Trigger",
           "~~The target~~",
@@ -11728,7 +11728,7 @@ var TEMPLATE_MOD = {
         {t:"figtext",
           fig:{slot:"tpl-demo", label:"Figure No. N", caption:"The figure being explained.", describes:"What to look at first."},
           head:"The heading on the text side",
-          paras:["The first paragraph, which takes the full rich-text syntax — **terms**, ~~second-legend terms~~ and `values`.","A second paragraph. Longer than three, or anything needing a list, table or mechanism, belongs in separate full-width blocks."]
+          paras:["The first paragraph, which takes the full rich-text syntax — **terms**, ~~second-legend terms~~ and values.","A second paragraph. Longer than three, or anything needing a list, table or mechanism, belongs in separate full-width blocks."]
         },
         {t:"figtext", side:"right",
           head:"The mirror: figure on the right",
@@ -11756,7 +11756,7 @@ var TEMPLATE_MOD = {
       id: "tpl-flow",
       title: "Flow diagrams",
       blocks: [
-        {t:"prose", text:"Ordered steps. Three, five or six single-track steps render as **chevron step columns**; exactly four render as **big numbers**; one or two render as **vertical steps** and seven or more as a **vertical metro line**; nodes with mnemonic `ic` letters render as **letter bands**. Groups give two labelled tracks, and zones give colour-coded triage rows. **Metro**, **vertical steps**, **vertical metro**, **stacked numbers** and **step pills** are opt-in with `style`. Only the looks on this page are used."},
+        {t:"prose", text:"Ordered steps. Three, five or six single-track steps render as **chevron step columns**; exactly four render as **big numbers**; one or two render as **vertical steps** and seven or more as a **vertical metro line**; nodes with mnemonic ic letters render as **letter bands**. Groups give two labelled tracks, and zones give colour-coded triage rows. **Metro**, **vertical steps**, **vertical metro**, **stacked numbers** and **step pills** are opt-in with style. Only the looks on this page are used."},
         {t:"flow", label:"Diagram 1", title:"Step columns (3 to 6 steps)", nodes:[
           {t:"First step", sub:"What happens here"},
           {t:"Second step", sub:"What follows"},
@@ -11812,7 +11812,7 @@ var TEMPLATE_MOD = {
       id: "tpl-checks",
       title: "Sign grids and bands",
       blocks: [
-        {t:"prose", text:"A set of signs, criteria or factors. **Accent** is a plain set or count-based rule; **danger** means any one sign is serious and renders pink. With no style it renders as the **compact sheet**, numbered top to bottom; **danger** turns the sheet pink. Mnemonic letters (`ic`) or `style:\"letters\"` give **letter bands**; any flow look above can be set with `style`."},
+        {t:"prose", text:"A set of signs, criteria or factors. **Accent** is a plain set or count-based rule; **danger** means any one sign is serious and renders pink. With no style it renders as the **compact sheet**, numbered top to bottom; **danger** turns the sheet pink. Mnemonic letters (ic) or `style:\"letters\" give **letter bands**; any flow look above can be set with style`."},
         {t:"table", groups:[["",1],["Urine",3],["Blood",2]], head:["Drug class","NaCl","K⁺","Ca²⁺","K⁺","pH"], rows:[
           ["Loop diuretics","↑↑↑","↑","↑","↓","↑"],
           ["Thiazides","↑↑","↑","↓","↓","↑"],
@@ -11874,11 +11874,11 @@ var TEMPLATE_MOD = {
       id: "tpl-review",
       title: "Final Review",
       blocks: [
-        {t:"prose", text:"The last section of every module, titled with its roman numeral and **Final Review**, holding one key card of 6 to 8 must-remember lines. Written as `X → Y` pairings with the numbers that get asked. The shell does not show it as a study section: its lines open the cram sheet (Also remember) as the **Must remember** card. Any non-key blocks in the section stay in the study view."},
-        {t:"note", label:"Cram sheet bullets", text:"The module `summary` is the complete final cram. Each `## Heading` is a card. A line starting `- ` is demoted one level under the line above it, and `-- ` two levels, so an entity is the parent line and its features sit beneath it. No semicolons; every high-yield fact in the module belongs here. Last card: `## Commonly confused` with `A vs B` lines."},
+        {t:"prose", text:"The last section of every module, titled with its roman numeral and **Final Review**, holding one key card of 6 to 8 must-remember lines. Written as X → Y pairings with the numbers that get asked. The shell does not show it as a study section: its lines open the cram sheet (Also remember) as the **Must remember** card. Any non-key blocks in the section stay in the study view."},
+        {t:"note", label:"Cram sheet bullets", text:"The module summary is the complete final cram. Each ## Heading is a card. A line starting -  is demoted one level under the line above it, and --  two levels, so an entity is the parent line and its features sit beneath it. No semicolons; every high-yield fact in the module belongs here. Last card: ## Commonly confused with A vs B lines."},
         {t:"key", label:"Must remember", items:[
           "First must-remember line → its answer.",
-          "Second line with a cut-off `≥ 2`.",
+          "Second line with a cut-off ≥ 2.",
           "Third line naming the **discriminator**.",
           "A fourth, up to eight in total."
         ]},
@@ -11904,7 +11904,7 @@ var TEMPLATE_MOD = {
       id: "tpl-auto",
       title: "Auto-styled diagrams",
       blocks: [
-        {t:"prose", text:"The shell picks these layouts from the data shape. No `style` is set on any block below."},
+        {t:"prose", text:"The shell picks these layouts from the data shape. No style is set on any block below."},
         {t:"flow", label:"Diagram 1", title:"Four steps become big numbers", nodes:[{t:"Assess", sub:"History and exam"},{t:"Classify", sub:"Match the first row"},{t:"Treat", sub:"Per classification"},{t:"Follow up", sub:"Return date"}]},
         {t:"flow", label:"Diagram 2", title:"Three or five to six steps become step columns", nodes:[{t:"Attachment", sub:"Adhesins bind host"},{t:"Invasion", sub:"Crosses the barrier"},{t:"Spread", sub:"Blood or lymph"}]},
         {t:"checks", label:"Diagram 3", title:"Checks with no style: compact sheet", items:[{t:"Fever", sub:"Above 38 °C"},{t:"Rash", sub:"Palms and soles"},{t:"Lymphadenopathy", sub:"Generalized"},{t:"Mucous patches", sub:"Oral or genital"}]},
@@ -11963,7 +11963,7 @@ var TEMPLATE_MOD = {
       id: "tpl-doc",
       title: "Doc said",
       blocks: [
-        {t:"prose", text:"A `note` whose label names the lecturer (\"Doc said\", \"According to Doc\", \"Doc's note\", \"Lecturer\") renders as a compact white quote card, label as the headline, with cut-out quote marks at the top-right and bottom-left corners. Use it for the lecturer's own words, emphasis and asides."},
+        {t:"prose", text:"A note whose label names the lecturer (\"Doc said\", \"According to Doc\", \"Doc's note\", \"Lecturer\") renders as a compact white quote card, label as the headline, with cut-out quote marks at the top-right and bottom-left corners. Use it for the lecturer's own words, emphasis and asides."},
         {t:"note", label:"Doc said", text:"What the lecturer stressed, in a sentence or two. **Key terms** stay bold."},
         {t:"note", label:"According to Doc", text:"A second example, so the card can be compared across lengths. Longer quotes wrap beside the mark on desktop and phone alike."},
         {t:"note", label:"How to ask", text:"\"make this a Doc said card\" \u00b7 \"label it According to Doc\""}
@@ -11975,10 +11975,10 @@ var TEMPLATE_MOD = {
       blocks: [
         {t:"prose", text:"These work inside every block above."},
         {t:"table", head:["Mark","Written as","Used for"], rows:[
-          ["**Legend A**","`**term**`","Drugs, agents and key terms"],
-          ["~~Legend B~~","`~~term~~`","Enzymes, organisms and mechanisms"],
-          ["==Highlight==","`==term==`","Anything you want to stand out on the page"],
-          ["Monospace","`2 g q12h`","Doses, values and gene names"],
+          ["**Legend A**","**term**","Drugs, agents and key terms"],
+          ["~~Legend B~~","~~term~~","Enzymes, organisms and mechanisms"],
+          ["==Highlight==","==term==","Anything you want to stand out on the page"],
+          ["Monospace","2 g q12h","Doses, values and gene names"],
           ["Must-know pill {MK}","`{MK}`","A sentence that will be asked"],
           ["Highlight pill {HL}","`{HL}`","A sentence the lecturer stressed"],
           ["Old-trans pill {OT}","`{OT}`","Material carried from an older transcript"]
@@ -12215,7 +12215,7 @@ function subjRamp(n, vivid){
 }
 function secTitle(t){ return String(t == null ? "" : t).replace(RE_SECNUM, ""); }
 
-var RE_RICH = /(\*\*\*[^*]+\*\*\*|\*\*(?:[^*]|\*(?!\*))+\*\*|~~[^~]+~~|==[^=]+==|%%[^%]+%%|!![^!]+!!|`[^`]+`|\{(?:MK|OT|BK|HL)\})/g;
+var RE_RICH = /(\*\*\*[^*]+\*\*\*|\*\*(?:[^*]|\*(?!\*))+\*\*|~~[^~]+~~|==[^=]+==|%%[^%]+%%|!![^!]+!!|[^]+`|\{(?:MK|OT|BK|HL)\})/g;
 
 var TAGS = {
   MK: {label:"MUST KNOW", fg:"#8A6A10", bg:"#FDF3D4", bd:"#EBDCB4"},
@@ -12233,14 +12233,14 @@ function pushPlain(out, text){ if(text) out.push({t:text, plain:true}); }
 function resolveMarks(out){ return out; }
 function isOff(){ return false; }
 
-/* One style per run: marks nested inside a bold run (`code`, ~~alt~~) keep their text in the bold style; tags inside it move just after. */
+/* One style per run: marks nested inside a bold run (code, ~~alt~~) keep their text in the bold style; tags inside it move just after. */
 function innerMarks(t, tags){
-  return String(t).replace(/\{(MK|OT|BK|HL)\}/g, function(_, k){ var tg = TAGS[k]; tags.push({t:tg.label, tag:true, tagStyle:TAG_BASE + "color:" + tg.fg + ";background:" + tg.bg + ";border:1px solid " + tg.bd}); return ""; }).replace(/`([^`]+)`/g, "$1").replace(/~~([^~]+)~~/g, "$1").replace(/\s+$/, "");
+  return String(t).replace(/\{(MK|OT|BK|HL)\}/g, function(_, k){ var tg = TAGS[k]; tags.push({t:tg.label, tag:true, tagStyle:TAG_BASE + "color:" + tg.fg + ";background:" + tg.bg + ";border:1px solid " + tg.bd}); return ""; }).replace(/([^]+)`/g, "$1").replace(/~~([^~]+)~~/g, "$1").replace(/\s+$/, "");
 }
-/* Fields the template prints as plain text: drop markdown marks so "**x**", "~~x~~", "`x`" and "{MK}" never show raw. Rich "parts" arrays are left alone. */
+/* Fields the template prints as plain text: drop markdown marks so "**x**", "~~x~~", "x" and "{MK}" never show raw. Rich "parts" arrays are left alone. */
 var PLAIN_KEYS = {t:1, sub:1, title:1, caption:1, rule:1, tblTitle:1, tblLabel:1, from:1, to:1, answer:1, name:1, desc:1, k:1, head:1, label:1, folderHead:1, asThen:1, cfxHead:1, verdict:1, lk:1, rk:1, a:1, b:1, at:1, bt:1, signs:1, tx:1};
 function plainMarks(s){
-  return String(s).replace(/\{(MK|OT|BK|HL)\}/g, "").replace(/\*\*\*?|~~|==|%%|!!/g, "").replace(/`([^`]*)`/g, "$1").replace(/\s{2,}/g, " ").replace(/\s+([.,;:)])/g, "$1").trim();
+  return String(s).replace(/\{(MK|OT|BK|HL)\}/g, "").replace(/\*\*\*?|~~|==|%%|!!/g, "").replace(/([^]*)`/g, "$1").replace(/\s{2,}/g, " ").replace(/\s+([.,;:)])/g, "$1").trim();
 }
 function entityKind(b){
   if(b.covers || b.misses || b.adme) return "Drug";
@@ -12347,7 +12347,7 @@ function rich(str){
       var tg = TAGS[tok.slice(1,-1)];
       out.push({t:tg.label, tag:true, tagStyle:TAG_BASE + "color:" + tg.fg + ";background:" + tg.bg + ";border:1px solid " + tg.bd});
     }
-    else if(tok.charAt(0) === "`") out.push({t:tok.slice(1,-1), mono:true});
+    else if(tok.charAt(0) === "`") out.push({t:tok.slice(1,-1)});
     else if(tok.slice(0,2) === "**"){ var bt = tok.slice(0,3) === "***" ? tok.slice(3,-3) : tok.slice(2,-2); var btg = []; bt = innerMarks(bt, btg); if(isOff(bt)) pushPlain(out, bt); else out.push({t:bt, term:true}); btg.forEach(function(x){ out.push(x); }); }
     else if(tok.slice(0,2) === "=="){ var bh = tok.slice(2,-2); if(isOff(bh)) pushPlain(out, bh); else out.push({t:bh, hl:true}); }
     else if(tok.slice(0,2) === "%%"){ var bm = tok.slice(2,-2); if(isOff(bm)) pushPlain(out, bm); else out.push({t:bm, mk:true}); }
@@ -14257,7 +14257,7 @@ class Component extends DCLogic {
     var hasActive = (SUBJECT.modules || []).some(function(m){ return m.id === activeId; });
     if(!hasActive) activeId = (SUBJECT.modules || [])[0] ? SUBJECT.modules[0].id : null;
 
-    /* Modules sharing a `group` collapse into one tab; their `sub` labels become a second row. */
+    /* Modules sharing a group collapse into one tab; their sub labels become a second row. */
     var goMod = function(id){ try { localStorage.setItem(PKEY("lastmod"), id); } catch(e){} self.setState({mod:id, filter:"all", view: view === "templates" ? "study" : view}); window.scrollTo({top:0,behavior:"smooth"}); };
     var navGroups = [];
     (SUBJECT.modules || []).forEach(function(m){
