@@ -9566,7 +9566,18 @@ if (window.__dcApplyPatches) window.__dcApplyPatches();
 
 </script>
 
-</head>
+<style data-mr-qsec>@media (max-width:760px){[data-q-secnav]{display:none!important}}</style><style data-mr-theme-audit>/* MR-PATCH theme audit (Dec 2026) */
+:root:not([data-theme="dark"]){--teal:#00756D}
+[data-scale-seg]{text-shadow:0 1px 2px rgba(0,0,0,.45)}
+html[data-theme="dark"] [data-case-chart] [style*="#2563EB"],html[data-theme="dark"] [data-case-chart] [style*="#2563eb"]{color:#9DBBFF!important}
+html[data-theme="dark"] [data-case-chart] [style*="#7C3AED"]{color:#C4A8FF!important}
+html[data-theme="dark"] [data-case-chart] [style*="#0F8A5F"]{color:#6FE0B0!important}
+html[data-theme="dark"] [data-case-chart] [style*="#C2410C"]{color:#FFA673!important}
+html[data-theme="dark"] [data-case-chart] [style*="#DB2777"]{color:#FF8DC0!important}
+html[data-theme="dark"] [data-case-chart] [style*="#E0412F"]{color:#FF8E80!important}
+html[data-theme="dark"] [style*="-webkit-text-stroke"]{-webkit-text-stroke-color:color-mix(in srgb, currentColor 0%, #E8E6F0)!important;filter:none}
+html[data-theme="dark"] [style*="color:#0F8A5F"]{color:#5EE39A!important}
+</style><!-- MR-PATCH plain backticks --></head>
 <body>
 <x-dc>
 <helmet>
@@ -9719,6 +9730,15 @@ html[data-export] .rv-sec{content-visibility:visible!important}
 [data-fill-row]>*{flex:1 1 160px;min-width:min(100%,160px);box-sizing:border-box}
 [data-fill-row="170"]>*{flex-basis:170px}
 html[data-theme="dark"] mark{background:#6B5A16;color:#FFF7DC;}
+[data-case-cols][data-loaded="true"] > [data-case-right]{border-left:1px solid color-mix(in srgb, var(--ink) 22%, var(--card))}
+@media (max-width:760px){[data-case-cols][data-loaded="true"] > [data-case-right]{border-left:0}}
+/* MR-PATCH paper css */
+.rv-module .rv-table th[style*="--pp-bg"][style*="--pp-bg"],.rv-module[data-calm] .rv-table th[style*="--pp-bg"][style*="--pp-bg"]{background:var(--pp-bg)!important;color:var(--pp-tx)!important;border-bottom:2px solid var(--pp-ln)!important}
+.rv-module .rv-table td[style*="--pp-bg"][style*="--pp-bg"],.rv-module[data-calm] .rv-table td[style*="--pp-bg"][style*="--pp-bg"],.rv-module[data-calm] .rv-table tbody tr:hover td[style*="--pp-bg"][style*="--pp-bg"],.rv-module .rv-table tbody tr:hover td[style*="--pp-bg"][style*="--pp-bg"]{background:var(--pp-bg)!important;color:var(--pp-tx)!important}
+.rv-table>div[style*="--pp-hd"]>div:first-child{font-size:0.95rem!important;letter-spacing:.02em!important;text-transform:none!important;opacity:1!important;color:var(--pp-hlab)!important;font-weight:800!important}
+.rv-table>div[style*="--pp-hd"]>div:last-child{color:var(--pp-htt)!important;font-weight:600!important}
+.rv-module[data-calm] .rv-table>div[style*="--pp-hd"]{border-left:0!important}
+
 /* MR-PATCH dark css: rail, case chart tags, chips on light cards */
 html[data-theme="dark"] .rv-rail button[data-rail-item="on"] strong,html[data-theme="dark"] .rv-rail button[data-rail-item="on"] span{color:var(--ac-dk)!important}
 html[data-theme="dark"] [data-case-chart] div[style*="padding: 10px 4px"]{filter:brightness(1.75)}
@@ -10185,6 +10205,8 @@ body::-webkit-scrollbar-thumb:hover{background:color-mix(in srgb, var(--ac) 58%,
                     </sc-for>
                   </ul>
                 </sc-if>
+
+                <sc-if value="{{ b.isDrugMap }}">{{ b.dmEl }}</sc-if>
 
                 <sc-if value="{{ b.isFolders }}">
                   <div data-folders="1" data-folder-look="{{ b.folderLook }}" style="{{ b.stackStyle }}">
@@ -10775,6 +10797,7 @@ body::-webkit-scrollbar-thumb:hover{background:color-mix(in srgb, var(--ac) 58%,
                 <sc-if value="{{ b.isCompare }}">
                   <div style="display:flex;flex-direction:column;gap:10px">
                     <div class="rv-card" style="background:var(--card);border:1px solid var(--card-line);border-radius:18px;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.05),0 4px 14px rgba(0,0,0,.06);font-family:var(--f-sans)">
+                      <div data-cmp-title="" style="display:flex;flex-direction:column;gap:3px;padding:13px 16px 11px;border-bottom:1px solid var(--card-line);box-shadow:inset 4px 0 0 var(--ac-solid)"><span style="font-size:0.64rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ac-dk)">{{ b.cmpKicker }}</span><span style="font-size:clamp(1rem,1.6vw,1.12rem);font-weight:700;letter-spacing:-.015em;line-height:1.3;color:var(--ink);text-wrap:pretty">{{ b.cmpTitle }}</span></div>
                       <div style="padding:10px 12px 8px;background:color-mix(in srgb, var(--ink) 3%, var(--card))">
                         <div style="{{ b.cmpGridStyle }}">
                           <sc-for list="{{ b.cmpHeads }}" as="h" hint-placeholder-count="2">
@@ -10994,7 +11017,7 @@ body::-webkit-scrollbar-thumb:hover{background:color-mix(in srgb, var(--ac) 58%,
                           <div style="display:flex;flex-direction:column;gap:2px;padding:7px 14px;border-right:1px solid color-mix(in srgb, var(--ink) 22%, var(--card));min-width:0"><span style="font-family:var(--f-mono);font-size:0.62rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)">{{ pf.k }}</span><span style="font-size:0.9rem;font-weight:600;color:var(--ink);overflow-wrap:anywhere">{{ pf.v }}</span></div>
                         </sc-for>
                       </div></sc-if>
-                      <sc-if value="{{ b.hasStory }}">
+                      <div data-case-cols="" data-loaded="{{ b.caseLoaded }}" style="{{ b.caseInnerStyle }}"><div data-case-left="" style="min-width:0"><sc-if value="{{ b.hasStory }}">
                         <div style="padding:8px 14px 10px;border-bottom:1px solid color-mix(in srgb, var(--ink) 22%, var(--card))"><div style="font-family:var(--f-mono);font-size:0.62rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:2px">Chief complaint / HPI</div><div style="color:var(--ink);font-size:0.9rem;line-height:26px;text-wrap:pretty"><sc-for list="{{ b.storyParts }}" as="s" hint-placeholder-count="1"><sc-if value="{{ s.plain }}" hint-placeholder-val="{{ true }}">{{ s.t }}</sc-if><sc-if value="{{ s.sub }}"><span style="{{ s.subStyle }}">{{ s.t }}</span></sc-if><sc-if value="{{ s.term }}"><strong style="color:var(--ac-dk);font-weight:600">{{ s.t }}</strong></sc-if><sc-if value="{{ s.alt }}"><strong style="color:var(--comp-tx);font-weight:600;border-bottom:1.5px dotted var(--comp-ul)">{{ s.t }}</strong></sc-if><sc-if value="{{ s.hl }}"><mark style="background:var(--hl-bg);color:var(--ink);padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.mk }}"><mark style="background:var(--gold-bg);color:var(--gold-fg);font-weight:600;padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.qa }}"><mark style="background:var(--err-bg);color:var(--err-fg);font-weight:600;border-bottom:1.5px dotted var(--err-fg);padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.mono }}"><span style="font-family:var(--f-mono);font-size:.86em;background:var(--ac-06);padding:1px 4px;border-radius:4px">{{ s.t }}</span></sc-if><sc-if value="{{ s.tag }}"><span style="{{ s.tagStyle }}">{{ s.t }}</span></sc-if><sc-if value="{{ s.umk }}"><span style="{{ s.umkStyle }}">{{ s.t }}</span></sc-if></sc-for></div></div>
                       </sc-if>
                       <sc-if value="{{ b.hasVitals }}">
@@ -11005,7 +11028,7 @@ body::-webkit-scrollbar-thumb:hover{background:color-mix(in srgb, var(--ac) 58%,
                           </sc-for>
                         </div></div>
                       </sc-if>
-                      <sc-if value="{{ b.hasSegs }}">
+                      </div><div data-case-right="" style="min-width:0;align-self:stretch"><sc-if value="{{ b.hasSegs }}">
                         <sc-for list="{{ b.segs }}" as="sg" hint-placeholder-count="2">
                           <div style="display:grid;grid-template-columns:62px minmax(0,1fr);border-bottom:1px solid color-mix(in srgb, var(--ink) 22%, var(--card))"><div style="{{ sg.tagStyle }}">{{ sg.tag }}</div><div style="padding:8px 14px;color:var(--ink);font-size:0.86rem;line-height:1.55;text-wrap:pretty"><sc-for list="{{ sg.parts }}" as="s" hint-placeholder-count="1"><sc-if value="{{ s.plain }}" hint-placeholder-val="{{ true }}">{{ s.t }}</sc-if><sc-if value="{{ s.sub }}"><span style="{{ s.subStyle }}">{{ s.t }}</span></sc-if><sc-if value="{{ s.term }}"><strong style="color:var(--ac-dk);font-weight:600">{{ s.t }}</strong></sc-if><sc-if value="{{ s.alt }}"><strong style="color:var(--comp-tx);font-weight:600;border-bottom:1.5px dotted var(--comp-ul)">{{ s.t }}</strong></sc-if><sc-if value="{{ s.hl }}"><mark style="background:var(--hl-bg);color:var(--ink);padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.mk }}"><mark style="background:var(--gold-bg);color:var(--gold-fg);font-weight:600;padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.qa }}"><mark style="background:var(--err-bg);color:var(--err-fg);font-weight:600;border-bottom:1.5px dotted var(--err-fg);padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.mono }}"><span style="font-family:var(--f-mono);font-size:.86em;background:var(--ac-06);padding:1px 4px;border-radius:4px">{{ s.t }}</span></sc-if><sc-if value="{{ s.tag }}"><span style="{{ s.tagStyle }}">{{ s.t }}</span></sc-if><sc-if value="{{ s.umk }}"><span style="{{ s.umkStyle }}">{{ s.t }}</span></sc-if></sc-for></div></div>
                         </sc-for>
@@ -11015,11 +11038,11 @@ body::-webkit-scrollbar-thumb:hover{background:color-mix(in srgb, var(--ac) 58%,
                           <div style="display:grid;grid-template-columns:minmax(80px,34%) minmax(0,1fr);border-bottom:1px solid color-mix(in srgb, var(--ink) 22%, var(--card))"><div style="{{ r.kStyle }}">{{ r.k }}</div><div style="{{ r.vStyle }}"><sc-for list="{{ r.vParts }}" as="s" hint-placeholder-count="1"><sc-if value="{{ s.plain }}" hint-placeholder-val="{{ true }}">{{ s.t }}</sc-if><sc-if value="{{ s.sub }}"><span style="{{ s.subStyle }}">{{ s.t }}</span></sc-if><sc-if value="{{ s.term }}"><strong style="color:var(--ac-dk);font-weight:600">{{ s.t }}</strong></sc-if><sc-if value="{{ s.alt }}"><strong style="color:var(--comp-tx);font-weight:600;border-bottom:1.5px dotted var(--comp-ul)">{{ s.t }}</strong></sc-if><sc-if value="{{ s.hl }}"><mark style="background:var(--hl-bg);color:var(--ink);padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.mk }}"><mark style="background:var(--gold-bg);color:var(--gold-fg);font-weight:600;padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.qa }}"><mark style="background:var(--err-bg);color:var(--err-fg);font-weight:600;border-bottom:1.5px dotted var(--err-fg);padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.mono }}"><span style="font-family:var(--f-mono);font-size:.86em;background:var(--ac-06);padding:1px 4px;border-radius:4px">{{ s.t }}</span></sc-if><sc-if value="{{ s.tag }}"><span style="{{ s.tagStyle }}">{{ s.t }}</span></sc-if><sc-if value="{{ s.umk }}"><span style="{{ s.umkStyle }}">{{ s.t }}</span></sc-if></sc-for></div></div>
                         </sc-for>
                       </sc-if>
-                    </div></sc-if>
-                    <sc-if value="{{ b.hasBody }}"><div style="display:flex;flex-direction:column;gap:14px;padding:14px 18px 14px;min-width:0">
+                    </div></div></div></sc-if>
+                    <sc-if value="{{ b.hasBody }}"><div data-case-body="" style="{{ b.caseBodyStyle }}">
                       <sc-if value="{{ b.noChart }}"><span style="font-family:var(--f-mono);font-size:0.66rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ac-dk)"><sc-for list="{{ b.labelParts }}" as="s" hint-placeholder-count="1"><sc-if value="{{ s.plain }}" hint-placeholder-val="{{ true }}">{{ s.t }}</sc-if><sc-if value="{{ s.sub }}"><span style="{{ s.subStyle }}">{{ s.t }}</span></sc-if><sc-if value="{{ s.term }}"><strong style="color:var(--ac-dk);font-weight:600">{{ s.t }}</strong></sc-if><sc-if value="{{ s.alt }}"><strong style="color:var(--comp-tx);font-weight:600;border-bottom:1.5px dotted var(--comp-ul)">{{ s.t }}</strong></sc-if><sc-if value="{{ s.hl }}"><mark style="background:var(--hl-bg);color:var(--ink);padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.mk }}"><mark style="background:var(--gold-bg);color:var(--gold-fg);font-weight:600;padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.qa }}"><mark style="background:var(--err-bg);color:var(--err-fg);font-weight:600;border-bottom:1.5px dotted var(--err-fg);padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.mono }}"><span style="font-family:var(--f-mono);font-size:.86em;background:var(--ac-06);padding:1px 4px;border-radius:4px">{{ s.t }}</span></sc-if><sc-if value="{{ s.tag }}"><span style="{{ s.tagStyle }}">{{ s.t }}</span></sc-if><sc-if value="{{ s.umk }}"><span style="{{ s.umkStyle }}">{{ s.t }}</span></sc-if></sc-for></span></sc-if>
                       <sc-if value="{{ b.hasLead }}"><div style="color:var(--ink);font-size:0.95rem;line-height:1.6;text-wrap:pretty"><sc-for list="{{ b.leadParts }}" as="s" hint-placeholder-count="1"><sc-if value="{{ s.plain }}" hint-placeholder-val="{{ true }}">{{ s.t }}</sc-if><sc-if value="{{ s.sub }}"><span style="{{ s.subStyle }}">{{ s.t }}</span></sc-if><sc-if value="{{ s.term }}"><strong style="color:var(--ac-dk);font-weight:600">{{ s.t }}</strong></sc-if><sc-if value="{{ s.alt }}"><strong style="color:var(--comp-tx);font-weight:600;border-bottom:1.5px dotted var(--comp-ul)">{{ s.t }}</strong></sc-if><sc-if value="{{ s.hl }}"><mark style="background:var(--hl-bg);color:var(--ink);padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.mk }}"><mark style="background:var(--gold-bg);color:var(--gold-fg);font-weight:600;padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.qa }}"><mark style="background:var(--err-bg);color:var(--err-fg);font-weight:600;border-bottom:1.5px dotted var(--err-fg);padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.mono }}"><span style="font-family:var(--f-mono);font-size:.86em;background:var(--ac-06);padding:1px 4px;border-radius:4px">{{ s.t }}</span></sc-if><sc-if value="{{ s.tag }}"><span style="{{ s.tagStyle }}">{{ s.t }}</span></sc-if><sc-if value="{{ s.umk }}"><span style="{{ s.umkStyle }}">{{ s.t }}</span></sc-if></sc-for></div></sc-if>
-                      <sc-if value="{{ b.hasQuestion }}" hint-placeholder-val="{{ true }}"><div style="display:flex;gap:10px;align-items:flex-start"><span style="flex:none;display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--ink);color:var(--card);font-weight:700;font-size:0.9rem">?</span><div style="color:var(--ink);font-weight:600;font-size:1.15rem;line-height:1.35;letter-spacing:-.01em;text-wrap:pretty"><sc-for list="{{ b.questionParts }}" as="s" hint-placeholder-count="1"><sc-if value="{{ s.plain }}" hint-placeholder-val="{{ true }}">{{ s.t }}</sc-if><sc-if value="{{ s.sub }}"><span style="{{ s.subStyle }}">{{ s.t }}</span></sc-if><sc-if value="{{ s.term }}"><strong style="color:var(--ac-dk);font-weight:600">{{ s.t }}</strong></sc-if><sc-if value="{{ s.alt }}"><strong style="color:var(--comp-tx);font-weight:600;border-bottom:1.5px dotted var(--comp-ul)">{{ s.t }}</strong></sc-if><sc-if value="{{ s.hl }}"><mark style="background:var(--hl-bg);color:var(--ink);padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.mk }}"><mark style="background:var(--gold-bg);color:var(--gold-fg);font-weight:600;padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.qa }}"><mark style="background:var(--err-bg);color:var(--err-fg);font-weight:600;border-bottom:1.5px dotted var(--err-fg);padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.mono }}"><span style="font-family:var(--f-mono);font-size:.86em;background:var(--ac-06);padding:1px 4px;border-radius:4px">{{ s.t }}</span></sc-if><sc-if value="{{ s.tag }}"><span style="{{ s.tagStyle }}">{{ s.t }}</span></sc-if><sc-if value="{{ s.umk }}"><span style="{{ s.umkStyle }}">{{ s.t }}</span></sc-if></sc-for></div></div></sc-if>
+                      <sc-if value="{{ b.isMultiQ }}"><div data-multiq="" style="display:flex;flex-direction:column"><div style="font-size:0.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:2px">Answer each before revealing</div><sc-for list="{{ b.qList }}" as="q" hint-placeholder-count="2"><div style="{{ q.row }}"><span style="{{ q.badge }}">{{ q.n }}</span><div style="color:var(--ink);font-weight:600;font-size:1.08rem;line-height:1.4;letter-spacing:-.01em;text-wrap:pretty">{{ q.t }}</div></div></sc-for></div></sc-if><sc-if value="{{ b.hasSingleQ }}" hint-placeholder-val="{{ true }}"><div style="display:flex;gap:10px;align-items:flex-start"><span style="flex:none;display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--ink);color:var(--card);font-weight:700;font-size:0.9rem">?</span><div style="color:var(--ink);font-weight:600;font-size:1.15rem;line-height:1.35;letter-spacing:-.01em;text-wrap:pretty"><sc-for list="{{ b.questionParts }}" as="s" hint-placeholder-count="1"><sc-if value="{{ s.plain }}" hint-placeholder-val="{{ true }}">{{ s.t }}</sc-if><sc-if value="{{ s.sub }}"><span style="{{ s.subStyle }}">{{ s.t }}</span></sc-if><sc-if value="{{ s.term }}"><strong style="color:var(--ac-dk);font-weight:600">{{ s.t }}</strong></sc-if><sc-if value="{{ s.alt }}"><strong style="color:var(--comp-tx);font-weight:600;border-bottom:1.5px dotted var(--comp-ul)">{{ s.t }}</strong></sc-if><sc-if value="{{ s.hl }}"><mark style="background:var(--hl-bg);color:var(--ink);padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.mk }}"><mark style="background:var(--gold-bg);color:var(--gold-fg);font-weight:600;padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.qa }}"><mark style="background:var(--err-bg);color:var(--err-fg);font-weight:600;border-bottom:1.5px dotted var(--err-fg);padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.mono }}"><span style="font-family:var(--f-mono);font-size:.86em;background:var(--ac-06);padding:1px 4px;border-radius:4px">{{ s.t }}</span></sc-if><sc-if value="{{ s.tag }}"><span style="{{ s.tagStyle }}">{{ s.t }}</span></sc-if><sc-if value="{{ s.umk }}"><span style="{{ s.umkStyle }}">{{ s.t }}</span></sc-if></sc-for></div></div></sc-if>
                       <sc-if value="{{ b.hasQFig }}">{{ b.qFigEl }}</sc-if>
                       <sc-if value="{{ b.hasOpts }}">
                         <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px">
@@ -11036,7 +11059,7 @@ body::-webkit-scrollbar-thumb:hover{background:color-mix(in srgb, var(--ac) 58%,
                         <div data-rat="" style="{{ b.ratBoxStyle }}">
                           <div style="display:flex;align-items:center;flex-wrap:wrap;gap:8px">
                             <span style="{{ b.verdictStyle }}">{{ b.verdict }}</span>
-                            <span style="color:var(--ink);font-weight:600">{{ b.answer }}</span>
+                            <sc-if value="{{ b.singleA }}" hint-placeholder-val="{{ true }}"><span style="color:var(--ink);font-weight:600">{{ b.answer }}</span></sc-if></div><sc-if value="{{ b.isMultiA }}"><div style="display:flex;flex-direction:column;gap:8px"><sc-for list="{{ b.aList }}" as="q" hint-placeholder-count="2"><div style="display:flex;gap:10px;align-items:flex-start"><span style="{{ q.badge }}">{{ q.n }}</span><span style="color:var(--ink);font-weight:600;line-height:1.45">{{ q.t }}</span></div></sc-for></div></sc-if><div style="display:none">
                           </div>
                           <sc-if value="{{ b.hasAFig }}">{{ b.aFigEl }}</sc-if>
                           <div style="color:var(--ink);text-wrap:pretty" data-rationale=""><sc-for list="{{ b.rationaleParts }}" as="s" hint-placeholder-count="1"><sc-if value="{{ s.plain }}" hint-placeholder-val="{{ true }}">{{ s.t }}</sc-if><sc-if value="{{ s.sub }}"><span style="{{ s.subStyle }}">{{ s.t }}</span></sc-if><sc-if value="{{ s.term }}"><strong style="color:var(--ac-dk);font-weight:600">{{ s.t }}</strong></sc-if><sc-if value="{{ s.alt }}"><strong style="color:var(--comp-tx);font-weight:600;border-bottom:1.5px dotted var(--comp-ul)">{{ s.t }}</strong></sc-if><sc-if value="{{ s.hl }}"><mark style="background:var(--hl-bg);color:var(--ink);padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.mk }}"><mark style="background:var(--gold-bg);color:var(--gold-fg);font-weight:600;padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.qa }}"><mark style="background:var(--err-bg);color:var(--err-fg);font-weight:600;border-bottom:1.5px dotted var(--err-fg);padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.mono }}"><span style="font-family:var(--f-mono);font-size:.86em;background:var(--ac-06);padding:1px 4px;border-radius:4px">{{ s.t }}</span></sc-if><sc-if value="{{ s.tag }}"><span style="{{ s.tagStyle }}">{{ s.t }}</span></sc-if><sc-if value="{{ s.umk }}"><span style="{{ s.umkStyle }}">{{ s.t }}</span></sc-if></sc-for></div>
@@ -11246,6 +11269,14 @@ body::-webkit-scrollbar-thumb:hover{background:color-mix(in srgb, var(--ac) 58%,
         </sc-if>
         </sc-if>
       </div>
+      <sc-if value="{{ hasQSecs }}">
+      <div data-q-secnav="" style="display:flex;flex-direction:column;gap:6px;padding:14px 12px;border-radius:18px;background:var(--surface);box-shadow:0 0 0 0.5px color-mix(in srgb, var(--ink) 9%, transparent),0 8px 24px -16px rgba(0,0,0,.22);max-height:46vh;overflow-y:auto">
+        <span style="font-size:0.66rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding:0 4px 2px">Sections</span>
+        <sc-for list="{{ qSecList }}" as="qs" hint-placeholder-count="0">
+          <button onClick="{{ qs.onClick }}" style="display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px;align-items:center;text-align:left;width:100%;padding:7px 8px;border:0;border-radius:10px;cursor:pointer;background:transparent;font-family:var(--f-sans);font-size:0.76rem;color:var(--ink)" style-hover="background:var(--ac-06)"><span style="font-family:var(--f-mono);font-size:0.66rem;font-weight:700;color:var(--ac-dk);min-width:26px">{{ qs.num }}</span><span style="font-weight:600;line-height:1.3;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">{{ qs.title }}</span><span style="{{ qs.valStyle }}">{{ qs.val }}</span></button>
+        </sc-for>
+      </div>
+      </sc-if>
       <div style="display:grid;grid-template-columns:minmax(0,1fr);gap:8px">
         <sc-if value="{{ notExam }}" hint-placeholder-val="{{ true }}">
         <button onClick="{{ toggleReport }}" title="Accuracy by quiz type, level and section" style="display:inline-flex;align-items:center;justify-content:center;gap:6px;height:34px;line-height:1;white-space:nowrap;box-sizing:border-box;padding:0 12px;border:0;border-radius:10px;cursor:pointer;font-family:var(--f-sans);font-size:0.74rem;font-weight:600;grid-column:1/-1;background:var(--surface);color:var(--ink);box-shadow:inset 0 0 0 0.5px color-mix(in srgb, var(--ink) 14%, transparent)" style-active="transform:scale(.97)">{{ reportBtnLabel }}</button>
@@ -11404,16 +11435,18 @@ body::-webkit-scrollbar-thumb:hover{background:color-mix(in srgb, var(--ac) 58%,
     <sc-for list="{{ quizCards }}" as="c" hint-placeholder-count="1">
       <div style="{{ qNav.animStyle }}">
       <sc-if value="{{ c.hasSecHead }}">
-        <div data-q-sechead="" style="display:flex;align-items:baseline;gap:10px;margin:10px 2px 12px;padding-bottom:8px;border-bottom:2px solid var(--ink);font-family:var(--f-sans)">
-          <span style="font-family:var(--f-mono);font-size:0.68rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap">Section</span>
-          <span style="min-width:0;font-size:clamp(1rem,1.7vw,1.16rem);font-weight:700;letter-spacing:-.015em;line-height:1.3;color:var(--ink);text-wrap:pretty">{{ c.secHead }}</span>
+        <div data-q-sechead="" id="{{ c.secAnchor }}" style="display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;align-items:center;margin:18px 0 14px;padding:14px 16px;border-radius:16px;background:var(--surface);box-shadow:inset 4px 0 0 var(--ac-solid),0 0 0 0.5px color-mix(in srgb, var(--ink) 9%, transparent);font-family:var(--f-sans)">
+          <span style="grid-row:span 3;display:inline-flex;align-items:center;justify-content:center;min-width:46px;height:46px;padding:0 8px;box-sizing:border-box;border-radius:13px;background:var(--ac-solid);color:#fff;font-family:var(--f-mono);font-size:0.95rem;font-weight:700">{{ c.secNum }}</span>
+          <span style="font-size:0.64rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ac-dk)">Section {{ c.secNum }}</span>
+          <span style="min-width:0;font-size:clamp(1.02rem,1.7vw,1.2rem);font-weight:700;letter-spacing:-.015em;line-height:1.3;color:var(--ink);text-wrap:pretty">{{ c.secTitle }}</span>
+          <span style="display:flex;flex-direction:column;gap:6px;font-size:0.74rem;color:var(--muted)">{{ c.secMeta }}<span style="display:block;height:4px;border-radius:4px;background:color-mix(in srgb, var(--ink) 8%, transparent);overflow:hidden"><span style="{{ c.secBarStyle }};display:block"></span></span></span>
         </div>
       </sc-if>
       <div data-q-pair="" style="display:grid;gap:14px;align-items:start">
       <div data-q-col="" style="display:flex;flex-direction:column;min-width:0">
       <div style="{{ c.cardStyle }}">
         <div data-q-index="{{ c.qid }}" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 10px;margin-bottom:7px">
-          <div style="display:flex;align-items:center;gap:9px;font-family:var(--f-sans);font-size:0.66rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);white-space:nowrap"><span style="flex:0 0 auto;color:var(--muted);font-family:var(--f-sans);font-size:0.82rem;font-weight:600;letter-spacing:0">{{ c.numOnly }}</span>{{ c.numTotal }}<sc-if value="{{ c.hasLvl }}"><span title="{{ c.lvlTitle }}" style="{{ c.lvlStyle }}">{{ c.lvlLabel }}</span></sc-if><sc-if value="{{ c.hasSrc }}"><span title="Source section" style="font-family:var(--f-mono);font-size:0.66rem;font-weight:600;letter-spacing:.02em;text-transform:none;padding:2px 7px;border-radius:16px;background:var(--ac-10);color:var(--ac-dk)">{{ c.src }}</span></sc-if></div>
+          <div style="display:flex;align-items:center;gap:9px;font-family:var(--f-sans);font-size:0.66rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);white-space:nowrap"><span style="flex:0 0 auto;color:var(--ink);font-family:var(--f-sans);font-size:0.86rem;font-weight:700;letter-spacing:0">{{ c.numOnly }}</span>{{ c.numTotal }}<span style="font-family:var(--f-sans);font-size:0.62rem;font-weight:600;letter-spacing:.06em;padding:2px 7px;border-radius:999px;background:color-mix(in srgb, var(--ink) 6%, transparent);color:var(--muted)">{{ c.secPosLabel }}</span><sc-if value="{{ c.hasLvl }}"><span title="{{ c.lvlTitle }}" style="{{ c.lvlStyle }}">{{ c.lvlLabel }}</span></sc-if><sc-if value="{{ c.hasSrc }}"><span title="Source section" style="font-family:var(--f-mono);font-size:0.66rem;font-weight:600;letter-spacing:.02em;text-transform:none;padding:2px 7px;border-radius:16px;background:var(--ac-10);color:var(--ac-dk)">{{ c.src }}</span></sc-if></div>
           <sc-if value="{{ c.hasAttempts }}"><span style="font-family:var(--f-sans);font-size:0.66rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--gold-fg);background:var(--gold-bg);border:1px solid var(--gold-line);padding:3px 8px;border-radius:999px;white-space:nowrap">{{ c.attemptLabel }}</span></sc-if>
           <sc-if value="{{ c.showRetry }}"><button onClick="{{ c.onRetry }}" style="font-family:var(--f-sans);font-size:0.66rem;font-weight:600;padding:4px 10px;border-radius:10px;cursor:pointer;border:1px solid color-mix(in srgb, var(--ac) 22%, var(--line));background:var(--surface);color:var(--ac-dk)" style-hover="background:var(--ac-10)">Try again</button></sc-if>
         </div>
@@ -11444,9 +11477,27 @@ body::-webkit-scrollbar-thumb:hover{background:color-mix(in srgb, var(--ac) 58%,
             <button onClick="{{ c.onToggleRat }}" style="font-family:var(--f-sans);font-size:0.74rem;font-weight:600;padding:7px 14px;border-radius:10px;cursor:pointer;border:0;box-shadow:inset 0 0 0 0.5px var(--ac-30);background:var(--ac-06);color:var(--ac-dk);text-align:left" style-hover="background:var(--ac-10)">{{ c.ratBtnLabel }}</button>
           </sc-if>
           <sc-if value="{{ c.showRationale }}">
-            <div style="background:var(--rat-bg);border:0;border-radius:10px;padding:11px 14px;animation:card-in .4s cubic-bezier(.22,1.04,.3,1) both;font-family:var(--f-sans);font-size:0.82rem;line-height:1.6;color:var(--rat-fg)">
-              <span style="display:block;margin-bottom:4px;font-size:0.66rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--rat-lb)">Rationale</span>
-              {{ c.r }}
+            <div data-rat2="" style="display:flex;flex-direction:column;gap:12px;background:var(--rat-bg);border:0;border-radius:14px;padding:14px 16px 16px;animation:card-in .4s cubic-bezier(.22,1.04,.3,1) both;font-family:var(--f-sans);font-size:0.86rem;line-height:1.6;color:var(--rat-fg)">
+              <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px">
+                <span style="font-size:0.66rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--rat-lb)">Rationale</span>
+                <span style="display:inline-flex;align-items:center;gap:8px;padding:4px 10px 4px 4px;border-radius:999px;background:color-mix(in srgb, var(--surface) 70%, var(--rat-bg));font-size:0.78rem;font-weight:600;color:var(--rat-fg)"><span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:999px;background:var(--case-fg);color:#fff;font-family:var(--f-mono);font-size:0.72rem;font-weight:700">{{ c.ratAnsLetter }}</span>{{ c.ratAnsText }}</span>
+              </div>
+              <div style="display:flex;flex-direction:column;gap:4px">
+                <span style="font-size:0.7rem;font-weight:700;letter-spacing:.04em;color:var(--rat-lb)">Why {{ c.ratAnsLetter }} is correct</span>
+                <div style="text-wrap:pretty">{{ c.r }}</div>
+              </div>
+              <sc-if value="{{ c.hasWhy }}">
+                <div style="display:flex;flex-direction:column;gap:7px">
+                  <span style="font-size:0.7rem;font-weight:700;letter-spacing:.04em;color:var(--rat-lb)">Why the other choices are wrong</span>
+                  <sc-for list="{{ c.whyRows }}" as="wr" hint-placeholder-count="0">
+                    <div style="{{ wr.rowStyle }}">
+                      <span style="{{ wr.badgeStyle }}">{{ wr.letter }}</span>
+                      <span style="display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-weight:700;line-height:1.4;color:var(--rat-fg)">{{ wr.text }}<sc-if value="{{ wr.pick }}"><span style="font-size:0.6rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:2px 7px;border-radius:999px;background:#C02626;color:#fff">Your pick</span></sc-if></span>
+                      <span style="font-size:0.82rem;line-height:1.55;color:var(--rat-fg);opacity:.92;text-wrap:pretty">{{ wr.why }}</span>
+                    </div>
+                  </sc-for>
+                </div>
+              </sc-if>
             </div>
           </sc-if>
           <sc-if value="{{ c.hasErrTags }}">
@@ -11633,6 +11684,48 @@ function PKEY(k){ return "reviewer:" + PERIOD + ":" + k; }
      Preventive, Family, and Community Medicine  PFCM21 .... #C08A0B
      Physician-Patient Relationships (Bioethics)  PPR21 .... #168A36   */
 /* Reference module rendered by the Templates tab — real blocks through the real renderer. */
+/* MR-PATCH drugmap */
+function buildDrugMap(b){
+  var h = React.createElement, cls = b.classes || [], ramp = subjRamp(Math.max(cls.length, 2), true);
+  var strip = function(t){ return String(t == null ? "" : t).replace(/\*\*|==|~~|`|%%|!!|\{(?:MK|OT|BK|HL)\}/g, "").trim(); };
+  var nDrugs = cls.reduce(function(a, c){ return a + (c.drugs || []).length; }, 0);
+  var uid = "dm-" + Math.random().toString(36).slice(2, 7);
+  var chip = function(txt, k){ return h("span", {key:k, style:{display:"inline-flex", alignItems:"center", gap:6, fontSize:"0.72rem", fontWeight:700, letterSpacing:".04em", padding:"5px 11px", borderRadius:999, background:"var(--ac-06)", color:"var(--ac-dk)", border:"1px solid color-mix(in srgb, var(--ac) 28%, transparent)"}}, txt); };
+  var capsule = function(c){ return h("svg", {width:26, height:12, viewBox:"0 0 26 12", "aria-hidden":"true", style:{flex:"none", marginTop:5}},
+    h("rect", {x:0.75, y:0.75, width:24.5, height:10.5, rx:5.25, fill:"var(--card)", stroke:c, strokeWidth:1.5}),
+    h("path", {d:"M6 0.75 H13 V11.25 H6 A5.25 5.25 0 0 1 6 0.75 Z", fill:c})); };
+  var index = h("div", {style:{display:"flex", flexWrap:"wrap", gap:7, margin:"14px 0 18px"}}, cls.map(function(c, i){
+    var col = ramp[i][0];
+    return h("button", {key:i, type:"button", onClick:function(){ var el = document.getElementById(uid + "-" + i); if(el) el.scrollIntoView({behavior:"smooth", block:"start"}); },
+      style:{display:"inline-flex", alignItems:"center", gap:7, cursor:"pointer", fontFamily:"var(--f-sans)", fontSize:"0.78rem", fontWeight:600, color:"var(--ink)", background:"color-mix(in srgb, " + col + " 9%, var(--card))", border:"1px solid color-mix(in srgb, " + col + " 35%, transparent)", borderRadius:999, padding:"6px 12px 6px 8px"}},
+      h("span", {style:{width:9, height:9, borderRadius:999, background:col, flex:"none"}}), strip(c.name));
+  }));
+  var cards = h("div", {style:{display:"grid", gridTemplateColumns:"repeat(auto-fill, minmax(min(100%, 300px), 1fr))", gap:14, alignItems:"start"}}, cls.map(function(c, i){
+    var col = ramp[i][0], ds = c.drugs || [];
+    return h("div", {key:i, id:uid + "-" + i, style:{scrollMarginTop:96, borderRadius:16, overflow:"hidden", background:"color-mix(in srgb, " + col + " 5%, var(--card))", border:"1px solid color-mix(in srgb, " + col + " 30%, transparent)", boxShadow:"0 10px 26px -20px " + col}},
+      h("div", {style:{display:"flex", alignItems:"center", gap:11, padding:"13px 15px", color:"#fff", background:"linear-gradient(120deg, " + col + " 0%, color-mix(in srgb, " + col + " 70%, #120a20) 100%)"}},
+        h("span", {style:{fontFamily:"var(--f-mono)", fontSize:"0.78rem", fontWeight:700, width:30, height:30, borderRadius:9, display:"inline-flex", alignItems:"center", justifyContent:"center", background:"rgba(255,255,255,.18)", border:"1px solid rgba(255,255,255,.35)", flex:"none"}}, (i < 9 ? "0" : "") + (i + 1)),
+        h("span", {style:{display:"flex", flexDirection:"column", minWidth:0, flex:1}},
+          h("span", {style:{fontSize:"0.98rem", fontWeight:700, letterSpacing:"-.01em", lineHeight:1.2}}, strip(c.name)),
+          c.sec ? h("span", {style:{fontSize:"0.66rem", fontWeight:700, letterSpacing:".12em", textTransform:"uppercase", opacity:.82, marginTop:3}}, strip(c.sec)) : null),
+        h("span", {style:{fontSize:"0.7rem", fontWeight:700, padding:"4px 9px", borderRadius:999, background:"rgba(255,255,255,.2)", flex:"none"}}, ds.length + (ds.length === 1 ? " drug" : " drugs"))),
+      h("div", {style:{padding:"6px 15px 10px"}}, ds.map(function(d, j){
+        return h("div", {key:j, style:{display:"flex", gap:11, alignItems:"flex-start", padding:"10px 0", borderTop:j ? "1px dashed color-mix(in srgb, " + col + " 28%, transparent)" : "0"}},
+          capsule(col),
+          h("span", {style:{display:"flex", flexDirection:"column", gap:2, minWidth:0}},
+            h("span", {style:{fontSize:"0.93rem", fontWeight:700, color:"color-mix(in srgb, " + col + " 55%, var(--ink))", lineHeight:1.3}}, strip(d[0])),
+            d[1] ? h("span", {style:{fontSize:"0.82rem", color:"var(--muted)", lineHeight:1.45}}, strip(d[1])) : null));
+      })));
+  }));
+  return h("div", {"data-drugmap":"1", className:"rv-card", style:{background:"var(--card)", border:"1px solid var(--card-line)", borderRadius:20, padding:"20px 20px 16px"}},
+    h("div", {style:{display:"flex", flexWrap:"wrap", alignItems:"flex-end", justifyContent:"space-between", gap:12}},
+      h("div", {style:{display:"flex", flexDirection:"column", gap:4}},
+        h("span", {style:{fontSize:"0.66rem", fontWeight:700, letterSpacing:".16em", textTransform:"uppercase", color:"var(--ac-dk)"}}, strip(b.kicker || "Drug atlas")),
+        h("span", {style:{fontSize:"1.35rem", fontWeight:700, letterSpacing:"-.02em", color:"var(--ink)", lineHeight:1.15}}, strip(b.title || "Drug classification"))),
+      h("div", {style:{display:"flex", gap:7, flexWrap:"wrap"}}, [chip(cls.length + " classes", "c"), chip(nDrugs + " drugs", "d")])),
+    index, cards,
+    b.caption ? h("div", {style:{marginTop:14, paddingTop:12, borderTop:"1px solid var(--card-line)", fontSize:"0.78rem", color:"var(--muted)", lineHeight:1.5}}, strip(b.caption)) : null);
+}
 var TEMPLATE_MOD = {
   id: "tpl",
   short: "REFERENCE \u00B7 Card Templates",
@@ -12011,6 +12104,15 @@ var TEMPLATE_MOD = {
       ]
     },
     {
+      id: "tpl-drugmap",
+      title: "Drug atlas (drugmap)",
+      blocks: [
+        {t:"prose", text:"The Compiled Drug Classification at the end of every PHARM20 module: one card per class in its ramp colour, drugs as capsule rows with a one-line discriminator, a clickable class index and class and drug counts on top."},
+        {t:"drugmap", kicker:"Drug atlas", title:"Drug classification, example", classes:[{name:"First class", sec:"Sec. II", drugs:[["Drug one","What sets it apart"],["Drug two","What sets it apart"]]},{name:"Second class", sec:"Sec. III", drugs:[["Drug three","What sets it apart"]]}], caption:"Read one card per class; tap a class in the index to jump to it."},
+        {t:"note", label:"How to ask", text:"\"compile the drugs as a drug atlas\" \u00b7 \"drugmap for this module\""}
+      ]
+    },
+    {
       id: "tpl-folders",
       title: "Folder tabs",
       blocks: [
@@ -12328,6 +12430,22 @@ function expandAcronyms(m){
   var res = Object.assign({}, m, {sections: secs});
   return res;
 }
+/* MR-PATCH rich rationale */
+function RICHEL(v){
+  var s = String(v == null ? "" : v);
+  if(!s) return "";
+  var h = React.createElement, out = [];
+  s.split(/(\*\*\*[^*]+\*\*\*|\*\*(?:[^*]|\*(?!\*))+\*\*|~~[^~]+~~|==[^=]+==|%%[^%]+%%|!![^!]+!!|`[^`]+`|\{(?:MK|OT|BK|HL)\})/g).forEach(function(p, i){
+    if(!p) return;
+    var m;
+    if((m = /^\*\*\*([^*]+)\*\*\*$/.exec(p)) || (m = /^\*\*([\s\S]+)\*\*$/.exec(p)) || (m = /^==([\s\S]+)==$/.exec(p)) || (m = /^%%([\s\S]+)%%$/.exec(p)) || (m = /^!!([\s\S]+)!!$/.exec(p))) out.push(h("strong", {key:i, style:{fontWeight:700}}, m[1]));
+    else if((m = /^~~([\s\S]+)~~$/.exec(p))) out.push(h("em", {key:i}, m[1]));
+    else if((m = /^`([\s\S]+)`$/.exec(p))) out.push(m[1]);
+    else if(/^\{(?:MK|OT|BK|HL)\}$/.test(p)) return;
+    else out.push(p);
+  });
+  return h(React.Fragment, null, out);
+}
 function subjRamp(n, vivid){
   var A = SUBJECT.accent || "#0F52BA", C = (COMPS[String(SUBJECT.id || "").split("-")[0]] || COMPS["patho20"])[0], out = [];
   for(var i = 0; i < n; i++){
@@ -12443,8 +12561,8 @@ function profileCard(b, o){
   o.pfBorder = "color-mix(in srgb, " + kc + " 55%, var(--surface))";
   o.pfHeadStyle = "background:color-mix(in srgb, " + kc + " 11%, var(--surface));border-bottom:1px solid color-mix(in srgb, " + kc + " 24%, var(--surface));padding:14px 18px 13px";
   o.pfBadgeStyle = "color:#fff;background:" + kc + ";border-radius:7px;padding:3px 8px";
-  o.pfTitleStyle = "font-family:var(--f-sans);font-size:1.45rem;font-weight:700;letter-spacing:-.015em;line-height:1.2;color:color-mix(in srgb, " + kc + " 85%, var(--ink))";
-  o.pfVars = ";--ac:" + kc + ";--ac-dk:color-mix(in srgb, " + kc + " 82%, var(--ink));--ac-06:color-mix(in srgb, " + kc + " 8%, transparent);--ac-12:color-mix(in srgb, " + kc + " 14%, transparent)";
+  o.pfTitleStyle = "font-family:var(--f-sans);font-size:1.45rem;font-weight:700;letter-spacing:-.015em;line-height:1.2;color:" + (document.documentElement.getAttribute("data-theme") === "dark" ? "color-mix(in srgb, " + kc + " 50%, #FFFFFF)" : "color-mix(in srgb, " + kc + " 85%, var(--ink))") + "";
+  o.pfVars = ";--ac:" + kc + ";--ac-dk:" + (document.documentElement.getAttribute("data-theme") === "dark" ? "color-mix(in srgb, " + kc + " 50%, #FFFFFF)" : "color-mix(in srgb, " + kc + " 82%, var(--ink))") + ";--ac-06:color-mix(in srgb, " + kc + " 8%, transparent);--ac-12:color-mix(in srgb, " + kc + " 14%, transparent)";
   o.pfParts = parts; o.pfMK = mk; o.pfHasSub = !!b.subtitle;
   o.pfHasNote = notes.length > 0; o.pfNoteParts = rich(notes.join(" "));
 }
@@ -12521,7 +12639,7 @@ function zoneStyle(c){
   return z ? "background:color-mix(in srgb, " + z + " 22%, transparent);box-shadow:inset 5px 0 0 " + z : "";
 }
 function isCmpTable(b){
-  if(!b || b.t !== "table") return false;
+  if(!b || b.t !== "table" || b.paper || b.widths) return false;
   var H = b.head || [], RW = b.rows || [];
   if(H.length < 3 || H.length > 4 || RW.length < 2 || RW.length > 10) return false;
   if(!/^(feature|item|)$/i.test(plainOf(H[0]))) return false;
@@ -13289,7 +13407,7 @@ class Component extends DCLogic {
       isList:  b.t === "list" && !b.ord,
       isListOrd: b.t === "list" && !!b.ord,
       isNote:  b.t === "note",
-      isFolders: b.t === "folders",
+      isFolders: b.t === "folders", isDrugMap: b.t === "drugmap", dmEl: b.t === "drugmap" ? buildDrugMap(b) : null,
       isKey:   b.t === "key",
       isAssess: b.t === "assess", isFlow: b.t === "flow" && !b.chart, isChart: b.t === "flow" && !!b.chart, isScale: b.t === "scale", isCfx: b.t === "causefx", isChecks: b.t === "checks",
       isMech:  b.t === "mech" && b.layout !== "vertical",
@@ -13330,6 +13448,9 @@ class Component extends DCLogic {
       if(m) src = m[1];
       if(!src || /^(figure|figrow|figtext)$/.test(b.t)) return;
       src = String(src).replace(/^Fig(?:ure)?\.?\s*No\.?\s*/i, "Figure No. ");
+      /* MR-PATCH chip only when figure exists */
+      try { if(!window.__FIGLBL){ var FL = {}; (SUBJECT.modules || []).forEach(function(md){ (md.sections || []).forEach(function(sc){ (sc.blocks || []).forEach(function(bk){ if(bk && bk.label && /^fig/.test(bk.t)) FL[bk.label] = 1; (bk && bk.figs || []).forEach(function(fg){ if(fg && fg.label) FL[fg.label] = 1; }); if(bk && bk.fig && bk.fig.label) FL[bk.fig.label] = 1; }); }); }); window.__FIGLBL = FL; } if(!window.__FIGLBL[src]) return; } catch(e){}
+      if(b.t === "table" || b.t === "columns" || b.t === "entity" || b.t === "test") return; /* MR-PATCH no tabulated chip */
       var verb = (b.t === "table" || b.t === "columns" || b.t === "entity" || b.t === "test") ? "Tabulated from" : (b.t === "list" || b.t === "key" || b.t === "prose") ? "Summarized from" : "Drawn from";
       o.hasFromFig = true; o.fromFigText = verb + " " + src;
       o.onFromFig = function(e){
@@ -13344,7 +13465,7 @@ class Component extends DCLogic {
       };
     })();
     function hasFigureAsset(slot){ return !!FIGURE_ASSETS[slot]; }
-    var KNOWN_BLOCKS = ["assess","flow","scale","checks","head","prose","list","note","key","mech","table","entity","test","case","figure","figrow","figtext","columns","folders","causefx","ai"];
+    var KNOWN_BLOCKS = ["assess","flow","scale","checks","head","prose","list","note","key","mech","table","entity","test","case","figure","figrow","figtext","columns","folders","causefx","ai","drugmap"];
     var problems = [];
     if(b.t === "ai" && !(b.items || []).length) problems.push("ai needs items");
     if(b.t === "causefx" && !(b.rows || []).length) problems.push("causefx needs rows");
@@ -13355,6 +13476,7 @@ class Component extends DCLogic {
     if(b.t === "columns" && !(b.cols || []).length) problems.push("columns needs cols");
     if(b.t === "mech" && b.branches && b.branches.length && !b.label) problems.push("mech with branches needs label");
     if(b.t === "folders" && !(b.tabs || []).length) problems.push("folders needs tabs");
+    if(b.t === "drugmap" && !(b.classes || []).length) problems.push("drugmap needs classes");
     if(KNOWN_BLOCKS.indexOf(b.t) === -1) problems.push('Unknown block type "' + b.t + '"');
     if(b.t === "assess" && !(b.ask || []).length && !(b.look || []).length) problems.push("assess needs ask or look");
     if(b.t === "flow" && !(b.nodes || b.groups || b.chart)) problems.push("flow needs nodes");
@@ -13759,6 +13881,10 @@ class Component extends DCLogic {
           }
         }
       }
+      /* MR-PATCH multi question */ var NQS = function(t){ t = String(t || ""); if(!/^\s*\**\s*1[.)]\s/.test(t) || !/\s2[.)]\s/.test(t)) return null; var it = t.replace(/^\s*\**\s*1[.)]\s+/, "").split(/\s+\d{1,2}[.)]\s+(?=\S)/).map(function(x){ return x.trim(); }).filter(Boolean); return it.length >= 2 ? it : null; };
+      var NQI = NQS(pr), NQA = NQS(b.answer), NQBADGE = "flex:none;display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:var(--ac-solid);color:#fff;font-weight:700;font-size:0.8rem";
+      o.isMultiQ = !!NQI; o.qList = NQI ? NQI.map(function(x, k){ return {n: k + 1, t: plainOf(x), badge: NQBADGE, row: "display:flex;gap:12px;align-items:flex-start;padding:12px 0;" + (k ? "border-top:1px dashed color-mix(in srgb, var(--ink) 18%, transparent)" : "")}; }) : [];
+      o.isMultiA = !!NQA; o.singleA = !NQA; o.aList = NQA ? NQA.map(function(x, k){ return {n: k + 1, t: plainOf(x), badge: NQBADGE.replace("26px;height:26px", "22px;height:22px").replace("var(--ac-solid)", "#0F8A5F")}; }) : [];
       var sents = (function(t){ var out = [], st = 0, re = /([.!?])(\s+)(?=["'*`(\[A-Z0-9])/g, m;
         while((m = re.exec(t))){ var pre = t.slice(st, m.index); if(m[1] === "." && /(?:\b(?:Mr|Mrs|Ms|Dr|Sr|Jr|St|vs|No|Fig|approx|e\.g|i\.e|cf|Sec)|\b[A-Z])$/.test(pre)) continue; out.push(t.slice(st, m.index + 1)); st = m.index + m[0].length; }
         if(st < t.length) out.push(t.slice(st)); return out.filter(function(x){ return x.trim(); }); })(pr);
@@ -13766,6 +13892,7 @@ class Component extends DCLogic {
       var qi = sents.length; while(qi > 0 && ASKRE.test(sents[qi - 1]) && (qi === sents.length || /\?\s*\**\s*$/.test(sents[qi - 1]))) qi--;
       if(qi === sents.length && sents.length === 1) qi = 0;
       var qText = sents.slice(qi).join(" ").trim(), vText = sents.slice(0, qi).join(" ").trim();
+      if(NQI){ qText = pr; vText = ""; }
       if(!qText && /^\s*(?:True or false|Myth or fact)/i.test(b.label || "")){ qText = vText; vText = ""; }
       var qm = vText ? [pr, vText, qText] : null;
       o.hasQuestion = !!qText;
@@ -13790,7 +13917,8 @@ class Component extends DCLogic {
       var lb = String(b.label || ""), QLB = /question|quiz|post-?test|post-?lec|true or false|myth or fact|review|q\s*&\s*a|query|worked example|recall/i, CLB = /\b(cases?|case study|case report|scenario|vignette|example|patient)\b/i;
       var kind = b.kind === "study" || b.kind === "question" ? b.kind : QLB.test(lb) ? "question" : CLB.test(lb) ? "study" : (o.hasVignette && isPatient) ? "study" : "question";
       if(kind === "study" && !vText && qText && !/\?\s*\**\s*$/.test(qText) && !ASKRE.test(qText)){ vText = qText; qText = ""; o.hasQuestion = false; o.hasVignette = true; o.questionParts = rich(""); }
-      o.caseKind = kind;
+      if(NQI) kind = "question";
+      o.caseKind = kind; o.hasSingleQ = o.hasQuestion && !NQI;
       var vg = vText, TAGRE = /(?:^|[.;]\s+|\s)(PMHx?|PSHx?|PE|Physical exam(?:ination)?|Labs?|Laboratory|Vitals?|Meds|Medications|HPI|ECG|Echo|CXR|Imaging)\s*:\s*/g;
       var cuts = [], mm; while((mm = TAGRE.exec(vg))) cuts.push({i: mm.index, j: TAGRE.lastIndex, tag: mm[1]});
       var NT = function(t){ t = t.toUpperCase(); return /^PMH/.test(t) ? "PMH" : /^PSH/.test(t) ? "PSH" : /^PHYS/.test(t) ? "PE" : /^LAB/.test(t) ? "LABS" : /^VITAL/.test(t) ? "VITALS" : /^MED/.test(t) ? "MEDS" : t; };
@@ -13817,7 +13945,10 @@ class Component extends DCLogic {
       if(!cOpts){ var rvd = !!(self.state.revealed || {})[key]; o.hidden = !rvd; o.shown = rvd; }
       if(o.isReport){ o.hidden = false; o.shown = false; }
       o.hasBody = !o.isReport || o.hasQuestion || o.noChart;
-      o.caseCols = o.hasChart && o.hasBody ? "repeat(auto-fit,minmax(min(100%,280px),1fr))" : "minmax(0,1fr)";
+      o.caseLoaded = !!(o.hasChart && o.hasBody && (b.findings || []).length >= 4); /* MR-PATCH case stacked: only heavy cases */
+      o.caseCols = o.caseLoaded ? "minmax(0,1fr)" : (o.hasChart && o.hasBody ? "repeat(auto-fit,minmax(min(100%,280px),1fr))" : "minmax(0,1fr)");
+      o.caseInnerStyle = o.caseLoaded ? "display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));align-items:start" : "display:block";
+      o.caseBodyStyle = "display:flex;flex-direction:column;gap:14px;min-width:0;" + (o.caseLoaded ? "margin:0 14px 14px;padding:16px 18px;border-radius:12px;background:var(--ac-06);border:1px solid color-mix(in srgb, var(--ac) 28%, transparent)" : "padding:14px 18px");
       o.caseHeadStyle = "display:flex;align-items:center;gap:10px;padding:11px 16px;color:#fff;background:linear-gradient(140deg, color-mix(in srgb, " + SUBJECT.accent + " 72%, #000), color-mix(in srgb, " + SUBJECT.accent + " 88%, #1a0010))";
       o.caseLabel = b.label || "Case";
       o.findings = (b.findings || []).map(function(r){
@@ -13921,17 +14052,61 @@ class Component extends DCLogic {
           ? "font-weight:600;color:var(--ac-dk)"
           : (isArr && ARW.test(String(c || "").trim())) ? arrStyle(c) : symStyle(c))
       }; }).filter(function(c){ return c.span > 0; })}; });
+      /* MR-PATCH paper tables */
+      (function(){
+        var NC = (b.head || []).length;
+        if(Array.isArray(b.widths) && b.widths.length === NC){
+          o.head = o.head.map(function(h, hi){ var w = b.widths[hi]; return Object.assign({}, h, {thStyle: h.thStyle + ";white-space:normal;width:" + w + "%" + (b.minW ? ";min-width:" + Math.round(b.minW * w / 100) + "px" : "")}); });
+        }
+        var PADS = {tight: "padding:7px 10px", snug: "padding:10px 12px", roomy: "padding:16px 18px"};
+        if(PADS[b.pad]){
+          var rp = function(st){ return String(st).replace(/padding:\s*[^;]+/g, "") + ";" + PADS[b.pad]; };
+          o.head = o.head.map(function(h){ return Object.assign({}, h, {thStyle: rp(h.thStyle)}); });
+          o.rows = o.rows.map(function(r){ return Object.assign({}, r, {cells: r.cells.map(function(c){ return Object.assign({}, c, {tdStyle: rp(c.tdStyle)}); })}); });
+        }
+        if(b.align && b.align.length === NC){
+          o.rows = o.rows.map(function(r){ if(r.cells.length !== NC) return r; return Object.assign({}, r, {cells: r.cells.map(function(c, ci){ return Object.assign({}, c, {tdStyle: c.tdStyle + ";text-align:" + (b.align[ci] || "left")}); })}); });
+          o.head = o.head.map(function(h, hi){ return Object.assign({}, h, {thStyle: h.thStyle + ";text-align:" + (b.align[hi] || "left")}); });
+        }
+      })();
+      var PAPER_SET = {
+        gold: {h:"#FDD05F", ht:"#1F1B12", b:"#FFF3D6", t:"#1F1B12", band:"#6D6C72", bandt:"#FFFFFF", ln:"#E2C98B", hbg:"transparent", hlab:"#1F1B12", htt:"#1F1B12"},
+        gray: {h:"#FDD05F", ht:"#1F1B12", b:"#FFF4D8", t:"#1F1B12", band:"#A4A8AA", bandt:"#1F1B12", ln:"#E2C98B", hbg:"transparent", hlab:"#1F1B12", htt:"#1F1B12"},
+        gg: {h:"#1F4E8C", ht:"#FFFFFF", b:"#FFF8E1", alt:"#F8EDB9", t:"#1B1B1B", band:"#1F4E8C", bandt:"#FFFFFF", ln:"#B9C6DA", hbg:"#C8102E", hlab:"#FFFFFF", htt:"#FFFFFF", hup:true},
+        katzung: {h:"#A9D3EA", ht:"#0E2A3A", b:"#FFFFFF", alt:"#E2F0F8", t:"#10202B", band:"#A9D3EA", bandt:"#0E2A3A", ln:"#C5DDEA", hbg:"transparent", hlab:"#1F1F1F", htt:"#D9822B"},
+        katzung16: {h:"#3E4F7A", ht:"#FFFFFF", b:"#FFFFFF", alt:"#EEF4FA", t:"#15203A", band:"#DDE8F5", bandt:"#15203A", ln:"#C9D5E6", hbg:"transparent", hlab:"#1F1F1F", htt:"#D9822B"},
+        katzungsum: {h:"#5DA06E", ht:"#FFFFFF", b:"#FFF7E6", t:"#1E1E1E", band:"#E6DDF2", bandt:"#3B2A5A", ln:"#CFC6DE", hbg:"#7B68B0", hlab:"#FFFFFF", htt:"#FFFFFF", hup:true},
+        slate: {h:"#C9CED4", ht:"#1E2328", b:"#FFFFFF", alt:"#DCE6EE", t:"#1E2328", band:"#C9CED4", bandt:"#1E2328", ln:"#C2CCD6", hbg:"transparent", hlab:"#1F1F1F", htt:"#D9822B"}
+      };
+      var PAPER = b.paper && typeof b.paper === "object" ? Object.assign({}, PAPER_SET.gold, b.paper) : PAPER_SET[b.paper];
+      if(PAPER){
+        o.hasPaper = true;
+        if(b.bookLabel){
+          o.hasTblTitle = true; o.hasTblLabel = true;
+          o.tblLabel = PAPER.hup ? String(b.bookLabel).toUpperCase() : b.bookLabel;
+          o.tblTitle = PAPER.hup ? String(b.bookTitle || o.tblTitle || "").toUpperCase() : (b.bookTitle || o.tblTitle || "");
+          o.tblHeadStyle = "--pp-hd:1;--pp-hlab:" + PAPER.hlab + ";--pp-htt:" + PAPER.htt + ";display:flex;flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:4px 10px;padding:11px 16px 9px;font-family:var(--f-sans);background:" + (PAPER.hbg === "transparent" ? "var(--card)" : PAPER.hbg);
+        }
+        var PPV = function(bg, tx){ return "--pp-bg:" + bg + ";--pp-tx:" + tx + ";--pp-ln:" + PAPER.ln + ";--ink:" + tx + ";--ac-dk:" + tx + ";--muted:" + tx + ";--comp:" + tx + ";--comp-tx:" + tx + ";background:" + bg + ";color:" + tx; };
+        o.head = o.head.map(function(h){ return Object.assign({}, h, {thStyle: h.thStyle + ";" + PPV(PAPER.h, PAPER.ht) + ";border-bottom:2px solid " + PAPER.ln + ";text-transform:none;letter-spacing:0;font-size:0.86rem;font-weight:700;white-space:normal;vertical-align:bottom"}); });
+        o.rows = o.rows.map(function(r, ri){
+          var band = (b.rows[ri] || []).length === 1 && String((b.rows[ri] || [])[0]).slice(0,3) === "## ";
+          var bg = band ? PAPER.band : (PAPER.alt && ri % 2 ? PAPER.alt : PAPER.b), tx = band ? PAPER.bandt : PAPER.t;
+          return Object.assign({}, r, {trStyle: "", cells: r.cells.map(function(c){ return Object.assign({}, c, {tdStyle: c.tdStyle + ";" + PPV(bg, tx) + ";border-bottom:1px solid " + PAPER.ln + (band ? ";font-size:0.8rem;letter-spacing:.02em;text-transform:none" : "")}); })});
+        });
+      }
     }
     if(b.t === "table" && isCmpTable(b)){
       var H = b.head || [], RW = b.rows || [];
       var CMP_PAL = [['#4338ca','#6d28d9','#a21caf','#5b3fd9'],['#c2410c','#e11d48','#be185d','#c2410c'],['#0369a1','#2563eb','#4f46e5','#0369a1'],['#be123c','#c026d3','#7e22ce','#be123c'],['#b45309','#c2410c','#b91c1c','#a16207']];
       var nC = H.length - 1;
       var cNarrow = typeof window !== "undefined" && window.matchMedia && window.matchMedia("(max-width: 560px)").matches;
-      var KEYC = "#BA7517", CH = "#444441";
+      var KEYC = "#A0620F", CH = "#444441";
       o.cmpGridStyle = "display:grid;gap:" + (cNarrow ? "6px" : "6px 8px") + ";align-items:stretch;grid-template-columns:" + (cNarrow ? "minmax(0,1fr)" : Array(nC).fill("minmax(0,1fr)").join(" 30px "));
       o.cmpCellGrid = "display:grid;gap:" + (cNarrow ? "6px" : "6px 46px") + ";grid-template-columns:" + (cNarrow ? "minmax(0,1fr)" : "repeat(" + nC + ",minmax(0,1fr))");
       o.cmpVsStyle = "display:flex;align-items:center;justify-content:center;width:30px;height:30px;flex:none;border-radius:50%;background:var(--card);color:var(--ink);border:1px solid var(--card-line);font-family:var(--f-mono);font-size:0.66rem;font-weight:700;letter-spacing:.02em;text-transform:uppercase";
       var heads = H.slice(1).map(function(h){ return plainOf(h); });
+      /* MR-PATCH compare title */ o.cmpTitle = plainOf(b.title || "") || heads.join(" vs "); o.cmpKicker = "Comparison \u00b7 " + heads.length + " items";
       var cmpKindOf = function(t, raw){ var x = t.toLowerCase();
         if(!/^\s*~~[^~]+~~\s*$/.test(String(raw || "")) && /(itis|osis|emia|pathy|palsy|praxia|injury|stenosis|syndrome|fever|disease|immunity|immunodeficiency|bubo(es)?|failure|infarct)/.test(x)) return "condition";
         if(/^\s*~~[^~]+~~\s*$/.test(String(raw || "")) || /(^|\s)[A-Z]\.\s?[a-z]{3,}|\bspp\.?(\s|$)/.test(t) || /babesia|plasmodium|toxoplasma|leishmania|trypanosom|giardia|entamoeba|cryptospor|schistosom|ascaris|taenia|rickettsia|chlamydia|borrelia|leptospira|legionella|listeria|neisseria|haemophilus|pseudomonas|klebsiella|yersinia|brucella|aspergillus|cryptococc|histoplasma|herpes|hiv\b|hpv\b|ebv\b|cmv\b|hepatitis [a-e] virus/.test(x)) return "agent";
@@ -14783,13 +14958,27 @@ class Component extends DCLogic {
         numOnly: String(isExam ? pos + 1 : i + 1),
         numTotal: "of " + (isExam ? iter.length : total),
         q: it.q,
-        r: String(it.r || "").replace(/\s*\(Sec\.[^)]*\)\s*$/, ""),
+        r: RICHEL(String(it.r || "").replace(/\s*\(Sec\.[^)]*\)\s*$/, "")),
         hasSrc: done && !!src, src: src || "",
         examPending: isExam && (pending || chosen === undefined),
         examMsg: !pending ? "Not answered in this sitting." : chosen !== undefined ? "Answer saved. You can change it until you submit." : "The key and rationale stay hidden until you submit.",
         hasErrTags: done && !ok,
         errTags: (done && !ok) ? ERR_TYPES.map(function(t){ var on = errSt[aKey] === t[0]; return {label: t[1], on: on ? "true" : "false", style: (on ? CHIP_ON : CHIP) + ";min-height:44px", onClick: function(){ self.setErr(aKey, on ? null : t[0]); }}; }) : [],
         showRationale: done,
+        /* MR-PATCH rationale v2 */
+        ratAnsLetter: "ABCDEFGH".charAt(it.a), ratAnsText: (it.opts || [])[it.a] || "",
+        ratPickedWrong: done && !ok,
+        whyRows: (function(){
+          var W = it.w || (((window.QUIZ_WHY || {})[SUBJECT.code + "|" + (self.state.mod || "") + "|" + bank.key]) || [])[i] || null;
+          if(!W) return [];
+          return (it.opts || []).map(function(o, j){
+            if(j === it.a) return null;
+            var pick = done && j === chosen;
+            return {letter: "ABCDEFGH".charAt(j), text: o, why: RICHEL(W[j] || ""), pick: pick,
+              rowStyle: "display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 11px;align-items:start;padding:10px 12px;border-radius:11px;background:color-mix(in srgb, var(--surface) 62%, var(--rat-bg));" + (pick ? "box-shadow:inset 3px 0 0 var(--err-fg),0 0 0 1px color-mix(in srgb, var(--err-fg) 35%, transparent)" : "box-shadow:0 0 0 0.5px color-mix(in srgb, var(--rat-lb) 22%, transparent)"),
+              badgeStyle: "grid-row:span 2;display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:7px;font-family:var(--f-mono);font-size:0.74rem;font-weight:700;" + (pick ? "background:#C02626;color:#fff" : "background:color-mix(in srgb, var(--rat-lb) 16%, transparent);color:var(--rat-lb)")};
+          }).filter(Boolean);
+        })(),
         notAnswered: !done && !isExam,
         showRatBtn: false,
         ratBtnLabel: (self.state.ratOpen || {})[bank.key + ":" + i] ? "Hide rationale" : "Show rationale",
@@ -14976,7 +15165,7 @@ class Component extends DCLogic {
             n: String(sxWhole ? sxNo : wi + 1),
             q: it.q,
             a: isMC ? (it.opts[it.a] || "") : it.a,
-            note: it.note,
+            note: RICHEL(it.note),
             open: isOpen || (isMC && answered),
             isMC: isMC,
             hasBatches: batches.length > 0,
@@ -15263,10 +15452,29 @@ class Component extends DCLogic {
         var lastSec = null;
         cards = ws.map(function(w){
           var key = w.s ? w.s.id : "__other";
-          w.c.hasSecHead = key !== lastSec; lastSec = key;
+          w.c.hasSecHead = key !== lastSec; lastSec = key; w.c.__sk = key; /* MR-PATCH quiz sections v2 */
           w.c.secHead = w.s ? w.s.title : "Other questions";
           return w.c;
         });
+        (function(){
+          var N = cards.length, SC = {}, ORD = [], inSec = {};
+          cards.forEach(function(c){ var e = SC[c.__sk]; if(!e){ e = SC[c.__sk] = {n:0, done:0, ok:0, title:c.secHead}; ORD.push(c.__sk); } e.n++; if(c.showResult){ e.done++; if(c.resultOk) e.ok++; } });
+          cards.forEach(function(c, k){
+            var e = SC[c.__sk], rm = /^([IVXLC]+)\.\s*/.exec(c.secHead || "");
+            inSec[c.__sk] = (inSec[c.__sk] || 0) + 1;
+            c.hasWhy = (c.whyRows || []).length > 0;
+            c.numOnly = String(k + 1); c.numTotal = "of " + N; c.num = (k + 1) + " of " + N;
+            c.secPosLabel = "Q" + inSec[c.__sk] + " of " + e.n + " in section";
+            c.secNum = rm ? rm[1] : "\u00b7"; c.secTitle = rm ? c.secHead.slice(rm[0].length) : c.secHead;
+            c.secAnchor = "qsec-" + c.__sk;
+            c.secMeta = e.n + (e.n === 1 ? " question" : " questions") + " \u00b7 " + e.done + " answered" + (e.done ? " \u00b7 " + Math.round(e.ok / e.done * 100) + "% correct" : "");
+            c.secBarStyle = "height:100%;border-radius:4px;background:var(--ac-solid);transition:width .4s;width:" + Math.round(e.done / e.n * 100) + "%";
+          });
+          var start = 0;
+          self.__qSecs = ORD.map(function(k){ var e = SC[k], rm = /^([IVXLC]+)\.\s*/.exec(e.title || ""), first = start; start += e.n;
+            return {key:k, num: rm ? rm[1] : "\u00b7", title: rm ? e.title.slice(rm[0].length) : e.title, val: e.done + "/" + e.n, first: first,
+              valStyle: "font-family:var(--f-mono);font-size:0.66rem;color:" + (e.done === e.n ? "var(--case-fg)" : "var(--muted)")}; });
+        })();
         self.__allCards = cards;
         var shown = ((self.state.qShowBy || {})[qSig]) || 20;
         self.__qShown = shown; self.__qSigNow = qSig;
@@ -15274,6 +15482,12 @@ class Component extends DCLogic {
         return cards.slice(0, shown);
       })(),
       quizStickyAttr: quizScroll ? "1" : "0",
+      hasQSecs: quizScroll && !isMatchMode && (self.__qSecs || []).length > 1,
+      qSecList: (quizScroll && !isMatchMode ? (self.__qSecs || []) : []).map(function(s){ return Object.assign({}, s, {onClick: function(){
+        var need = s.first + 30, sig = self.__qSigNow;
+        var jump = function(){ var el = document.getElementById("qsec-" + s.key); if(!el) return; var hh = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--hdr-h")) || 60; window.scrollTo({top: el.getBoundingClientRect().top + window.scrollY - hh - 16, behavior: "smooth"}); };
+        if((self.__qShown || 20) < need){ self.setState(function(st){ var m = Object.assign({}, st.qShowBy || {}); m[sig] = need; return {qShowBy: m}; }, function(){ setTimeout(jump, 60); }); } else jump();
+      }}); }),
       isMatch: isMatchMode, notMatch: !isMatchMode, mx: mx || {},
       ex: ex, hasReport: !!rep, rep: rep || {groups: [], errRows: []}, notExam: !isExam,
       modeTabs: [["learn", "Learning", "Rationale opens after each answer"], ["exam", "Exam", "Sittings of 20; key hidden until you submit"]].map(function(t){ var on = (self.state.quizMode || "learn") === t[0]; return {label: t[1], hint: t[2], style: "display:flex;align-items:center;justify-content:center;min-height:38px;padding:0 10px;border:0;border-radius:9px;cursor:pointer;font-family:var(--f-sans);font-size:0.8rem;font-weight:600;transition:background .22s cubic-bezier(.32,.72,0,1),color .22s ease,box-shadow .22s ease;" + (on ? "background:var(--ac-solid);color:#fff;box-shadow:0 2px 6px rgba(0,0,0,.18)" : "background:transparent;color:var(--muted)"), onClick: function(){ self.setState({quizMode: t[0], showReport: false}); }}; }),
