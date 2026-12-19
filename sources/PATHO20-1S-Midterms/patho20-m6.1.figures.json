@@ -1,0 +1,28 @@
+{
+  "source_pdf": "[6.1] PATHO20 - Diseases of the Immune System.docx.pdf",
+  "render": "PyMuPDF get_pixmap at fitz.Matrix(2,2) (Matrix(3,3) when the crop is under 160 pt wide), then Pillow quantize(colors=256, method=FASTOCTREE, dither=FLOYDSTEINBERG) and optimized PNG (crop2.py).",
+  "slots": {
+    "m6.1-f1":   {"page": 1,  "rect": [380, 473, 520, 630]},
+    "m6.1-f2":   {"page": 2,  "rect": [90, 552, 234, 713]},
+    "m6.1-f3":   {"page": 3,  "rect": [93, 56, 231, 218]},
+    "m6.1-f4":   {"page": 3,  "rect": [374, 56, 526, 260]},
+    "m6.1-f5":   {"page": 4,  "rect": [38, 221, 290, 379]},
+    "m6.1-f6":   {"page": 4,  "rect": [326, 294, 578, 495]},
+    "m6.1-f7":   {"page": 5,  "rect": [362, 420, 538, 708]},
+    "m6.1-f8":   {"page": 6,  "rect": [38, 545, 284, 698]},
+    "m6.1-f9":   {"page": 6,  "rect": [312, 576, 574, 736]},
+    "m6.1-f10":  {"page": 7,  "rect": [38, 595, 296, 694]},
+    "m6.1-f11":  {"page": 7,  "rect": [326, 481, 578, 574]},
+    "m6.1-f12":  {"page": 8,  "rect": [86, 56, 238, 274]},
+    "m6.1-f13":  {"page": 8,  "rect": [93, 299, 231, 591]},
+    "m6.1-f14":  {"page": 8,  "rect": [355, 287, 545, 398]},
+    "m6.1-f15":  {"page": 8,  "rect": [326, 525, 578, 736]},
+    "m6.1-f16":  {"page": 9,  "rect": [38, 581, 299, 711]},
+    "m6.1-f17":  {"page": 9,  "rect": [409, 280, 491, 430]},
+    "m6.1-f18":  {"page": 10, "rect": [38, 413, 290, 595]},
+    "m6.1-f19":  {"page": 10, "rect": [328, 138, 572, 219]},
+    "m6.1-f19b": {"page": 10, "rect": [328, 222, 572, 275]},
+    "m6.1-f20":  {"page": 11, "rect": [85, 66, 239, 187]},
+    "m6.1-f21":  {"page": 11, "rect": [37, 346, 291, 445]}
+  }
+}
