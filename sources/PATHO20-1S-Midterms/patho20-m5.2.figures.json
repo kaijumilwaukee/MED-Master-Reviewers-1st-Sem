@@ -1,0 +1,29 @@
+{
+  "source_pdf": "[5.2] PATHO20 - SINGLE GENE DISORDERS.pdf",
+  "render": "PyMuPDF get_pixmap at fitz.Matrix(2,2) (Matrix(3,3) when the crop is under 160 pt wide), then Pillow quantize(colors=256, method=FASTOCTREE, dither=FLOYDSTEINBERG) and optimized PNG (crop2.py).",
+  "slots": {
+    "m5.2-f1":   {"page": 2, "rect": [38, 118, 290, 246]},
+    "m5.2-f2":   {"page": 2, "rect": [326, 56, 578, 245]},
+    "m5.2-f3":   {"page": 2, "rect": [326, 373, 578, 489]},
+    "m5.2-f4":   {"page": 3, "rect": [89, 118, 235, 314]},
+    "m5.2-f5":   {"page": 3, "rect": [38, 328, 290, 460]},
+    "m5.2-f6":   {"page": 3, "rect": [38, 494, 290, 650]},
+    "m5.2-f7":   {"page": 3, "rect": [326, 56, 578, 232]},
+    "m5.2-f8":   {"page": 3, "rect": [326, 611, 556, 715]},
+    "m5.2-f9":   {"page": 4, "rect": [38, 283, 284, 422]},
+    "m5.2-f10":  {"page": 4, "rect": [50, 570, 274, 733]},
+    "m5.2-f11":  {"page": 4, "rect": [359, 66, 541, 279]},
+    "m5.2-f12":  {"page": 4, "rect": [363, 469, 537, 576]},
+    "m5.2-f13":  {"page": 4, "rect": [365, 600, 535, 703]},
+    "m5.2-f14":  {"page": 6, "rect": [38, 273, 290, 438]},
+    "m5.2-f15":  {"page": 6, "rect": [363, 128, 537, 289]},
+    "m5.2-f16":  {"page": 6, "rect": [365, 293, 535, 387]},
+    "m5.2-f17":  {"page": 6, "rect": [356, 473, 544, 655]},
+    "m5.2-f18":  {"page": 7, "rect": [76, 301, 248, 436]},
+    "m5.2-f19":  {"page": 7, "rect": [43, 636, 278, 720]},
+    "m5.2-f20":  {"page": 7, "rect": [337, 238, 563, 366]},
+    "m5.2-f21":  {"page": 7, "rect": [361, 615, 539, 734]},
+    "m5.2-q1":   {"page": 7, "rect": [66, 104, 258, 205]},
+    "m5.2-q2":   {"page": 7, "rect": [364, 401, 536, 540]}
+  }
+}
