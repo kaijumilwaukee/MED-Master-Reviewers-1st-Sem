@@ -7,6 +7,7 @@
 <script data-reviewer-meta>
 window.__REVIEWER_META = {"subject": "PATHO20", "period": "finals", "sem": 1, "semLabel": "1st Sem", "title": "Pathology · 1st Sem · Finals", "accent": "#0F52BA", "name": "Pathology"};
 window.REVIEWER_PERIOD = "1s-finals-patho20";
+/* MR-PATCH early accent: subject colours from the first paint */ (function(){var d=document.documentElement,dk=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches;d.style.setProperty("--ac","#0F52BA");d.style.setProperty("--comp",dk?"#E08A3C":"#B4560F");d.setAttribute("data-theme",dk?"dark":"light");})();
 </script>
 <script data-reviewer-vendor="react.production.min.js">
 /**
@@ -321,7 +322,7 @@ window.__resources = window.__resources || {}; window.FIGURE_ASSETS = {};
 Object.keys(window.__REVIEWER_FIGS).forEach(function(k){ window.__resources["fig:" + k] = window.__REVIEWER_FIGS[k]; window.FIGURE_ASSETS[k] = k; });
 </script>
 <script>
-// GENERATED from dc-runtime/src/*.ts — do not edit. Rebuild with `cd dc-runtime && bun run build`.
+// GENERATED from dc-runtime/src/*.ts — do not edit. Rebuild with cd dc-runtime && bun run build.
 "use strict";
 (() => {
   var __defProp = Object.defineProperty;
@@ -1053,7 +1054,7 @@ Object.keys(window.__REVIEWER_FIGS).forEach(function(k){ window.__resources["fig
         style: hostStyle || { display: "contents" }
       } : null;
       if (!C) {
-        const error = urlBindable ? "x-import `from` cannot contain {{ \u2026 }} \u2014 module URLs are resolved at parse time; use a literal URL" : host.resolveExternalError(url, name);
+        const error = urlBindable ? "x-import from cannot contain {{ \u2026 }} \u2014 module URLs are resolved at parse time; use a literal URL" : host.resolveExternalError(url, name);
         const ph = host.placeholder({
           key: wrapper ? void 0 : key,
           name,
@@ -1225,15 +1226,15 @@ Object.keys(window.__REVIEWER_FIGS).forEach(function(k){ window.__resources["fig
         /** When a construct throws, remember the (class, registry.ver, props)
          *  triple so render-time reconcile doesn't re-attempt it on every parent
          *  re-render. A registry bump (new class, template, external module
-         *  resolving via bumpAll) changes `ver` and breaks the memo so an
+         *  resolving via bumpAll) changes ver and breaks the memo so an
          *  env-dependent constructor can self-heal. */
         __publicField(this, "__failedLogic", null);
         __publicField(this, "__failedUserProps", null);
         __publicField(this, "__failedVer", -1);
         /** Per-instance constructor error — kept here (not on the registry entry)
          *  so one instance's successful construct can't hide a sibling's failure,
-         *  and a construct can never wipe an eval error `updateJs` recorded on
-         *  `r.logicError`. */
+         *  and a construct can never wipe an eval error updateJs recorded on
+         *  r.logicError. */
         __publicField(this, "__ctorError", null);
         __publicField(this, "logic");
         this.__name = props.__name;
@@ -1258,7 +1259,7 @@ Object.keys(window.__REVIEWER_FIGS).forEach(function(k){ window.__resources["fig
           info?.componentStack || ""
         );
       }
-      /** Instantiate the logic class (or the no-op base) and adopt `prevState`
+      /** Instantiate the logic class (or the no-op base) and adopt prevState
        *  over its initial state — used both at mount and on hot-swap. */
       __makeLogic(Logic, prevState) {
         const L = Logic || StreamableLogic;
@@ -1598,7 +1599,7 @@ Object.keys(window.__REVIEWER_FIGS).forEach(function(k){ window.__resources["fig
           Object.keys(mod),
           "window globals:",
           Object.keys(globals),
-          ". The module must `module.exports = {" + name + "}` or set `window." + name + "`."
+          ". The module must `module.exports = {" + name + "} or set window." + name + "`."
         );
       }
       return null;
@@ -2028,7 +2029,7 @@ Object.keys(window.__REVIEWER_FIGS).forEach(function(k){ window.__resources["fig
         const Cls = evalDcLogic(src);
         if (r.jsSeq !== seq) return;
         if (typeof Cls !== "function") {
-          r.logicError = name + ".dc.html: <script data-dc-script> must define `class Component extends DCLogic`";
+          r.logicError = name + ".dc.html: <script data-dc-script> must define class Component extends DCLogic";
         } else {
           r.logicError = null;
           r.Logic = Cls;
@@ -2202,11 +2203,11 @@ Object.keys(window.__REVIEWER_FIGS).forEach(function(k){ window.__resources["fig
       /** Name of the component currently mounted as the page root — DC tools
        *  push their template-stream here when targeting "the open page". */
       __dcRootName: () => rootName,
-      /** Editor bridge — the encoded, `data-dc-tpl`-annotated template source.
+      /** Editor bridge — the encoded, data-dc-tpl-annotated template source.
        *  The host editor parses this into its own template DOM so it can map a
-       *  rendered node (carrying the same `data-dc-tpl`) back to the source
-       *  node that emitted it. Returns the encoded form (`sc-camel-*` attrs,
-       *  `<sc-raw-*>`/`<sc-helmet>` tags); the editor decodes on serialize. */
+       *  rendered node (carrying the same data-dc-tpl) back to the source
+       *  node that emitted it. Returns the encoded form (sc-camel-* attrs,
+       *  `<sc-raw-*>/<sc-helmet>` tags); the editor decodes on serialize. */
       __dcAnnotatedTemplate: (name) => runtime.annotatedTemplate(name),
       /** Editor bridge — the *original* (decoded) template source. */
       __dcTemplateSource: (name) => runtime.templateSource(name),
@@ -2216,7 +2217,7 @@ Object.keys(window.__REVIEWER_FIGS).forEach(function(k){ window.__resources["fig
       },
       __dcRegistry: runtime.registry.entries,
       getDC: (name) => runtime.getDC(name),
-      // `DCLogic` is the documented base class name; `StreamableLogic` is the
+      // DCLogic is the documented base class name; StreamableLogic is the
       // implementation alias kept for any project that already references it.
       DCLogic: runtime.StreamableLogic,
       StreamableLogic: runtime.StreamableLogic
@@ -2265,7 +2266,7 @@ Object.keys(window.__REVIEWER_FIGS).forEach(function(k){ window.__resources["fig
  *                that's an ellipse — set equal width and height for a true
  *                circle.
  *   radius       Corner radius in px for 'rounded'.       (default 12)
- *   mask         Any CSS clip-path value. Overrides `shape` — use this for
+ *   mask         Any CSS clip-path value. Overrides shape — use this for
  *                hexagons, blobs, arbitrary polygons.
  *   fit          Initial framing baseline: cover | contain.   (default 'cover')
  *                cover starts the image filling the frame (overflow cropped);
@@ -3174,7 +3175,7 @@ Object.keys(window.__REVIEWER_FIGS).forEach(function(k){ window.__resources["fig
     }
 
     // Reframing (pan/resize) is available on any filled slot — the user can
-    // always reposition/scale. `fit` only sets the initial baseline (see
+    // always reposition/scale. fit only sets the initial baseline (see
     // _geom): contain starts fully-visible, cover starts frame-filling.
     _reframes() {
       return this.hasAttribute('data-filled');
@@ -3203,7 +3204,7 @@ Object.keys(window.__REVIEWER_FIGS).forEach(function(k){ window.__resources["fig
       }
     }
 
-    // Baseline geometry, shared by clamp/apply/resize. `base` is the scale at
+    // Baseline geometry, shared by clamp/apply/resize. base is the scale at
     // view-scale s=1: cover = fill the frame (overflow on the looser axis),
     // contain = fit fully inside (letterboxed). Zooming a contain image past
     // s where it overflows naturally becomes a crop. Null until the img has
@@ -3305,7 +3306,7 @@ Object.keys(window.__REVIEWER_FIGS).forEach(function(k){ window.__resources["fig
     _render() {
       // Shape / mask. Presets use border-radius so the dashed ring can
       // follow the rounded outline; clip-path is only applied for an
-      // explicit `mask` (the ring is hidden there since a rectangle
+      // explicit mask (the ring is hidden there since a rectangle
       // dashed border chopped by an arbitrary polygon looks broken).
       const mask = this.getAttribute('mask');
       const shape = (this.getAttribute('shape') || 'rounded').toLowerCase();
@@ -3328,7 +3329,7 @@ Object.keys(window.__REVIEWER_FIGS).forEach(function(k){ window.__resources["fig
 
       // Content. The sidecar is also writable by the agent's write_file
       // tool, so its value isn't guaranteed canvas-originated — only accept
-      // data:image/ URLs from it. The `src` attribute is author-controlled
+      // data:image/ URLs from it. The src attribute is author-controlled
       // (Claude wrote it into the HTML) so it passes through unchanged.
       let stored = this.id ? getSlot(this.id) : this._local;
       if (stored && stored.u && !/^data:image\//i.test(stored.u)) stored = null;
@@ -3716,7 +3717,7 @@ window.ACRONYMS = {
   }
 
   // A samplex patch is subject-wide (same array on every module of the subject)
-  // unless it names a module `id`, in which case only that module gets it.
+  // unless it names a module id, in which case only that module gets it.
   function mergeSamplex(p){
     if(!p || !p.code || !p.samplex) return;
     if(window.__sxPractice) window.__sxPractice(p);
@@ -3730,7 +3731,7 @@ window.ACRONYMS = {
 
   // Additive quiz patch: appends items to an existing module's bank without
   // restating the module. Idempotent — every appended item carries the patch
-  // tag in `_p`, and a bank already holding that tag is left alone.
+  // tag in _p, and a bank already holding that tag is left alone.
   function mergeQuiz(p){
     if(!p || !p.code || !p.id || !p.tag) return;
     var list = window.SUBJECTS;
@@ -3766,7 +3767,7 @@ window.ACRONYMS = {
       var B = s.blocks || [];
       for(var i = 0; i < B.length; i++){
         var b = B[i];
-        if(!b || b.t !== "table" || b.noFolders || !b.head || !b.rows) continue;
+        if(!b || b.t !== "table" || b.noFolders || b.paper || b.widths || !b.head || !b.rows) continue;
         var h = b.head, R = b.rows, nc = h.length;
         if(R.length < 3 || R.length > 6 || nc < 3 || nc > 5) continue;
         if(!String(h[0] || "").trim() || /^(feature|parameter|characteristic|aspect|criteri|attribute|property|item|dimension|finding|variable)/i.test(String(h[0]).replace(/[*~]/g, "").trim())) continue;
@@ -5327,7 +5328,18 @@ if (window.__dcApplyPatches) window.__dcApplyPatches();
 
 </script>
 
-</head>
+<style data-mr-qsec>@media (max-width:760px){[data-q-secnav]{display:none!important}}</style><style data-mr-theme-audit>/* MR-PATCH theme audit (Dec 2026) */
+:root:not([data-theme="dark"]){--teal:#00756D}
+[data-scale-seg]{text-shadow:0 1px 2px rgba(0,0,0,.45)}
+html[data-theme="dark"] [data-case-chart] [style*="#2563EB"],html[data-theme="dark"] [data-case-chart] [style*="#2563eb"]{color:#9DBBFF!important}
+html[data-theme="dark"] [data-case-chart] [style*="#7C3AED"]{color:#C4A8FF!important}
+html[data-theme="dark"] [data-case-chart] [style*="#0F8A5F"]{color:#6FE0B0!important}
+html[data-theme="dark"] [data-case-chart] [style*="#C2410C"]{color:#FFA673!important}
+html[data-theme="dark"] [data-case-chart] [style*="#DB2777"]{color:#FF8DC0!important}
+html[data-theme="dark"] [data-case-chart] [style*="#E0412F"]{color:#FF8E80!important}
+html[data-theme="dark"] [style*="-webkit-text-stroke"]{-webkit-text-stroke-color:color-mix(in srgb, currentColor 0%, #E8E6F0)!important;filter:none}
+html[data-theme="dark"] [style*="color:#0F8A5F"]{color:#5EE39A!important}
+</style><!-- MR-PATCH plain backticks --></head>
 <body>
 <x-dc>
 <helmet>
@@ -5480,6 +5492,21 @@ html[data-export] .rv-sec{content-visibility:visible!important}
 [data-fill-row]>*{flex:1 1 160px;min-width:min(100%,160px);box-sizing:border-box}
 [data-fill-row="170"]>*{flex-basis:170px}
 html[data-theme="dark"] mark{background:#6B5A16;color:#FFF7DC;}
+[data-case-cols][data-loaded="true"] > [data-case-right]{border-left:1px solid color-mix(in srgb, var(--ink) 22%, var(--card))}
+@media (max-width:760px){[data-case-cols][data-loaded="true"] > [data-case-right]{border-left:0}}
+/* MR-PATCH dark css: rail, case chart tags, chips on light cards */
+html[data-theme="dark"] .rv-rail button[data-rail-item="on"] strong,html[data-theme="dark"] .rv-rail button[data-rail-item="on"] span{color:var(--ac-dk)!important}
+html[data-theme="dark"] [data-case-chart] div[style*="padding: 10px 4px"]{filter:brightness(1.75)}
+html[data-theme="dark"] [style*="--qbg"] span[style*="f-mono"]{background:rgba(0,0,0,.07)!important;color:#2E2E33!important}
+html[data-theme="dark"] span[style*="width: 52px; height: 38px"]{color:var(--ac-dk)!important}
+/* MR-PATCH paper css */
+.rv-table td[style*="--pp-bg"] mark{background:#FFE08A!important;color:var(--pp-tx)!important}
+.rv-table td[style*="--pp-bg"] span[style*="f-mono"],.rv-table th[style*="--pp-bg"] span[style*="f-mono"]{background:color-mix(in srgb, var(--pp-tx) 9%, transparent)!important;color:var(--pp-tx)!important}
+.rv-module .rv-table th[style*="--pp-bg"][style*="--pp-bg"],.rv-module[data-calm] .rv-table th[style*="--pp-bg"][style*="--pp-bg"]{background:var(--pp-bg)!important;color:var(--pp-tx)!important;border-bottom:2px solid var(--pp-ln)!important}
+.rv-module .rv-table td[style*="--pp-bg"][style*="--pp-bg"],.rv-module[data-calm] .rv-table td[style*="--pp-bg"][style*="--pp-bg"],.rv-module[data-calm] .rv-table tbody tr:hover td[style*="--pp-bg"][style*="--pp-bg"],.rv-module .rv-table tbody tr:hover td[style*="--pp-bg"][style*="--pp-bg"]{background:var(--pp-bg)!important;color:var(--pp-tx)!important}
+.rv-table>div[style*="--pp-hd"]>div:first-child{font-size:0.95rem!important;letter-spacing:.02em!important;text-transform:none!important;opacity:1!important;color:var(--pp-hlab)!important;font-weight:800!important}
+.rv-table>div[style*="--pp-hd"]>div:last-child{color:var(--pp-htt)!important;font-weight:600!important}
+.rv-module[data-calm] .rv-table>div[style*="--pp-hd"]{border-left:0!important}
 /* MR-PATCH case chart dark */
 html[data-theme="dark"] [data-case-chart]{background:color-mix(in srgb, #E9B65C 7%, var(--card)) !important;border-color:color-mix(in srgb, #E9B65C 28%, var(--card)) !important;box-shadow:0 8px 22px rgba(0,0,0,.38) !important}
 html[data-theme="dark"] [data-case-chart] > div:first-child{border-bottom-color:color-mix(in srgb, #E9B65C 45%, var(--card)) !important}
@@ -5941,6 +5968,8 @@ body::-webkit-scrollbar-thumb:hover{background:color-mix(in srgb, var(--ac) 58%,
                     </sc-for>
                   </ul>
                 </sc-if>
+
+                <sc-if value="{{ b.isDrugMap }}">{{ b.dmEl }}</sc-if>
 
                 <sc-if value="{{ b.isFolders }}">
                   <div data-folders="1" data-folder-look="{{ b.folderLook }}" style="{{ b.stackStyle }}">
@@ -6531,6 +6560,7 @@ body::-webkit-scrollbar-thumb:hover{background:color-mix(in srgb, var(--ac) 58%,
                 <sc-if value="{{ b.isCompare }}">
                   <div style="display:flex;flex-direction:column;gap:10px">
                     <div class="rv-card" style="background:var(--card);border:1px solid var(--card-line);border-radius:18px;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.05),0 4px 14px rgba(0,0,0,.06);font-family:var(--f-sans)">
+                      <div data-cmp-title="" style="display:flex;flex-direction:column;gap:3px;padding:13px 16px 11px;border-bottom:1px solid var(--card-line);box-shadow:inset 4px 0 0 var(--ac-solid)"><span style="font-size:0.64rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ac-dk)">{{ b.cmpKicker }}</span><span style="font-size:clamp(1rem,1.6vw,1.12rem);font-weight:700;letter-spacing:-.015em;line-height:1.3;color:var(--ink);text-wrap:pretty">{{ b.cmpTitle }}</span></div>
                       <div style="padding:10px 12px 8px;background:color-mix(in srgb, var(--ink) 3%, var(--card))">
                         <div style="{{ b.cmpGridStyle }}">
                           <sc-for list="{{ b.cmpHeads }}" as="h" hint-placeholder-count="2">
@@ -6750,7 +6780,7 @@ body::-webkit-scrollbar-thumb:hover{background:color-mix(in srgb, var(--ac) 58%,
                           <div style="display:flex;flex-direction:column;gap:2px;padding:7px 14px;border-right:1px solid color-mix(in srgb, var(--ink) 22%, var(--card));min-width:0"><span style="font-family:var(--f-mono);font-size:0.62rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)">{{ pf.k }}</span><span style="font-size:0.9rem;font-weight:600;color:var(--ink);overflow-wrap:anywhere">{{ pf.v }}</span></div>
                         </sc-for>
                       </div></sc-if>
-                      <sc-if value="{{ b.hasStory }}">
+                      <div data-case-cols="" data-loaded="{{ b.caseLoaded }}" style="{{ b.caseInnerStyle }}"><div data-case-left="" style="min-width:0"><sc-if value="{{ b.hasStory }}">
                         <div style="padding:8px 14px 10px;border-bottom:1px solid color-mix(in srgb, var(--ink) 22%, var(--card))"><div style="font-family:var(--f-mono);font-size:0.62rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:2px">Chief complaint / HPI</div><div style="color:var(--ink);font-size:0.9rem;line-height:26px;text-wrap:pretty"><sc-for list="{{ b.storyParts }}" as="s" hint-placeholder-count="1"><sc-if value="{{ s.plain }}" hint-placeholder-val="{{ true }}">{{ s.t }}</sc-if><sc-if value="{{ s.sub }}"><span style="{{ s.subStyle }}">{{ s.t }}</span></sc-if><sc-if value="{{ s.term }}"><strong style="color:var(--ac-dk);font-weight:600">{{ s.t }}</strong></sc-if><sc-if value="{{ s.alt }}"><strong style="color:var(--comp-tx);font-weight:600;border-bottom:1.5px dotted var(--comp-ul)">{{ s.t }}</strong></sc-if><sc-if value="{{ s.hl }}"><mark style="background:var(--hl-bg);color:var(--ink);padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.mk }}"><mark style="background:var(--gold-bg);color:var(--gold-fg);font-weight:600;padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.qa }}"><mark style="background:var(--err-bg);color:var(--err-fg);font-weight:600;border-bottom:1.5px dotted var(--err-fg);padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.mono }}"><span style="font-family:var(--f-mono);font-size:.86em;background:var(--ac-06);padding:1px 4px;border-radius:4px">{{ s.t }}</span></sc-if><sc-if value="{{ s.tag }}"><span style="{{ s.tagStyle }}">{{ s.t }}</span></sc-if><sc-if value="{{ s.umk }}"><span style="{{ s.umkStyle }}">{{ s.t }}</span></sc-if></sc-for></div></div>
                       </sc-if>
                       <sc-if value="{{ b.hasVitals }}">
@@ -6761,7 +6791,7 @@ body::-webkit-scrollbar-thumb:hover{background:color-mix(in srgb, var(--ac) 58%,
                           </sc-for>
                         </div></div>
                       </sc-if>
-                      <sc-if value="{{ b.hasSegs }}">
+                      </div><div data-case-right="" style="min-width:0;align-self:stretch"><sc-if value="{{ b.hasSegs }}">
                         <sc-for list="{{ b.segs }}" as="sg" hint-placeholder-count="2">
                           <div style="display:grid;grid-template-columns:62px minmax(0,1fr);border-bottom:1px solid color-mix(in srgb, var(--ink) 22%, var(--card))"><div style="{{ sg.tagStyle }}">{{ sg.tag }}</div><div style="padding:8px 14px;color:var(--ink);font-size:0.86rem;line-height:1.55;text-wrap:pretty"><sc-for list="{{ sg.parts }}" as="s" hint-placeholder-count="1"><sc-if value="{{ s.plain }}" hint-placeholder-val="{{ true }}">{{ s.t }}</sc-if><sc-if value="{{ s.sub }}"><span style="{{ s.subStyle }}">{{ s.t }}</span></sc-if><sc-if value="{{ s.term }}"><strong style="color:var(--ac-dk);font-weight:600">{{ s.t }}</strong></sc-if><sc-if value="{{ s.alt }}"><strong style="color:var(--comp-tx);font-weight:600;border-bottom:1.5px dotted var(--comp-ul)">{{ s.t }}</strong></sc-if><sc-if value="{{ s.hl }}"><mark style="background:var(--hl-bg);color:var(--ink);padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.mk }}"><mark style="background:var(--gold-bg);color:var(--gold-fg);font-weight:600;padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.qa }}"><mark style="background:var(--err-bg);color:var(--err-fg);font-weight:600;border-bottom:1.5px dotted var(--err-fg);padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.mono }}"><span style="font-family:var(--f-mono);font-size:.86em;background:var(--ac-06);padding:1px 4px;border-radius:4px">{{ s.t }}</span></sc-if><sc-if value="{{ s.tag }}"><span style="{{ s.tagStyle }}">{{ s.t }}</span></sc-if><sc-if value="{{ s.umk }}"><span style="{{ s.umkStyle }}">{{ s.t }}</span></sc-if></sc-for></div></div>
                         </sc-for>
@@ -6771,11 +6801,12 @@ body::-webkit-scrollbar-thumb:hover{background:color-mix(in srgb, var(--ac) 58%,
                           <div style="display:grid;grid-template-columns:minmax(80px,34%) minmax(0,1fr);border-bottom:1px solid color-mix(in srgb, var(--ink) 22%, var(--card))"><div style="{{ r.kStyle }}">{{ r.k }}</div><div style="{{ r.vStyle }}"><sc-for list="{{ r.vParts }}" as="s" hint-placeholder-count="1"><sc-if value="{{ s.plain }}" hint-placeholder-val="{{ true }}">{{ s.t }}</sc-if><sc-if value="{{ s.sub }}"><span style="{{ s.subStyle }}">{{ s.t }}</span></sc-if><sc-if value="{{ s.term }}"><strong style="color:var(--ac-dk);font-weight:600">{{ s.t }}</strong></sc-if><sc-if value="{{ s.alt }}"><strong style="color:var(--comp-tx);font-weight:600;border-bottom:1.5px dotted var(--comp-ul)">{{ s.t }}</strong></sc-if><sc-if value="{{ s.hl }}"><mark style="background:var(--hl-bg);color:var(--ink);padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.mk }}"><mark style="background:var(--gold-bg);color:var(--gold-fg);font-weight:600;padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.qa }}"><mark style="background:var(--err-bg);color:var(--err-fg);font-weight:600;border-bottom:1.5px dotted var(--err-fg);padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.mono }}"><span style="font-family:var(--f-mono);font-size:.86em;background:var(--ac-06);padding:1px 4px;border-radius:4px">{{ s.t }}</span></sc-if><sc-if value="{{ s.tag }}"><span style="{{ s.tagStyle }}">{{ s.t }}</span></sc-if><sc-if value="{{ s.umk }}"><span style="{{ s.umkStyle }}">{{ s.t }}</span></sc-if></sc-for></div></div>
                         </sc-for>
                       </sc-if>
-                    </div></sc-if>
-                    <sc-if value="{{ b.hasBody }}"><div style="display:flex;flex-direction:column;gap:14px;padding:14px 18px 14px;min-width:0">
+                    </div></div></div></sc-if>
+                    <sc-if value="{{ b.hasBody }}"><div data-case-body="" style="{{ b.caseBodyStyle }}">
                       <sc-if value="{{ b.noChart }}"><span style="font-family:var(--f-mono);font-size:0.66rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ac-dk)"><sc-for list="{{ b.labelParts }}" as="s" hint-placeholder-count="1"><sc-if value="{{ s.plain }}" hint-placeholder-val="{{ true }}">{{ s.t }}</sc-if><sc-if value="{{ s.sub }}"><span style="{{ s.subStyle }}">{{ s.t }}</span></sc-if><sc-if value="{{ s.term }}"><strong style="color:var(--ac-dk);font-weight:600">{{ s.t }}</strong></sc-if><sc-if value="{{ s.alt }}"><strong style="color:var(--comp-tx);font-weight:600;border-bottom:1.5px dotted var(--comp-ul)">{{ s.t }}</strong></sc-if><sc-if value="{{ s.hl }}"><mark style="background:var(--hl-bg);color:var(--ink);padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.mk }}"><mark style="background:var(--gold-bg);color:var(--gold-fg);font-weight:600;padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.qa }}"><mark style="background:var(--err-bg);color:var(--err-fg);font-weight:600;border-bottom:1.5px dotted var(--err-fg);padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.mono }}"><span style="font-family:var(--f-mono);font-size:.86em;background:var(--ac-06);padding:1px 4px;border-radius:4px">{{ s.t }}</span></sc-if><sc-if value="{{ s.tag }}"><span style="{{ s.tagStyle }}">{{ s.t }}</span></sc-if><sc-if value="{{ s.umk }}"><span style="{{ s.umkStyle }}">{{ s.t }}</span></sc-if></sc-for></span></sc-if>
                       <sc-if value="{{ b.hasLead }}"><div style="color:var(--ink);font-size:0.95rem;line-height:1.6;text-wrap:pretty"><sc-for list="{{ b.leadParts }}" as="s" hint-placeholder-count="1"><sc-if value="{{ s.plain }}" hint-placeholder-val="{{ true }}">{{ s.t }}</sc-if><sc-if value="{{ s.sub }}"><span style="{{ s.subStyle }}">{{ s.t }}</span></sc-if><sc-if value="{{ s.term }}"><strong style="color:var(--ac-dk);font-weight:600">{{ s.t }}</strong></sc-if><sc-if value="{{ s.alt }}"><strong style="color:var(--comp-tx);font-weight:600;border-bottom:1.5px dotted var(--comp-ul)">{{ s.t }}</strong></sc-if><sc-if value="{{ s.hl }}"><mark style="background:var(--hl-bg);color:var(--ink);padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.mk }}"><mark style="background:var(--gold-bg);color:var(--gold-fg);font-weight:600;padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.qa }}"><mark style="background:var(--err-bg);color:var(--err-fg);font-weight:600;border-bottom:1.5px dotted var(--err-fg);padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.mono }}"><span style="font-family:var(--f-mono);font-size:.86em;background:var(--ac-06);padding:1px 4px;border-radius:4px">{{ s.t }}</span></sc-if><sc-if value="{{ s.tag }}"><span style="{{ s.tagStyle }}">{{ s.t }}</span></sc-if><sc-if value="{{ s.umk }}"><span style="{{ s.umkStyle }}">{{ s.t }}</span></sc-if></sc-for></div></sc-if>
-                      <sc-if value="{{ b.hasQuestion }}" hint-placeholder-val="{{ true }}"><div style="display:flex;gap:10px;align-items:flex-start"><span style="flex:none;display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--ink);color:var(--card);font-weight:700;font-size:0.9rem">?</span><div style="color:var(--ink);font-weight:600;font-size:1.15rem;line-height:1.35;letter-spacing:-.01em;text-wrap:pretty"><sc-for list="{{ b.questionParts }}" as="s" hint-placeholder-count="1"><sc-if value="{{ s.plain }}" hint-placeholder-val="{{ true }}">{{ s.t }}</sc-if><sc-if value="{{ s.sub }}"><span style="{{ s.subStyle }}">{{ s.t }}</span></sc-if><sc-if value="{{ s.term }}"><strong style="color:var(--ac-dk);font-weight:600">{{ s.t }}</strong></sc-if><sc-if value="{{ s.alt }}"><strong style="color:var(--comp-tx);font-weight:600;border-bottom:1.5px dotted var(--comp-ul)">{{ s.t }}</strong></sc-if><sc-if value="{{ s.hl }}"><mark style="background:var(--hl-bg);color:var(--ink);padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.mk }}"><mark style="background:var(--gold-bg);color:var(--gold-fg);font-weight:600;padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.qa }}"><mark style="background:var(--err-bg);color:var(--err-fg);font-weight:600;border-bottom:1.5px dotted var(--err-fg);padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.mono }}"><span style="font-family:var(--f-mono);font-size:.86em;background:var(--ac-06);padding:1px 4px;border-radius:4px">{{ s.t }}</span></sc-if><sc-if value="{{ s.tag }}"><span style="{{ s.tagStyle }}">{{ s.t }}</span></sc-if><sc-if value="{{ s.umk }}"><span style="{{ s.umkStyle }}">{{ s.t }}</span></sc-if></sc-for></div></div></sc-if>
+                      <sc-if value="{{ b.isMultiQ }}"><div data-multiq="" style="display:flex;flex-direction:column"><div style="font-size:0.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:2px">Answer each before revealing</div><sc-for list="{{ b.qList }}" as="q" hint-placeholder-count="2"><div style="{{ q.row }}"><span style="{{ q.badge }}">{{ q.n }}</span><div style="color:var(--ink);font-weight:600;font-size:1.08rem;line-height:1.4;letter-spacing:-.01em;text-wrap:pretty">{{ q.t }}</div></div></sc-for></div></sc-if><sc-if value="{{ b.hasSingleQ }}" hint-placeholder-val="{{ true }}"><div style="display:flex;gap:10px;align-items:flex-start"><span style="flex:none;display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--ink);color:var(--card);font-weight:700;font-size:0.9rem">?</span><div style="color:var(--ink);font-weight:600;font-size:1.15rem;line-height:1.35;letter-spacing:-.01em;text-wrap:pretty"><sc-for list="{{ b.questionParts }}" as="s" hint-placeholder-count="1"><sc-if value="{{ s.plain }}" hint-placeholder-val="{{ true }}">{{ s.t }}</sc-if><sc-if value="{{ s.sub }}"><span style="{{ s.subStyle }}">{{ s.t }}</span></sc-if><sc-if value="{{ s.term }}"><strong style="color:var(--ac-dk);font-weight:600">{{ s.t }}</strong></sc-if><sc-if value="{{ s.alt }}"><strong style="color:var(--comp-tx);font-weight:600;border-bottom:1.5px dotted var(--comp-ul)">{{ s.t }}</strong></sc-if><sc-if value="{{ s.hl }}"><mark style="background:var(--hl-bg);color:var(--ink);padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.mk }}"><mark style="background:var(--gold-bg);color:var(--gold-fg);font-weight:600;padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.qa }}"><mark style="background:var(--err-bg);color:var(--err-fg);font-weight:600;border-bottom:1.5px dotted var(--err-fg);padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.mono }}"><span style="font-family:var(--f-mono);font-size:.86em;background:var(--ac-06);padding:1px 4px;border-radius:4px">{{ s.t }}</span></sc-if><sc-if value="{{ s.tag }}"><span style="{{ s.tagStyle }}">{{ s.t }}</span></sc-if><sc-if value="{{ s.umk }}"><span style="{{ s.umkStyle }}">{{ s.t }}</span></sc-if></sc-for></div></div></sc-if>
+                      <sc-if value="{{ b.hasQFig }}">{{ b.qFigEl }}</sc-if>
                       <sc-if value="{{ b.hasOpts }}">
                         <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px">
                           <sc-for list="{{ b.opts }}" as="o" hint-placeholder-count="0">
@@ -6791,8 +6822,9 @@ body::-webkit-scrollbar-thumb:hover{background:color-mix(in srgb, var(--ac) 58%,
                         <div data-rat="" style="{{ b.ratBoxStyle }}">
                           <div style="display:flex;align-items:center;flex-wrap:wrap;gap:8px">
                             <span style="{{ b.verdictStyle }}">{{ b.verdict }}</span>
-                            <span style="color:var(--ink);font-weight:600">{{ b.answer }}</span>
+                            <sc-if value="{{ b.singleA }}" hint-placeholder-val="{{ true }}"><span style="color:var(--ink);font-weight:600">{{ b.answer }}</span></sc-if></div><sc-if value="{{ b.isMultiA }}"><div style="display:flex;flex-direction:column;gap:8px"><sc-for list="{{ b.aList }}" as="q" hint-placeholder-count="2"><div style="display:flex;gap:10px;align-items:flex-start"><span style="{{ q.badge }}">{{ q.n }}</span><span style="color:var(--ink);font-weight:600;line-height:1.45">{{ q.t }}</span></div></sc-for></div></sc-if><div style="display:none">
                           </div>
+                          <sc-if value="{{ b.hasAFig }}">{{ b.aFigEl }}</sc-if>
                           <div style="color:var(--ink);text-wrap:pretty" data-rationale=""><sc-for list="{{ b.rationaleParts }}" as="s" hint-placeholder-count="1"><sc-if value="{{ s.plain }}" hint-placeholder-val="{{ true }}">{{ s.t }}</sc-if><sc-if value="{{ s.sub }}"><span style="{{ s.subStyle }}">{{ s.t }}</span></sc-if><sc-if value="{{ s.term }}"><strong style="color:var(--ac-dk);font-weight:600">{{ s.t }}</strong></sc-if><sc-if value="{{ s.alt }}"><strong style="color:var(--comp-tx);font-weight:600;border-bottom:1.5px dotted var(--comp-ul)">{{ s.t }}</strong></sc-if><sc-if value="{{ s.hl }}"><mark style="background:var(--hl-bg);color:var(--ink);padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.mk }}"><mark style="background:var(--gold-bg);color:var(--gold-fg);font-weight:600;padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.qa }}"><mark style="background:var(--err-bg);color:var(--err-fg);font-weight:600;border-bottom:1.5px dotted var(--err-fg);padding:0 2px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{{ s.t }}</mark></sc-if><sc-if value="{{ s.mono }}"><span style="font-family:var(--f-mono);font-size:.86em;background:var(--ac-06);padding:1px 4px;border-radius:4px">{{ s.t }}</span></sc-if><sc-if value="{{ s.tag }}"><span style="{{ s.tagStyle }}">{{ s.t }}</span></sc-if><sc-if value="{{ s.umk }}"><span style="{{ s.umkStyle }}">{{ s.t }}</span></sc-if></sc-for></div>
                         </div>
                         </div></div>
@@ -7000,6 +7032,14 @@ body::-webkit-scrollbar-thumb:hover{background:color-mix(in srgb, var(--ac) 58%,
         </sc-if>
         </sc-if>
       </div>
+      <sc-if value="{{ hasQSecs }}">
+      <div data-q-secnav="" style="display:flex;flex-direction:column;gap:6px;padding:14px 12px;border-radius:18px;background:var(--surface);box-shadow:0 0 0 0.5px color-mix(in srgb, var(--ink) 9%, transparent),0 8px 24px -16px rgba(0,0,0,.22);max-height:46vh;overflow-y:auto">
+        <span style="font-size:0.66rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding:0 4px 2px">Sections</span>
+        <sc-for list="{{ qSecList }}" as="qs" hint-placeholder-count="0">
+          <button onClick="{{ qs.onClick }}" style="display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px;align-items:center;text-align:left;width:100%;padding:7px 8px;border:0;border-radius:10px;cursor:pointer;background:transparent;font-family:var(--f-sans);font-size:0.76rem;color:var(--ink)" style-hover="background:var(--ac-06)"><span style="font-family:var(--f-mono);font-size:0.66rem;font-weight:700;color:var(--ac-dk);min-width:26px">{{ qs.num }}</span><span style="font-weight:600;line-height:1.3;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">{{ qs.title }}</span><span style="{{ qs.valStyle }}">{{ qs.val }}</span></button>
+        </sc-for>
+      </div>
+      </sc-if>
       <div style="display:grid;grid-template-columns:minmax(0,1fr);gap:8px">
         <sc-if value="{{ notExam }}" hint-placeholder-val="{{ true }}">
         <button onClick="{{ toggleReport }}" title="Accuracy by quiz type, level and section" style="display:inline-flex;align-items:center;justify-content:center;gap:6px;height:34px;line-height:1;white-space:nowrap;box-sizing:border-box;padding:0 12px;border:0;border-radius:10px;cursor:pointer;font-family:var(--f-sans);font-size:0.74rem;font-weight:600;grid-column:1/-1;background:var(--surface);color:var(--ink);box-shadow:inset 0 0 0 0.5px color-mix(in srgb, var(--ink) 14%, transparent)" style-active="transform:scale(.97)">{{ reportBtnLabel }}</button>
@@ -7158,16 +7198,18 @@ body::-webkit-scrollbar-thumb:hover{background:color-mix(in srgb, var(--ac) 58%,
     <sc-for list="{{ quizCards }}" as="c" hint-placeholder-count="1">
       <div style="{{ qNav.animStyle }}">
       <sc-if value="{{ c.hasSecHead }}">
-        <div data-q-sechead="" style="display:flex;align-items:baseline;gap:10px;margin:10px 2px 12px;padding-bottom:8px;border-bottom:2px solid var(--ink);font-family:var(--f-sans)">
-          <span style="font-family:var(--f-mono);font-size:0.68rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap">Section</span>
-          <span style="min-width:0;font-size:clamp(1rem,1.7vw,1.16rem);font-weight:700;letter-spacing:-.015em;line-height:1.3;color:var(--ink);text-wrap:pretty">{{ c.secHead }}</span>
+        <div data-q-sechead="" id="{{ c.secAnchor }}" style="display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;align-items:center;margin:18px 0 14px;padding:14px 16px;border-radius:16px;background:var(--surface);box-shadow:inset 4px 0 0 var(--ac-solid),0 0 0 0.5px color-mix(in srgb, var(--ink) 9%, transparent);font-family:var(--f-sans)">
+          <span style="grid-row:span 3;display:inline-flex;align-items:center;justify-content:center;min-width:46px;height:46px;padding:0 8px;box-sizing:border-box;border-radius:13px;background:var(--ac-solid);color:#fff;font-family:var(--f-mono);font-size:0.95rem;font-weight:700">{{ c.secNum }}</span>
+          <span style="font-size:0.64rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ac-dk)">Section {{ c.secNum }}</span>
+          <span style="min-width:0;font-size:clamp(1.02rem,1.7vw,1.2rem);font-weight:700;letter-spacing:-.015em;line-height:1.3;color:var(--ink);text-wrap:pretty">{{ c.secTitle }}</span>
+          <span style="display:flex;flex-direction:column;gap:6px;font-size:0.74rem;color:var(--muted)">{{ c.secMeta }}<span style="display:block;height:4px;border-radius:4px;background:color-mix(in srgb, var(--ink) 8%, transparent);overflow:hidden"><span style="{{ c.secBarStyle }};display:block"></span></span></span>
         </div>
       </sc-if>
       <div data-q-pair="" style="display:grid;gap:14px;align-items:start">
       <div data-q-col="" style="display:flex;flex-direction:column;min-width:0">
       <div style="{{ c.cardStyle }}">
         <div data-q-index="{{ c.qid }}" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 10px;margin-bottom:7px">
-          <div style="display:flex;align-items:center;gap:9px;font-family:var(--f-sans);font-size:0.66rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);white-space:nowrap"><span style="flex:0 0 auto;color:var(--muted);font-family:var(--f-sans);font-size:0.82rem;font-weight:600;letter-spacing:0">{{ c.numOnly }}</span>{{ c.numTotal }}<sc-if value="{{ c.hasLvl }}"><span title="{{ c.lvlTitle }}" style="{{ c.lvlStyle }}">{{ c.lvlLabel }}</span></sc-if><sc-if value="{{ c.hasSrc }}"><span title="Source section" style="font-family:var(--f-mono);font-size:0.66rem;font-weight:600;letter-spacing:.02em;text-transform:none;padding:2px 7px;border-radius:16px;background:var(--ac-10);color:var(--ac-dk)">{{ c.src }}</span></sc-if></div>
+          <div style="display:flex;align-items:center;gap:9px;font-family:var(--f-sans);font-size:0.66rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);white-space:nowrap"><span style="flex:0 0 auto;color:var(--ink);font-family:var(--f-sans);font-size:0.86rem;font-weight:700;letter-spacing:0">{{ c.numOnly }}</span>{{ c.numTotal }}<span style="font-family:var(--f-sans);font-size:0.62rem;font-weight:600;letter-spacing:.06em;padding:2px 7px;border-radius:999px;background:color-mix(in srgb, var(--ink) 6%, transparent);color:var(--muted)">{{ c.secPosLabel }}</span><sc-if value="{{ c.hasLvl }}"><span title="{{ c.lvlTitle }}" style="{{ c.lvlStyle }}">{{ c.lvlLabel }}</span></sc-if><sc-if value="{{ c.hasSrc }}"><span title="Source section" style="font-family:var(--f-mono);font-size:0.66rem;font-weight:600;letter-spacing:.02em;text-transform:none;padding:2px 7px;border-radius:16px;background:var(--ac-10);color:var(--ac-dk)">{{ c.src }}</span></sc-if></div>
           <sc-if value="{{ c.hasAttempts }}"><span style="font-family:var(--f-sans);font-size:0.66rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--gold-fg);background:var(--gold-bg);border:1px solid var(--gold-line);padding:3px 8px;border-radius:999px;white-space:nowrap">{{ c.attemptLabel }}</span></sc-if>
           <sc-if value="{{ c.showRetry }}"><button onClick="{{ c.onRetry }}" style="font-family:var(--f-sans);font-size:0.66rem;font-weight:600;padding:4px 10px;border-radius:10px;cursor:pointer;border:1px solid color-mix(in srgb, var(--ac) 22%, var(--line));background:var(--surface);color:var(--ac-dk)" style-hover="background:var(--ac-10)">Try again</button></sc-if>
         </div>
@@ -7198,9 +7240,27 @@ body::-webkit-scrollbar-thumb:hover{background:color-mix(in srgb, var(--ac) 58%,
             <button onClick="{{ c.onToggleRat }}" style="font-family:var(--f-sans);font-size:0.74rem;font-weight:600;padding:7px 14px;border-radius:10px;cursor:pointer;border:0;box-shadow:inset 0 0 0 0.5px var(--ac-30);background:var(--ac-06);color:var(--ac-dk);text-align:left" style-hover="background:var(--ac-10)">{{ c.ratBtnLabel }}</button>
           </sc-if>
           <sc-if value="{{ c.showRationale }}">
-            <div style="background:var(--rat-bg);border:0;border-radius:10px;padding:11px 14px;animation:card-in .4s cubic-bezier(.22,1.04,.3,1) both;font-family:var(--f-sans);font-size:0.82rem;line-height:1.6;color:var(--rat-fg)">
-              <span style="display:block;margin-bottom:4px;font-size:0.66rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--rat-lb)">Rationale</span>
-              {{ c.r }}
+            <div data-rat2="" style="display:flex;flex-direction:column;gap:12px;background:var(--rat-bg);border:0;border-radius:14px;padding:14px 16px 16px;animation:card-in .4s cubic-bezier(.22,1.04,.3,1) both;font-family:var(--f-sans);font-size:0.86rem;line-height:1.6;color:var(--rat-fg)">
+              <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px">
+                <span style="font-size:0.66rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--rat-lb)">Rationale</span>
+                <span style="display:inline-flex;align-items:center;gap:8px;padding:4px 10px 4px 4px;border-radius:999px;background:color-mix(in srgb, var(--surface) 70%, var(--rat-bg));font-size:0.78rem;font-weight:600;color:var(--rat-fg)"><span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:999px;background:var(--case-fg);color:#fff;font-family:var(--f-mono);font-size:0.72rem;font-weight:700">{{ c.ratAnsLetter }}</span>{{ c.ratAnsText }}</span>
+              </div>
+              <div style="display:flex;flex-direction:column;gap:4px">
+                <span style="font-size:0.7rem;font-weight:700;letter-spacing:.04em;color:var(--rat-lb)">Why {{ c.ratAnsLetter }} is correct</span>
+                <div style="text-wrap:pretty">{{ c.r }}</div>
+              </div>
+              <sc-if value="{{ c.hasWhy }}">
+                <div style="display:flex;flex-direction:column;gap:7px">
+                  <span style="font-size:0.7rem;font-weight:700;letter-spacing:.04em;color:var(--rat-lb)">Why the other choices are wrong</span>
+                  <sc-for list="{{ c.whyRows }}" as="wr" hint-placeholder-count="0">
+                    <div style="{{ wr.rowStyle }}">
+                      <span style="{{ wr.badgeStyle }}">{{ wr.letter }}</span>
+                      <span style="display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-weight:700;line-height:1.4;color:var(--rat-fg)">{{ wr.text }}<sc-if value="{{ wr.pick }}"><span style="font-size:0.6rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:2px 7px;border-radius:999px;background:#C02626;color:#fff">Your pick</span></sc-if></span>
+                      <span style="font-size:0.82rem;line-height:1.55;color:var(--rat-fg);opacity:.92;text-wrap:pretty">{{ wr.why }}</span>
+                    </div>
+                  </sc-for>
+                </div>
+              </sc-if>
             </div>
           </sc-if>
           <sc-if value="{{ c.hasErrTags }}">
@@ -7365,7 +7425,7 @@ function PKEY(k){ return "reviewer:" + PERIOD + ":" + k; }
    REVIEWER SHELL — engine. Do not edit below the SUBJECT object.
    Per subject, replace ONLY the SUBJECT object.
 
-   Block types allowed inside a section's `blocks` array:
+   Block types allowed inside a section's blocks array:
      {t:'head',  text}
      {t:'prose', text}                        **violet** ~~teal~~ inline
      {t:'list',  items:[str]}
@@ -7377,7 +7437,7 @@ function PKEY(k){ return "reviewer:" + PERIOD + ":" + k; }
      {t:'test',  name, kind, subtitle, rows:[[label,value]], caption}
      {t:'case',  label, prompt, findings:[[label,value]], answer, rationale}
    ============================================================ */
-/* School subject colours — set `accent` to match the subject:
+/* School subject colours — set accent to match the subject:
      Pharmacology .................. PHARM20 .... #5D3FD3
      Medicine ...................... MED20 ...... #C41E3A
      General and Systemic Pathology  PATHO20 .... #0F52BA
@@ -7387,6 +7447,48 @@ function PKEY(k){ return "reviewer:" + PERIOD + ":" + k; }
      Preventive, Family, and Community Medicine  PFCM21 .... #C08A0B
      Physician-Patient Relationships (Bioethics)  PPR21 .... #168A36   */
 /* Reference module rendered by the Templates tab — real blocks through the real renderer. */
+/* MR-PATCH drugmap */
+function buildDrugMap(b){
+  var h = React.createElement, cls = b.classes || [], ramp = subjRamp(Math.max(cls.length, 2), true);
+  var strip = function(t){ return String(t == null ? "" : t).replace(/\*\*|==|~~|`|%%|!!|\{(?:MK|OT|BK|HL)\}/g, "").trim(); };
+  var nDrugs = cls.reduce(function(a, c){ return a + (c.drugs || []).length; }, 0);
+  var uid = "dm-" + Math.random().toString(36).slice(2, 7);
+  var chip = function(txt, k){ return h("span", {key:k, style:{display:"inline-flex", alignItems:"center", gap:6, fontSize:"0.72rem", fontWeight:700, letterSpacing:".04em", padding:"5px 11px", borderRadius:999, background:"var(--ac-06)", color:"var(--ac-dk)", border:"1px solid color-mix(in srgb, var(--ac) 28%, transparent)"}}, txt); };
+  var capsule = function(c){ return h("svg", {width:26, height:12, viewBox:"0 0 26 12", "aria-hidden":"true", style:{flex:"none", marginTop:5}},
+    h("rect", {x:0.75, y:0.75, width:24.5, height:10.5, rx:5.25, fill:"var(--card)", stroke:c, strokeWidth:1.5}),
+    h("path", {d:"M6 0.75 H13 V11.25 H6 A5.25 5.25 0 0 1 6 0.75 Z", fill:c})); };
+  var index = h("div", {style:{display:"flex", flexWrap:"wrap", gap:7, margin:"14px 0 18px"}}, cls.map(function(c, i){
+    var col = ramp[i][0];
+    return h("button", {key:i, type:"button", onClick:function(){ var el = document.getElementById(uid + "-" + i); if(el) el.scrollIntoView({behavior:"smooth", block:"start"}); },
+      style:{display:"inline-flex", alignItems:"center", gap:7, cursor:"pointer", fontFamily:"var(--f-sans)", fontSize:"0.78rem", fontWeight:600, color:"var(--ink)", background:"color-mix(in srgb, " + col + " 9%, var(--card))", border:"1px solid color-mix(in srgb, " + col + " 35%, transparent)", borderRadius:999, padding:"6px 12px 6px 8px"}},
+      h("span", {style:{width:9, height:9, borderRadius:999, background:col, flex:"none"}}), strip(c.name));
+  }));
+  var cards = h("div", {style:{display:"grid", gridTemplateColumns:"repeat(auto-fill, minmax(min(100%, 300px), 1fr))", gap:14, alignItems:"start"}}, cls.map(function(c, i){
+    var col = ramp[i][0], ds = c.drugs || [];
+    return h("div", {key:i, id:uid + "-" + i, style:{scrollMarginTop:96, borderRadius:16, overflow:"hidden", background:"color-mix(in srgb, " + col + " 5%, var(--card))", border:"1px solid color-mix(in srgb, " + col + " 30%, transparent)", boxShadow:"0 10px 26px -20px " + col}},
+      h("div", {style:{display:"flex", alignItems:"center", gap:11, padding:"13px 15px", color:"#fff", background:"linear-gradient(120deg, " + col + " 0%, color-mix(in srgb, " + col + " 70%, #120a20) 100%)"}},
+        h("span", {style:{fontFamily:"var(--f-mono)", fontSize:"0.78rem", fontWeight:700, width:30, height:30, borderRadius:9, display:"inline-flex", alignItems:"center", justifyContent:"center", background:"rgba(255,255,255,.18)", border:"1px solid rgba(255,255,255,.35)", flex:"none"}}, (i < 9 ? "0" : "") + (i + 1)),
+        h("span", {style:{display:"flex", flexDirection:"column", minWidth:0, flex:1}},
+          h("span", {style:{fontSize:"0.98rem", fontWeight:700, letterSpacing:"-.01em", lineHeight:1.2}}, strip(c.name)),
+          c.sec ? h("span", {style:{fontSize:"0.66rem", fontWeight:700, letterSpacing:".12em", textTransform:"uppercase", opacity:.82, marginTop:3}}, strip(c.sec)) : null),
+        h("span", {style:{fontSize:"0.7rem", fontWeight:700, padding:"4px 9px", borderRadius:999, background:"rgba(255,255,255,.2)", flex:"none"}}, ds.length + (ds.length === 1 ? " drug" : " drugs"))),
+      h("div", {style:{padding:"6px 15px 10px"}}, ds.map(function(d, j){
+        return h("div", {key:j, style:{display:"flex", gap:11, alignItems:"flex-start", padding:"10px 0", borderTop:j ? "1px dashed color-mix(in srgb, " + col + " 28%, transparent)" : "0"}},
+          capsule(col),
+          h("span", {style:{display:"flex", flexDirection:"column", gap:2, minWidth:0}},
+            h("span", {style:{fontSize:"0.93rem", fontWeight:700, color:"color-mix(in srgb, " + col + " 55%, var(--ink))", lineHeight:1.3}}, strip(d[0])),
+            d[1] ? h("span", {style:{fontSize:"0.82rem", color:"var(--muted)", lineHeight:1.45}}, strip(d[1])) : null));
+      })));
+  }));
+  return h("div", {"data-drugmap":"1", className:"rv-card", style:{background:"var(--card)", border:"1px solid var(--card-line)", borderRadius:20, padding:"20px 20px 16px"}},
+    h("div", {style:{display:"flex", flexWrap:"wrap", alignItems:"flex-end", justifyContent:"space-between", gap:12}},
+      h("div", {style:{display:"flex", flexDirection:"column", gap:4}},
+        h("span", {style:{fontSize:"0.66rem", fontWeight:700, letterSpacing:".16em", textTransform:"uppercase", color:"var(--ac-dk)"}}, strip(b.kicker || "Drug atlas")),
+        h("span", {style:{fontSize:"1.35rem", fontWeight:700, letterSpacing:"-.02em", color:"var(--ink)", lineHeight:1.15}}, strip(b.title || "Drug classification"))),
+      h("div", {style:{display:"flex", gap:7, flexWrap:"wrap"}}, [chip(cls.length + " classes", "c"), chip(nDrugs + " drugs", "d")])),
+    index, cards,
+    b.caption ? h("div", {style:{marginTop:14, paddingTop:12, borderTop:"1px solid var(--card-line)", fontSize:"0.78rem", color:"var(--muted)", lineHeight:1.5}}, strip(b.caption)) : null);
+}
 var TEMPLATE_MOD = {
   id: "tpl",
   short: "REFERENCE \u00B7 Card Templates",
@@ -7404,7 +7506,7 @@ var TEMPLATE_MOD = {
       blocks: [
         {t:"prose", text:"**Head** is a subtopic heading inside a section — it breaks a long section into named parts without creating a new section. **Prose** is the default block for running explanation. Both examples appear immediately below."},
         {t:"head", text:"This is a head block"},
-        {t:"prose", text:"This is a prose block. It carries inline marks: **legend A** for drugs and key terms, ~~legend B~~ for enzymes and organisms, `2 g q12h` for dosing, and end-of-sentence pills. {MK}"},
+        {t:"prose", text:"This is a prose block. It carries inline marks: **legend A** for drugs and key terms, ~~legend B~~ for enzymes and organisms, 2 g q12h for dosing, and end-of-sentence pills. {MK}"},
         {t:"note", label:"How to ask", text:"\"add a heading for X\" · \"write this as prose\""}
       ]
     },
@@ -7416,7 +7518,7 @@ var TEMPLATE_MOD = {
         {t:"list", items:[
           "First item — a **named term** with its explanation.",
           "Second item — enzymes and organisms take ~~legend B~~.",
-          "Third item — a value renders as `1 g daily`."
+          "Third item — a value renders as 1 g daily."
         ]},
         {t:"note", label:"How to ask", text:"\"make these bullets\" · \"list these out\""}
       ]
@@ -7441,7 +7543,7 @@ var TEMPLATE_MOD = {
         {t:"table", head:["Column one","Column two","Column three"], rows:[
           ["**A named drug**","Its mechanism","Its clinical use"],
           ["**A second drug**","A different mechanism","A different use"],
-          ["**A third drug**","~~enzyme target~~","Dose `500 mg q8h`"]
+          ["**A third drug**","~~enzyme target~~","Dose 500 mg q8h"]
         ], caption:"The caption tells the reader which column carries the discrimination."},
         {t:"note", label:"How to ask", text:"\"type this out as a table\" · \"table with columns A, B, C\""}
       ]
@@ -7450,7 +7552,7 @@ var TEMPLATE_MOD = {
       id: "tpl-profile",
       title: "Profile cards",
       blocks: [
-        {t:"prose", text:"One named drug, organism, lab test or physical exam sign profiled on its own card. Use a table or comparison card instead when several are compared side by side. `kind` sets the header colour: Drug purple, Causative agent (Bacteria, Virus, Fungi, Parasite, Prion, Toxin) berry, Disease (Disorder, Syndrome, Condition, Lesion, Tumor, Defect) blue, Test green, Sign (PE, Maneuver) red; the card outline follows the same colour; any other kind takes the subject accent. An entity with no `kind` is read as Drug only if it has coverage, ADME or drug rows (Mechanism, Dose, Adverse effects); otherwise Disease."},
+        {t:"prose", text:"One named drug, organism, lab test or physical exam sign profiled on its own card. Use a table or comparison card instead when several are compared side by side. kind sets the header colour: Drug purple, Causative agent (Bacteria, Virus, Fungi, Parasite, Prion, Toxin) berry, Disease (Disorder, Syndrome, Condition, Lesion, Tumor, Defect) blue, Test green, Sign (PE, Maneuver) red; the card outline follows the same colour; any other kind takes the subject accent. An entity with no kind is read as Drug only if it has coverage, ADME or drug rows (Mechanism, Dose, Adverse effects); otherwise Disease."},
         {t:"entity", kind:"Drug", name:"Vancomycin", subtitle:"Glycopeptide · IV (oral for ~~C. difficile~~)",
           covers:["Gram +","MRSA","C. difficile"], misses:["Gram −"],
           rows:[
@@ -7490,7 +7592,7 @@ var TEMPLATE_MOD = {
           ["Pitfall","Often negative in the elderly"]
         ]},
         {t:"note", label:"Row colours", text:"The row label picks the colour. Teal core: Principle, Mechanism, Definition. Slate procedure: Method, Technique, Specimen, Medium, Stain, Position. Green clinical: Uses, Indications, Treatment, Drug of choice. Purple PK: Absorption, Distribution, Metabolism, Excretion, Half-life, Route, Dose. Blue interpretation: Interpretation, Diagnosis, Indicates, Sensitivity, Specificity. Plum biology: Morphology, Virulence, Colony, Habitat, Transmission, Disease. Amber caution: Limitation, Resistance, Interactions, False positives, Pitfall. Rust danger: Toxicity, Adverse effects, Contraindications. Gold strip: Note, Pearl, or the caption. Gray: anything else. The higher-risk colour wins a tie; force one with a third item, e.g. `[\"Pearl\",\"…\",\"danger\"]`."},
-        {t:"note", label:"Row rules", text:"`covers`/`misses` become chips. Write all four ADME rows; they group into one grid. Method or Technique written `1. … 2. … 3. …` becomes numbered steps. Tests and signs carry both Positive and Negative rows as `seen → meaning`; the arrow splits them into the results grid. {MK} in the Note or caption raises the Must know tag. One takeaway per card; leave out any row the source lacks."},
+        {t:"note", label:"Row rules", text:"covers/misses become chips. Write all four ADME rows; they group into one grid. Method or Technique written 1. … 2. … 3. … becomes numbered steps. Tests and signs carry both Positive and Negative rows as seen → meaning; the arrow splits them into the results grid. {MK} in the Note or caption raises the Must know tag. One takeaway per card; leave out any row the source lacks."},
         {t:"note", label:"How to ask", text:"\"profile this drug\" · \"make this a test card\" · \"sign card for Murphy's\""}
       ]
     },
@@ -7523,7 +7625,7 @@ var TEMPLATE_MOD = {
           {label:"Second route", steps:["Shared starting point","~~Second mechanism~~","Its consequence","**Same end result**"]},
           {label:"Third route", steps:["Shared starting point","~~Third mechanism~~","Its consequence","**Same end result**"]}
         ], note:"Each column carries its own full path from start to end, so the routes can be read down rather than across. Use this when the paths are long enough that the horizontal version would wrap."},
-        {t:"prose", text:"A flowchart can also carry a figure beside it, equal height, when the two are read against each other. Add a `fig` to the mech block — the flowchart stays on the left."},
+        {t:"prose", text:"A flowchart can also carry a figure beside it, equal height, when the two are read against each other. Add a fig to the mech block — the flowchart stays on the left."},
         {t:"mech", title:"Flowchart with a figure beside it", steps:[
           "Trigger",
           "~~The target~~",
@@ -7607,7 +7709,7 @@ var TEMPLATE_MOD = {
         {t:"figtext",
           fig:{slot:"tpl-demo", label:"Figure No. N", caption:"The figure being explained.", describes:"What to look at first."},
           head:"The heading on the text side",
-          paras:["The first paragraph, which takes the full rich-text syntax — **terms**, ~~second-legend terms~~ and `values`.","A second paragraph. Longer than three, or anything needing a list, table or mechanism, belongs in separate full-width blocks."]
+          paras:["The first paragraph, which takes the full rich-text syntax — **terms**, ~~second-legend terms~~ and values.","A second paragraph. Longer than three, or anything needing a list, table or mechanism, belongs in separate full-width blocks."]
         },
         {t:"figtext", side:"right",
           head:"The mirror: figure on the right",
@@ -7635,7 +7737,7 @@ var TEMPLATE_MOD = {
       id: "tpl-flow",
       title: "Flow diagrams",
       blocks: [
-        {t:"prose", text:"Ordered steps. Three, five or six single-track steps render as **chevron step columns**; exactly four render as **big numbers**; one or two render as **vertical steps** and seven or more as a **vertical metro line**; nodes with mnemonic `ic` letters render as **letter bands**. Groups give two labelled tracks, and zones give colour-coded triage rows. **Metro**, **vertical steps**, **vertical metro**, **stacked numbers** and **step pills** are opt-in with `style`. Only the looks on this page are used."},
+        {t:"prose", text:"Ordered steps. Three, five or six single-track steps render as **chevron step columns**; exactly four render as **big numbers**; one or two render as **vertical steps** and seven or more as a **vertical metro line**; nodes with mnemonic ic letters render as **letter bands**. Groups give two labelled tracks, and zones give colour-coded triage rows. **Metro**, **vertical steps**, **vertical metro**, **stacked numbers** and **step pills** are opt-in with style. Only the looks on this page are used."},
         {t:"flow", label:"Diagram 1", title:"Step columns (3 to 6 steps)", nodes:[
           {t:"First step", sub:"What happens here"},
           {t:"Second step", sub:"What follows"},
@@ -7691,7 +7793,7 @@ var TEMPLATE_MOD = {
       id: "tpl-checks",
       title: "Sign grids and bands",
       blocks: [
-        {t:"prose", text:"A set of signs, criteria or factors. **Accent** is a plain set or count-based rule; **danger** means any one sign is serious and renders pink. With no style it renders as the **compact sheet**, numbered top to bottom; **danger** turns the sheet pink. Mnemonic letters (`ic`) or `style:\"letters\"` give **letter bands**; any flow look above can be set with `style`."},
+        {t:"prose", text:"A set of signs, criteria or factors. **Accent** is a plain set or count-based rule; **danger** means any one sign is serious and renders pink. With no style it renders as the **compact sheet**, numbered top to bottom; **danger** turns the sheet pink. Mnemonic letters (ic) or `style:\"letters\" give **letter bands**; any flow look above can be set with style`."},
         {t:"table", groups:[["",1],["Urine",3],["Blood",2]], head:["Drug class","NaCl","K⁺","Ca²⁺","K⁺","pH"], rows:[
           ["Loop diuretics","↑↑↑","↑","↑","↓","↑"],
           ["Thiazides","↑↑","↑","↓","↓","↑"],
@@ -7753,15 +7855,24 @@ var TEMPLATE_MOD = {
       id: "tpl-review",
       title: "Final Review",
       blocks: [
-        {t:"prose", text:"The last section of every module, titled with its roman numeral and **Final Review**, holding one key card of 6 to 8 must-remember lines. Written as `X → Y` pairings with the numbers that get asked. The shell does not show it as a study section: its lines open the cram sheet (Also remember) as the **Must remember** card. Any non-key blocks in the section stay in the study view."},
-        {t:"note", label:"Cram sheet bullets", text:"The module `summary` is the complete final cram. Each `## Heading` is a card. A line starting `- ` is demoted one level under the line above it, and `-- ` two levels, so an entity is the parent line and its features sit beneath it. No semicolons; every high-yield fact in the module belongs here. Last card: `## Commonly confused` with `A vs B` lines."},
+        {t:"prose", text:"The last section of every module, titled with its roman numeral and **Final Review**, holding one key card of 6 to 8 must-remember lines. Written as X → Y pairings with the numbers that get asked. The shell does not show it as a study section: its lines open the cram sheet (Also remember) as the **Must remember** card. Any non-key blocks in the section stay in the study view."},
+        {t:"note", label:"Cram sheet bullets", text:"The module summary is the complete final cram. Each ## Heading is a card. A line starting -  is demoted one level under the line above it, and --  two levels, so an entity is the parent line and its features sit beneath it. No semicolons; every high-yield fact in the module belongs here. Last card: ## Commonly confused with A vs B lines."},
         {t:"key", label:"Must remember", items:[
           "First must-remember line → its answer.",
-          "Second line with a cut-off `≥ 2`.",
+          "Second line with a cut-off ≥ 2.",
           "Third line naming the **discriminator**.",
           "A fourth, up to eight in total."
         ]},
         {t:"note", label:"How to ask", text:"\"add a Final Review\" · \"rewrite the Final Review\""}
+      ]
+    },
+    {
+      id: "tpl-drugmap",
+      title: "Drug atlas (drugmap)",
+      blocks: [
+        {t:"prose", text:"The Compiled Drug Classification at the end of every PHARM20 module: one card per class in its ramp colour, drugs as capsule rows with a one-line discriminator, a clickable class index and class and drug counts on top."},
+        {t:"drugmap", kicker:"Drug atlas", title:"Drug classification, example", classes:[{name:"First class", sec:"Sec. II", drugs:[["Drug one","What sets it apart"],["Drug two","What sets it apart"]]},{name:"Second class", sec:"Sec. III", drugs:[["Drug three","What sets it apart"]]}], caption:"Read one card per class; tap a class in the index to jump to it."},
+        {t:"note", label:"How to ask", text:"\"compile the drugs as a drug atlas\" \u00b7 \"drugmap for this module\""}
       ]
     },
     {
@@ -7783,7 +7894,7 @@ var TEMPLATE_MOD = {
       id: "tpl-auto",
       title: "Auto-styled diagrams",
       blocks: [
-        {t:"prose", text:"The shell picks these layouts from the data shape. No `style` is set on any block below."},
+        {t:"prose", text:"The shell picks these layouts from the data shape. No style is set on any block below."},
         {t:"flow", label:"Diagram 1", title:"Four steps become big numbers", nodes:[{t:"Assess", sub:"History and exam"},{t:"Classify", sub:"Match the first row"},{t:"Treat", sub:"Per classification"},{t:"Follow up", sub:"Return date"}]},
         {t:"flow", label:"Diagram 2", title:"Three or five to six steps become step columns", nodes:[{t:"Attachment", sub:"Adhesins bind host"},{t:"Invasion", sub:"Crosses the barrier"},{t:"Spread", sub:"Blood or lymph"}]},
         {t:"checks", label:"Diagram 3", title:"Checks with no style: compact sheet", items:[{t:"Fever", sub:"Above 38 °C"},{t:"Rash", sub:"Palms and soles"},{t:"Lymphadenopathy", sub:"Generalized"},{t:"Mucous patches", sub:"Oral or genital"}]},
@@ -7842,7 +7953,7 @@ var TEMPLATE_MOD = {
       id: "tpl-doc",
       title: "Doc said",
       blocks: [
-        {t:"prose", text:"A `note` whose label names the lecturer (\"Doc said\", \"According to Doc\", \"Doc's note\", \"Lecturer\") renders as a compact white quote card, label as the headline, with cut-out quote marks at the top-right and bottom-left corners. Use it for the lecturer's own words, emphasis and asides."},
+        {t:"prose", text:"A note whose label names the lecturer (\"Doc said\", \"According to Doc\", \"Doc's note\", \"Lecturer\") renders as a compact white quote card, label as the headline, with cut-out quote marks at the top-right and bottom-left corners. Use it for the lecturer's own words, emphasis and asides."},
         {t:"note", label:"Doc said", text:"What the lecturer stressed, in a sentence or two. **Key terms** stay bold."},
         {t:"note", label:"According to Doc", text:"A second example, so the card can be compared across lengths. Longer quotes wrap beside the mark on desktop and phone alike."},
         {t:"note", label:"How to ask", text:"\"make this a Doc said card\" \u00b7 \"label it According to Doc\""}
@@ -7854,10 +7965,10 @@ var TEMPLATE_MOD = {
       blocks: [
         {t:"prose", text:"These work inside every block above."},
         {t:"table", head:["Mark","Written as","Used for"], rows:[
-          ["**Legend A**","`**term**`","Drugs, agents and key terms"],
-          ["~~Legend B~~","`~~term~~`","Enzymes, organisms and mechanisms"],
-          ["==Highlight==","`==term==`","Anything you want to stand out on the page"],
-          ["Monospace","`2 g q12h`","Doses, values and gene names"],
+          ["**Legend A**","**term**","Drugs, agents and key terms"],
+          ["~~Legend B~~","~~term~~","Enzymes, organisms and mechanisms"],
+          ["==Highlight==","==term==","Anything you want to stand out on the page"],
+          ["Monospace","2 g q12h","Doses, values and gene names"],
           ["Must-know pill {MK}","`{MK}`","A sentence that will be asked"],
           ["Highlight pill {HL}","`{HL}`","A sentence the lecturer stressed"],
           ["Old-trans pill {OT}","`{OT}`","Material carried from an older transcript"]
@@ -7882,6 +7993,7 @@ function ensureData(){
   buildFromManifest();
   if(window.__dcApplyPatches) window.__dcApplyPatches();
   SUBJECTS = window.SUBJECTS || [];
+  try { attachCaseFigs(SUBJECTS); } catch(e){}
   if(!SUBJECT || SUBJECT === EMPTY_SUBJECT) SUBJECT = SUBJECTS[0] || EMPTY_SUBJECT;
   return SUBJECTS;
 }
@@ -8081,6 +8193,22 @@ function expandAcronyms(m){
   var res = Object.assign({}, m, {sections: secs});
   return res;
 }
+/* MR-PATCH rich rationale */
+function RICHEL(v){
+  var s = String(v == null ? "" : v);
+  if(!s) return "";
+  var h = React.createElement, out = [];
+  s.split(/(\*\*\*[^*]+\*\*\*|\*\*(?:[^*]|\*(?!\*))+\*\*|~~[^~]+~~|==[^=]+==|%%[^%]+%%|!![^!]+!!|`[^`]+`|\{(?:MK|OT|BK|HL)\})/g).forEach(function(p, i){
+    if(!p) return;
+    var m;
+    if((m = /^\*\*\*([^*]+)\*\*\*$/.exec(p)) || (m = /^\*\*([\s\S]+)\*\*$/.exec(p)) || (m = /^==([\s\S]+)==$/.exec(p)) || (m = /^%%([\s\S]+)%%$/.exec(p)) || (m = /^!!([\s\S]+)!!$/.exec(p))) out.push(h("strong", {key:i, style:{fontWeight:700}}, m[1]));
+    else if((m = /^~~([\s\S]+)~~$/.exec(p))) out.push(h("em", {key:i}, m[1]));
+    else if((m = /^`([\s\S]+)`$/.exec(p))) out.push(m[1]);
+    else if(/^\{(?:MK|OT|BK|HL)\}$/.test(p)) return;
+    else out.push(p);
+  });
+  return h(React.Fragment, null, out);
+}
 function subjRamp(n, vivid){
   var A = SUBJECT.accent || "#0F52BA", C = (COMPS[String(SUBJECT.id || "").split("-")[0]] || COMPS["patho20"])[0], out = [];
   for(var i = 0; i < n; i++){
@@ -8098,7 +8226,7 @@ var RE_RICH = /(\*\*\*[^*]+\*\*\*|\*\*(?:[^*]|\*(?!\*))+\*\*|~~[^~]+~~|==[^=]+==
 var TAGS = {
   MK: {label:"MUST KNOW", fg:"#8A6A10", bg:"#FDF3D4", bd:"#EBDCB4"},
   OT: {label:"OLD TRANS", fg:"var(--ac-dk)", bg:"var(--ac-10)", bd:"var(--ac-30)"},
-  BK: {label:"BOOK",      fg:"var(--teal)", bg:"#E7F2F1", bd:"#B9DAD7"},
+  BK: {label:"BOOK",      fg:"var(--teal)", bg:"color-mix(in srgb, var(--teal) 14%, var(--card))", bd:"color-mix(in srgb, var(--teal) 42%, var(--card))"}, /* MR-PATCH dark readability */
   HL: {label:"HIGH YIELD",fg:"var(--err-fg)", bg:"var(--err-bg)", bd:"var(--err-line)"}
 };
 var TAG_BASE = "font-family:var(--f-sans);font-size:0.66rem;font-weight:600;letter-spacing:.07em;padding:1px 5px;border-radius:4px;vertical-align:.12em;white-space:nowrap;margin-left:3px;";
@@ -8111,11 +8239,11 @@ function pushPlain(out, text){ if(text) out.push({t:text, plain:true}); }
 function resolveMarks(out){ return out; }
 function isOff(){ return false; }
 
-/* One style per run: marks nested inside a bold run (`code`, ~~alt~~) keep their text in the bold style; tags inside it move just after. */
+/* One style per run: marks nested inside a bold run (code, ~~alt~~) keep their text in the bold style; tags inside it move just after. */
 function innerMarks(t, tags){
   return String(t).replace(/\{(MK|OT|BK|HL)\}/g, function(_, k){ var tg = TAGS[k]; tags.push({t:tg.label, tag:true, tagStyle:TAG_BASE + "color:" + tg.fg + ";background:" + tg.bg + ";border:1px solid " + tg.bd}); return ""; }).replace(/`([^`]+)`/g, "$1").replace(/~~([^~]+)~~/g, "$1").replace(/\s+$/, "");
 }
-/* Fields the template prints as plain text: drop markdown marks so "**x**", "~~x~~", "`x`" and "{MK}" never show raw. Rich "parts" arrays are left alone. */
+/* Fields the template prints as plain text: drop markdown marks so "**x**", "~~x~~", "x" and "{MK}" never show raw. Rich "parts" arrays are left alone. */
 var PLAIN_KEYS = {t:1, sub:1, title:1, caption:1, rule:1, tblTitle:1, tblLabel:1, from:1, to:1, answer:1, name:1, desc:1, k:1, head:1, label:1, folderHead:1, asThen:1, cfxHead:1, verdict:1, lk:1, rk:1, a:1, b:1, at:1, bt:1, signs:1, tx:1};
 function plainMarks(s){
   return String(s).replace(/\{(MK|OT|BK|HL)\}/g, "").replace(/\*\*\*?|~~|==|%%|!!/g, "").replace(/`([^`]*)`/g, "$1").replace(/\s{2,}/g, " ").replace(/\s+([.,;:)])/g, "$1").trim();
@@ -8196,8 +8324,8 @@ function profileCard(b, o){
   o.pfBorder = "color-mix(in srgb, " + kc + " 55%, var(--surface))";
   o.pfHeadStyle = "background:color-mix(in srgb, " + kc + " 11%, var(--surface));border-bottom:1px solid color-mix(in srgb, " + kc + " 24%, var(--surface));padding:14px 18px 13px";
   o.pfBadgeStyle = "color:#fff;background:" + kc + ";border-radius:7px;padding:3px 8px";
-  o.pfTitleStyle = "font-family:var(--f-sans);font-size:1.45rem;font-weight:700;letter-spacing:-.015em;line-height:1.2;color:color-mix(in srgb, " + kc + " 85%, var(--ink))";
-  o.pfVars = ";--ac:" + kc + ";--ac-dk:color-mix(in srgb, " + kc + " 82%, var(--ink));--ac-06:color-mix(in srgb, " + kc + " 8%, transparent);--ac-12:color-mix(in srgb, " + kc + " 14%, transparent)";
+  o.pfTitleStyle = "font-family:var(--f-sans);font-size:1.45rem;font-weight:700;letter-spacing:-.015em;line-height:1.2;color:" + (document.documentElement.getAttribute("data-theme") === "dark" ? "color-mix(in srgb, " + kc + " 50%, #FFFFFF)" : "color-mix(in srgb, " + kc + " 85%, var(--ink))") + "";
+  o.pfVars = ";--ac:" + kc + ";--ac-dk:" + (document.documentElement.getAttribute("data-theme") === "dark" ? "color-mix(in srgb, " + kc + " 50%, #FFFFFF)" : "color-mix(in srgb, " + kc + " 82%, var(--ink))") + ";--ac-06:color-mix(in srgb, " + kc + " 8%, transparent);--ac-12:color-mix(in srgb, " + kc + " 14%, transparent)";
   o.pfParts = parts; o.pfMK = mk; o.pfHasSub = !!b.subtitle;
   o.pfHasNote = notes.length > 0; o.pfNoteParts = rich(notes.join(" "));
 }
@@ -8225,7 +8353,7 @@ function rich(str){
       var tg = TAGS[tok.slice(1,-1)];
       out.push({t:tg.label, tag:true, tagStyle:TAG_BASE + "color:" + tg.fg + ";background:" + tg.bg + ";border:1px solid " + tg.bd});
     }
-    else if(tok.charAt(0) === "`") out.push({t:tok.slice(1,-1), mono:true});
+    else if(tok.charAt(0) === "`") pushPlain(out, tok.slice(1,-1));
     else if(tok.slice(0,2) === "**"){ var bt = tok.slice(0,3) === "***" ? tok.slice(3,-3) : tok.slice(2,-2); var btg = []; bt = innerMarks(bt, btg); if(isOff(bt)) pushPlain(out, bt); else out.push({t:bt, term:true}); btg.forEach(function(x){ out.push(x); }); }
     else if(tok.slice(0,2) === "=="){ var bh = tok.slice(2,-2); if(isOff(bh)) pushPlain(out, bh); else out.push({t:bh, hl:true}); }
     else if(tok.slice(0,2) === "%%"){ var bm = tok.slice(2,-2); if(isOff(bm)) pushPlain(out, bm); else out.push({t:bm, mk:true}); }
@@ -8274,7 +8402,7 @@ function zoneStyle(c){
   return z ? "background:color-mix(in srgb, " + z + " 22%, transparent);box-shadow:inset 5px 0 0 " + z : "";
 }
 function isCmpTable(b){
-  if(!b || b.t !== "table") return false;
+  if(!b || b.t !== "table" || b.paper || b.widths) return false;
   var H = b.head || [], RW = b.rows || [];
   if(H.length < 3 || H.length > 4 || RW.length < 2 || RW.length > 10) return false;
   if(!/^(feature|item|)$/i.test(plainOf(H[0]))) return false;
@@ -8318,6 +8446,8 @@ var SW = {
 /* Card art: grainy woven-band gradients per subject, built from the subject accent. */
 var CARD_NOISE = "url(\"data:image/svg+xml," + encodeURIComponent("<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .22 0'/></filter><rect width='100%' height='100%' filter='url(#n)'/></svg>") + "\")";
   var GRAIN_W = "url(\"data:image/svg+xml," + encodeURIComponent("<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><filter id='a'><feTurbulence type='fractalNoise' baseFrequency='1.6' numOctaves='1' seed='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 2.4 -1.62'/></filter><rect width='100%' height='100%' filter='url(#a)'/></svg>") + "\")", GRAIN_D = "url(\"data:image/svg+xml," + encodeURIComponent("<svg xmlns='http://www.w3.org/2000/svg' width='96' height='96'><filter id='b'><feTurbulence type='fractalNoise' baseFrequency='1.9' numOctaves='1' seed='9' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2.2 -1.45'/></filter><rect width='100%' height='100%' filter='url(#b)'/></svg>") + "\")";
+  /* MR-PATCH plain headers: only the module hero card keeps the grain art */
+  var SECGRAD = function(ac){ return "linear-gradient(100deg, color-mix(in srgb, " + ac + " 88%, #000) 0%, color-mix(in srgb, " + ac + " 54%, #140a1c) 100%)"; };
   var LEAK = function(ac){ return GRAIN_W + "," + GRAIN_D + ",repeating-linear-gradient(104deg, rgba(255,255,255,0) 0, rgba(255,255,255,.07) 10.5%, rgba(255,255,255,0) 10.6%, rgba(255,255,255,0) 12.5%),linear-gradient(100deg, color-mix(in srgb, " + ac + " 92%, #ff9a3c) 0%, color-mix(in srgb, " + ac + " 62%, #2a0608) 38%, color-mix(in srgb, " + ac + " 22%, #12060e) 66%, #080a18 100%);background-size:120px 120px,96px 96px,auto,auto"; };
 function cardArt(code, A, plain){
   var L = "color-mix(in srgb, " + A + " 75%, #fff)", D = "color-mix(in srgb, " + A + " 62%, #000)", G = "color-mix(in srgb, " + A + " 45%, #FFD27A)";
@@ -8360,6 +8490,65 @@ function tableSpans(rows){
     });
   });
   return sp;
+}
+/* MR-PATCH case figs: a case block that names a figure carries it.
+   Auto: "Figure No. N" in the prompt puts that figure under the question;
+   in the answer or rationale, inside the revealed answer. Explicit:
+   fig:"m1-f129" or ["slot",...], figAt:"q"|"a". The figure leaves its
+   figure/figrow block so it is never shown twice (or before the question). */
+function attachCaseFigs(list){
+  var RX = /Fig(?:ure)?s?\.?\s*(?:No\.?\s*)?(\d+[a-z]?)/gi;
+  var refs = function(t){ var out = [], m; RX.lastIndex = 0; while((m = RX.exec(String(t || "")))) out.push("Figure No. " + m[1]); return out; };
+  (list || []).forEach(function(sj){ (sj.modules || []).forEach(function(md){
+    if(!md || md.__cf) return; md.__cf = 1;
+    var byLabel = {}, bySlot = {}, take = {};
+    (md.sections || []).forEach(function(sc){ (sc.blocks || []).forEach(function(b){
+      if(!b) return;
+      if(b.t === "figure" && b.slot){ var e = {slot:b.slot, label:b.label || "", caption:b.caption || ""}; if(b.label) byLabel[b.label] = e; bySlot[b.slot] = e; }
+      (b.figs || []).forEach(function(f){ if(f && f.slot){ var e = {slot:f.slot, label:f.label || "", caption:f.caption || ""}; if(f.label) byLabel[f.label] = e; bySlot[f.slot] = e; } });
+    }); });
+    (md.sections || []).forEach(function(sc){ (sc.blocks || []).forEach(function(b){
+      if(!b || b.t !== "case" || b.caseFigs) return;
+      var at = b.figAt, got = [];
+      if(b.fig){ (Array.isArray(b.fig) ? b.fig : [b.fig]).forEach(function(k){ var e = bySlot[k] || byLabel[k] || {slot:k, label:"", caption:""}; got.push(e); }); at = at || "q"; }
+      else {
+        var q = refs(b.prompt).filter(function(l){ return byLabel[l]; });
+        var a = refs(String(b.answer || "") + " " + String(b.rationale || "")).filter(function(l){ return byLabel[l]; });
+        if(q.length){ got = q.map(function(l){ return byLabel[l]; }); at = at || "q"; }
+        else if(a.length){ got = a.map(function(l){ return byLabel[l]; }); at = at || "a"; }
+      }
+      if(!got.length) return;
+      b.caseFigs = got; b.caseFigAt = at === "a" ? "a" : "q";
+      got.forEach(function(e){ take[e.slot] = 1; });
+    }); });
+    (md.sections || []).forEach(function(sc){
+      sc.blocks = (sc.blocks || []).map(function(b){
+        if(!b) return b;
+        if(b.t === "figure" && take[b.slot]) return null;
+        if(b.figs && b.figs.some(function(f){ return f && take[f.slot]; })){
+          var left = b.figs.filter(function(f){ return !(f && take[f.slot]); });
+          if(!left.length) return null;
+          if(left.length === 1 && b.t === "figrow") return Object.assign({t:"figure"}, left[0]);
+          var nb = Object.assign({}, b, {figs:left}); if(left.length < 3 && /^(1-2|2-1)$/.test(nb.layout || "")) delete nb.layout; return nb;
+        }
+        return b;
+      }).filter(Boolean);
+    });
+  }); });
+}
+function caseFigEl(b, side){
+  if(!b.caseFigs || b.caseFigAt !== side) return null;
+  var h = React.createElement, F = b.caseFigs;
+  return h("div", {"data-case-fig":side, style:{display:"grid", gridTemplateColumns:F.length > 1 ? "repeat(auto-fit, minmax(min(100%, 220px), 1fr))" : "1fr", gap:10, margin:side === "q" ? "4px 0 6px" : "10px 0 2px"}}, F.map(function(e, i){
+    var src = figureAssetSrc(e.slot);
+    return h("figure", {key:i, style:{margin:0, display:"flex", flexDirection:"column", gap:6}},
+      src ? h("img", {src:src, alt:e.label || "Figure", loading:"lazy", onClick:function(ev){ var im = ev.currentTarget; var z = im.getAttribute("data-z") === "1"; im.setAttribute("data-z", z ? "0" : "1"); im.style.maxHeight = z ? "62vh" : "none"; im.style.objectFit = "contain"; },
+        style:{display:"block", width:"100%", maxHeight:"62vh", objectFit:"contain", borderRadius:12, background:"color-mix(in srgb, var(--ink) 4%, var(--card))", border:"1px solid var(--card-line)", cursor:"zoom-in"}})
+          : h("div", {style:{padding:"18px", borderRadius:12, border:"1px dashed var(--card-line)", color:"var(--muted)", fontSize:"0.8rem"}}, "Figure not in this file: " + e.slot),
+      e.label || (side === "a" && e.caption) ? h("figcaption", {style:{fontSize:"0.74rem", color:"var(--muted)", lineHeight:1.4}},
+        h("span", {style:{fontFamily:"var(--f-mono)", fontWeight:700, letterSpacing:".06em", textTransform:"uppercase", color:"var(--ac-dk)"}}, e.label || ""),
+        side === "a" && e.caption ? " · " + String(e.caption).replace(/\*\*|==|~~|`|%%|!!|\{(?:MK|OT|BK|HL)\}/g, "") : "") : null);
+  }));
 }
 function figureAssetSrc(slot){
   if(!FIGURE_ASSETS[slot]) return "";
@@ -8865,7 +9054,7 @@ class Component extends DCLogic {
     var PAL = [["#C2410C","#fff","#FF8A3D"],["#BE123C","#fff","#F25C7A"],["#1D4ED8","#fff","#3B9BF5"],["#047857","#fff","#2CC28A"],["#6D28D9","#fff","#A07CF5"],["#0F766E","#fff","#2BC4C9"],["#3730A3","#fff","#7C8CF8"],["#A16207","#fff","#F5B83D"]];
     PAL = subjRamp(n).map(function(p){ return [p[0], "#fff", p[1]]; });
     var pad = function(i){ return (i < 9 ? "0" : "") + (i + 1); };
-    o.isFlow = false; o.isChecks = false; o.isInfo = true;
+    o.isFlow = false; o.isChecks = false; o.isSheet = false; o.isInfo = true;
     o.infoNum = st === "bignum"; o.infoLet = st === "letters"; o.infoCol = st === "columns"; o.infoPill = st === "pills"; o.infoStack = st === "stack"; o.infoMetro = st === "metro"; o.infoLine = st === "line"; o.infoVert = st === "vertical";
     var LET = /^\s*([A-Za-z0-9]{1,3})\s*[·:\-–]\s+(.+)$/;
     var lettered = st === "letters" && items.every(function(x){ return LET.test(String(x.t || "")); });
@@ -8981,7 +9170,7 @@ class Component extends DCLogic {
       isList:  b.t === "list" && !b.ord,
       isListOrd: b.t === "list" && !!b.ord,
       isNote:  b.t === "note",
-      isFolders: b.t === "folders",
+      isFolders: b.t === "folders", isDrugMap: b.t === "drugmap", dmEl: b.t === "drugmap" ? buildDrugMap(b) : null,
       isKey:   b.t === "key",
       isAssess: b.t === "assess", isFlow: b.t === "flow" && !b.chart, isChart: b.t === "flow" && !!b.chart, isScale: b.t === "scale", isCfx: b.t === "causefx", isChecks: b.t === "checks",
       isMech:  b.t === "mech" && b.layout !== "vertical",
@@ -9022,6 +9211,9 @@ class Component extends DCLogic {
       if(m) src = m[1];
       if(!src || /^(figure|figrow|figtext)$/.test(b.t)) return;
       src = String(src).replace(/^Fig(?:ure)?\.?\s*No\.?\s*/i, "Figure No. ");
+      /* MR-PATCH chip only when figure exists */
+      try { if(!window.__FIGLBL){ var FL = {}; (SUBJECT.modules || []).forEach(function(md){ (md.sections || []).forEach(function(sc){ (sc.blocks || []).forEach(function(bk){ if(bk && bk.label && /^fig/.test(bk.t)) FL[bk.label] = 1; (bk && bk.figs || []).forEach(function(fg){ if(fg && fg.label) FL[fg.label] = 1; }); if(bk && bk.fig && bk.fig.label) FL[bk.fig.label] = 1; }); }); }); window.__FIGLBL = FL; } if(!window.__FIGLBL[src]) return; } catch(e){}
+      if(b.t === "table" || b.t === "columns" || b.t === "entity" || b.t === "test") return; /* MR-PATCH no tabulated chip */
       var verb = (b.t === "table" || b.t === "columns" || b.t === "entity" || b.t === "test") ? "Tabulated from" : (b.t === "list" || b.t === "key" || b.t === "prose") ? "Summarized from" : "Drawn from";
       o.hasFromFig = true; o.fromFigText = verb + " " + src;
       o.onFromFig = function(e){
@@ -9036,7 +9228,7 @@ class Component extends DCLogic {
       };
     })();
     function hasFigureAsset(slot){ return !!FIGURE_ASSETS[slot]; }
-    var KNOWN_BLOCKS = ["assess","flow","scale","checks","head","prose","list","note","key","mech","table","entity","test","case","figure","figrow","figtext","columns","folders","causefx","ai"];
+    var KNOWN_BLOCKS = ["assess","flow","scale","checks","head","prose","list","note","key","mech","table","entity","test","case","figure","figrow","figtext","columns","folders","causefx","ai","drugmap"];
     var problems = [];
     if(b.t === "ai" && !(b.items || []).length) problems.push("ai needs items");
     if(b.t === "causefx" && !(b.rows || []).length) problems.push("causefx needs rows");
@@ -9047,6 +9239,7 @@ class Component extends DCLogic {
     if(b.t === "columns" && !(b.cols || []).length) problems.push("columns needs cols");
     if(b.t === "mech" && b.branches && b.branches.length && !b.label) problems.push("mech with branches needs label");
     if(b.t === "folders" && !(b.tabs || []).length) problems.push("folders needs tabs");
+    if(b.t === "drugmap" && !(b.classes || []).length) problems.push("drugmap needs classes");
     if(KNOWN_BLOCKS.indexOf(b.t) === -1) problems.push('Unknown block type "' + b.t + '"');
     if(b.t === "assess" && !(b.ask || []).length && !(b.look || []).length) problems.push("assess needs ask or look");
     if(b.t === "flow" && !(b.nodes || b.groups || b.chart)) problems.push("flow needs nodes");
@@ -9199,7 +9392,7 @@ class Component extends DCLogic {
     o.nameParts = rich(b.name || "");
     o.describesParts = rich(b.describes || "");
     o.subtitleParts = rich(b.subtitle || "");
-    o.promptParts = rich(b.prompt || "");
+    o.promptParts = rich(b.prompt || ""); o.hasQFig = !!(b.caseFigs && b.caseFigAt === "q"); o.qFigEl = caseFigEl(b, "q"); o.hasAFig = !!(b.caseFigs && b.caseFigAt === "a"); o.aFigEl = caseFigEl(b, "a");
     o.hasFindings = !!(b.findings && b.findings.length);
     o.findings = (b.findings || []).map(function(r){ return {k: r[0], vParts: rich(r[1])}; });
     if(b.t === "prose") o.parts = rich(b.text);
@@ -9451,6 +9644,10 @@ class Component extends DCLogic {
           }
         }
       }
+      /* MR-PATCH multi question */ var NQS = function(t){ t = String(t || ""); if(!/^\s*\**\s*1[.)]\s/.test(t) || !/\s2[.)]\s/.test(t)) return null; var it = t.replace(/^\s*\**\s*1[.)]\s+/, "").split(/\s+\d{1,2}[.)]\s+(?=\S)/).map(function(x){ return x.trim(); }).filter(Boolean); return it.length >= 2 ? it : null; };
+      var NQI = NQS(pr), NQA = NQS(b.answer), NQBADGE = "flex:none;display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:var(--ac-solid);color:#fff;font-weight:700;font-size:0.8rem";
+      o.isMultiQ = !!NQI; o.qList = NQI ? NQI.map(function(x, k){ return {n: k + 1, t: plainOf(x), badge: NQBADGE, row: "display:flex;gap:12px;align-items:flex-start;padding:12px 0;" + (k ? "border-top:1px dashed color-mix(in srgb, var(--ink) 18%, transparent)" : "")}; }) : [];
+      o.isMultiA = !!NQA; o.singleA = !NQA; o.aList = NQA ? NQA.map(function(x, k){ return {n: k + 1, t: plainOf(x), badge: NQBADGE.replace("26px;height:26px", "22px;height:22px").replace("var(--ac-solid)", "#0F8A5F")}; }) : [];
       var sents = (function(t){ var out = [], st = 0, re = /([.!?])(\s+)(?=["'*`(\[A-Z0-9])/g, m;
         while((m = re.exec(t))){ var pre = t.slice(st, m.index); if(m[1] === "." && /(?:\b(?:Mr|Mrs|Ms|Dr|Sr|Jr|St|vs|No|Fig|approx|e\.g|i\.e|cf|Sec)|\b[A-Z])$/.test(pre)) continue; out.push(t.slice(st, m.index + 1)); st = m.index + m[0].length; }
         if(st < t.length) out.push(t.slice(st)); return out.filter(function(x){ return x.trim(); }); })(pr);
@@ -9458,6 +9655,7 @@ class Component extends DCLogic {
       var qi = sents.length; while(qi > 0 && ASKRE.test(sents[qi - 1]) && (qi === sents.length || /\?\s*\**\s*$/.test(sents[qi - 1]))) qi--;
       if(qi === sents.length && sents.length === 1) qi = 0;
       var qText = sents.slice(qi).join(" ").trim(), vText = sents.slice(0, qi).join(" ").trim();
+      if(NQI){ qText = pr; vText = ""; }
       if(!qText && /^\s*(?:True or false|Myth or fact)/i.test(b.label || "")){ qText = vText; vText = ""; }
       var qm = vText ? [pr, vText, qText] : null;
       o.hasQuestion = !!qText;
@@ -9482,7 +9680,8 @@ class Component extends DCLogic {
       var lb = String(b.label || ""), QLB = /question|quiz|post-?test|post-?lec|true or false|myth or fact|review|q\s*&\s*a|query|worked example|recall/i, CLB = /\b(cases?|case study|case report|scenario|vignette|example|patient)\b/i;
       var kind = b.kind === "study" || b.kind === "question" ? b.kind : QLB.test(lb) ? "question" : CLB.test(lb) ? "study" : (o.hasVignette && isPatient) ? "study" : "question";
       if(kind === "study" && !vText && qText && !/\?\s*\**\s*$/.test(qText) && !ASKRE.test(qText)){ vText = qText; qText = ""; o.hasQuestion = false; o.hasVignette = true; o.questionParts = rich(""); }
-      o.caseKind = kind;
+      if(NQI) kind = "question";
+      o.caseKind = kind; o.hasSingleQ = o.hasQuestion && !NQI;
       var vg = vText, TAGRE = /(?:^|[.;]\s+|\s)(PMHx?|PSHx?|PE|Physical exam(?:ination)?|Labs?|Laboratory|Vitals?|Meds|Medications|HPI|ECG|Echo|CXR|Imaging)\s*:\s*/g;
       var cuts = [], mm; while((mm = TAGRE.exec(vg))) cuts.push({i: mm.index, j: TAGRE.lastIndex, tag: mm[1]});
       var NT = function(t){ t = t.toUpperCase(); return /^PMH/.test(t) ? "PMH" : /^PSH/.test(t) ? "PSH" : /^PHYS/.test(t) ? "PE" : /^LAB/.test(t) ? "LABS" : /^VITAL/.test(t) ? "VITALS" : /^MED/.test(t) ? "MEDS" : t; };
@@ -9509,8 +9708,11 @@ class Component extends DCLogic {
       if(!cOpts){ var rvd = !!(self.state.revealed || {})[key]; o.hidden = !rvd; o.shown = rvd; }
       if(o.isReport){ o.hidden = false; o.shown = false; }
       o.hasBody = !o.isReport || o.hasQuestion || o.noChart;
-      o.caseCols = o.hasChart && o.hasBody ? "repeat(auto-fit,minmax(min(100%,280px),1fr))" : "minmax(0,1fr)";
-      o.caseHeadStyle = "display:flex;align-items:center;gap:10px;padding:11px 16px;color:#fff;background:" + CARD_NOISE + ",linear-gradient(140deg, color-mix(in srgb, " + SUBJECT.accent + " 72%, #000), color-mix(in srgb, " + SUBJECT.accent + " 88%, #1a0010));background-size:160px 160px,auto";
+      o.caseLoaded = !!(o.hasChart && o.hasBody && (b.findings || []).length >= 4); /* MR-PATCH case stacked: only heavy cases */
+      o.caseCols = o.caseLoaded ? "minmax(0,1fr)" : (o.hasChart && o.hasBody ? "repeat(auto-fit,minmax(min(100%,280px),1fr))" : "minmax(0,1fr)");
+      o.caseInnerStyle = o.caseLoaded ? "display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));align-items:start" : "display:block";
+      o.caseBodyStyle = "display:flex;flex-direction:column;gap:14px;min-width:0;" + (o.caseLoaded ? "margin:0 14px 14px;padding:16px 18px;border-radius:12px;background:var(--ac-06);border:1px solid color-mix(in srgb, var(--ac) 28%, transparent)" : "padding:14px 18px");
+      o.caseHeadStyle = "display:flex;align-items:center;gap:10px;padding:11px 16px;color:#fff;background:linear-gradient(140deg, color-mix(in srgb, " + SUBJECT.accent + " 72%, #000), color-mix(in srgb, " + SUBJECT.accent + " 88%, #1a0010))";
       o.caseLabel = b.label || "Case";
       o.findings = (b.findings || []).map(function(r){
         var v = String(r[1] || ""), up = /\u2191|\bhigh\b|elevated/i.test(v), dn = /\u2193|\blow\b|decreased/i.test(v);
@@ -9613,17 +9815,61 @@ class Component extends DCLogic {
           ? "font-weight:600;color:var(--ac-dk)"
           : (isArr && ARW.test(String(c || "").trim())) ? arrStyle(c) : symStyle(c))
       }; }).filter(function(c){ return c.span > 0; })}; });
+      /* MR-PATCH paper tables */
+      (function(){
+        var NC = (b.head || []).length;
+        if(Array.isArray(b.widths) && b.widths.length === NC){
+          o.head = o.head.map(function(h, hi){ var w = b.widths[hi]; return Object.assign({}, h, {thStyle: h.thStyle + ";white-space:normal;width:" + w + "%" + (b.minW ? ";min-width:" + Math.round(b.minW * w / 100) + "px" : "")}); });
+        }
+        var PADS = {tight: "padding:7px 10px", snug: "padding:10px 12px", roomy: "padding:16px 18px"};
+        if(PADS[b.pad]){
+          var rp = function(st){ return String(st).replace(/padding:\s*[^;]+/g, "") + ";" + PADS[b.pad]; };
+          o.head = o.head.map(function(h){ return Object.assign({}, h, {thStyle: rp(h.thStyle)}); });
+          o.rows = o.rows.map(function(r){ return Object.assign({}, r, {cells: r.cells.map(function(c){ return Object.assign({}, c, {tdStyle: rp(c.tdStyle)}); })}); });
+        }
+        if(b.align && b.align.length === NC){
+          o.rows = o.rows.map(function(r){ if(r.cells.length !== NC) return r; return Object.assign({}, r, {cells: r.cells.map(function(c, ci){ return Object.assign({}, c, {tdStyle: c.tdStyle + ";text-align:" + (b.align[ci] || "left")}); })}); });
+          o.head = o.head.map(function(h, hi){ return Object.assign({}, h, {thStyle: h.thStyle + ";text-align:" + (b.align[hi] || "left")}); });
+        }
+      })();
+      var PAPER_SET = {
+        gold: {h:"#FDD05F", ht:"#1F1B12", b:"#FFF3D6", t:"#1F1B12", band:"#6D6C72", bandt:"#FFFFFF", ln:"#E2C98B", hbg:"transparent", hlab:"#1F1B12", htt:"#1F1B12"},
+        gray: {h:"#FDD05F", ht:"#1F1B12", b:"#FFF4D8", t:"#1F1B12", band:"#A4A8AA", bandt:"#1F1B12", ln:"#E2C98B", hbg:"transparent", hlab:"#1F1B12", htt:"#1F1B12"},
+        gg: {h:"#1F4E8C", ht:"#FFFFFF", b:"#FFF8E1", alt:"#F8EDB9", t:"#1B1B1B", band:"#1F4E8C", bandt:"#FFFFFF", ln:"#B9C6DA", hbg:"#C8102E", hlab:"#FFFFFF", htt:"#FFFFFF", hup:true},
+        katzung: {h:"#A9D3EA", ht:"#0E2A3A", b:"#FFFFFF", alt:"#E2F0F8", t:"#10202B", band:"#A9D3EA", bandt:"#0E2A3A", ln:"#C5DDEA", hbg:"transparent", hlab:"#1F1F1F", htt:"#D9822B"},
+        katzung16: {h:"#3E4F7A", ht:"#FFFFFF", b:"#FFFFFF", alt:"#EEF4FA", t:"#15203A", band:"#DDE8F5", bandt:"#15203A", ln:"#C9D5E6", hbg:"transparent", hlab:"#1F1F1F", htt:"#D9822B"},
+        katzungsum: {h:"#5DA06E", ht:"#FFFFFF", b:"#FFF7E6", t:"#1E1E1E", band:"#E6DDF2", bandt:"#3B2A5A", ln:"#CFC6DE", hbg:"#7B68B0", hlab:"#FFFFFF", htt:"#FFFFFF", hup:true},
+        slate: {h:"#C9CED4", ht:"#1E2328", b:"#FFFFFF", alt:"#DCE6EE", t:"#1E2328", band:"#C9CED4", bandt:"#1E2328", ln:"#C2CCD6", hbg:"transparent", hlab:"#1F1F1F", htt:"#D9822B"}
+      };
+      var PAPER = b.paper && typeof b.paper === "object" ? Object.assign({}, PAPER_SET.gold, b.paper) : PAPER_SET[b.paper];
+      if(PAPER){
+        o.hasPaper = true;
+        if(b.bookLabel){
+          o.hasTblTitle = true; o.hasTblLabel = true;
+          o.tblLabel = PAPER.hup ? String(b.bookLabel).toUpperCase() : b.bookLabel;
+          o.tblTitle = PAPER.hup ? String(b.bookTitle || o.tblTitle || "").toUpperCase() : (b.bookTitle || o.tblTitle || "");
+          o.tblHeadStyle = "--pp-hd:1;--pp-hlab:" + PAPER.hlab + ";--pp-htt:" + PAPER.htt + ";display:flex;flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:4px 10px;padding:11px 16px 9px;font-family:var(--f-sans);background:" + (PAPER.hbg === "transparent" ? PAPER.b : PAPER.hbg);
+        }
+        var PPV = function(bg, tx){ return "--pp-bg:" + bg + ";--pp-tx:" + tx + ";--pp-ln:" + PAPER.ln + ";--ink:" + tx + ";--ac-dk:" + tx + ";--muted:" + tx + ";--comp:" + tx + ";--comp-tx:" + tx + ";background:" + bg + ";color:" + tx; };
+        o.head = o.head.map(function(h){ return Object.assign({}, h, {thStyle: h.thStyle + ";" + PPV(PAPER.h, PAPER.ht) + ";border-bottom:2px solid " + PAPER.ln + ";text-transform:none;letter-spacing:0;font-size:0.86rem;font-weight:700;white-space:normal;vertical-align:bottom"}); });
+        o.rows = o.rows.map(function(r, ri){
+          var band = (b.rows[ri] || []).length === 1 && String((b.rows[ri] || [])[0]).slice(0,3) === "## ";
+          var bg = band ? PAPER.band : (PAPER.alt && ri % 2 ? PAPER.alt : PAPER.b), tx = band ? PAPER.bandt : PAPER.t;
+          return Object.assign({}, r, {trStyle: "", cells: r.cells.map(function(c){ return Object.assign({}, c, {tdStyle: c.tdStyle + ";" + PPV(bg, tx) + ";border-bottom:1px solid " + PAPER.ln + (band ? ";font-size:0.8rem;letter-spacing:.02em;text-transform:none" : "")}); })});
+        });
+      }
     }
     if(b.t === "table" && isCmpTable(b)){
       var H = b.head || [], RW = b.rows || [];
       var CMP_PAL = [['#4338ca','#6d28d9','#a21caf','#5b3fd9'],['#c2410c','#e11d48','#be185d','#c2410c'],['#0369a1','#2563eb','#4f46e5','#0369a1'],['#be123c','#c026d3','#7e22ce','#be123c'],['#b45309','#c2410c','#b91c1c','#a16207']];
       var nC = H.length - 1;
       var cNarrow = typeof window !== "undefined" && window.matchMedia && window.matchMedia("(max-width: 560px)").matches;
-      var KEYC = "#BA7517", CH = "#444441";
+      var KEYC = "#A0620F", CH = "#444441";
       o.cmpGridStyle = "display:grid;gap:" + (cNarrow ? "6px" : "6px 8px") + ";align-items:stretch;grid-template-columns:" + (cNarrow ? "minmax(0,1fr)" : Array(nC).fill("minmax(0,1fr)").join(" 30px "));
       o.cmpCellGrid = "display:grid;gap:" + (cNarrow ? "6px" : "6px 46px") + ";grid-template-columns:" + (cNarrow ? "minmax(0,1fr)" : "repeat(" + nC + ",minmax(0,1fr))");
       o.cmpVsStyle = "display:flex;align-items:center;justify-content:center;width:30px;height:30px;flex:none;border-radius:50%;background:var(--card);color:var(--ink);border:1px solid var(--card-line);font-family:var(--f-mono);font-size:0.66rem;font-weight:700;letter-spacing:.02em;text-transform:uppercase";
       var heads = H.slice(1).map(function(h){ return plainOf(h); });
+      /* MR-PATCH compare title */ o.cmpTitle = plainOf(b.title || "") || heads.join(" vs "); o.cmpKicker = "Comparison \u00b7 " + heads.length + " items";
       var cmpKindOf = function(t, raw){ var x = t.toLowerCase();
         if(!/^\s*~~[^~]+~~\s*$/.test(String(raw || "")) && /(itis|osis|emia|pathy|palsy|praxia|injury|stenosis|syndrome|fever|disease|immunity|immunodeficiency|bubo(es)?|failure|infarct)/.test(x)) return "condition";
         if(/^\s*~~[^~]+~~\s*$/.test(String(raw || "")) || /(^|\s)[A-Z]\.\s?[a-z]{3,}|\bspp\.?(\s|$)/.test(t) || /babesia|plasmodium|toxoplasma|leishmania|trypanosom|giardia|entamoeba|cryptospor|schistosom|ascaris|taenia|rickettsia|chlamydia|borrelia|leptospira|legionella|listeria|neisseria|haemophilus|pseudomonas|klebsiella|yersinia|brucella|aspergillus|cryptococc|histoplasma|herpes|hiv\b|hpv\b|ebv\b|cmv\b|hepatitis [a-e] virus/.test(x)) return "agent";
@@ -10074,7 +10320,7 @@ class Component extends DCLogic {
     var hasActive = (SUBJECT.modules || []).some(function(m){ return m.id === activeId; });
     if(!hasActive) activeId = (SUBJECT.modules || [])[0] ? SUBJECT.modules[0].id : null;
 
-    /* Modules sharing a `group` collapse into one tab; their `sub` labels become a second row. */
+    /* Modules sharing a group collapse into one tab; their sub labels become a second row. */
     var goMod = function(id){ try { localStorage.setItem(PKEY("lastmod"), id); } catch(e){} self.setState({mod:id, filter:"all", view: view === "templates" ? "study" : view}); window.scrollTo({top:0,behavior:"smooth"}); };
     var navGroups = [];
     (SUBJECT.modules || []).forEach(function(m){
@@ -10195,7 +10441,7 @@ class Component extends DCLogic {
             barStyle: "flex:1 1 auto;min-width:0;display:flex;align-items:center;padding:2px 0",
             h2Style: "margin:0;min-width:0;font-family:var(--f-sans);font-size:clamp(1.05rem,2.4vw,1.28rem);font-weight:600;line-height:1.25;letter-spacing:-.01em;text-wrap:balance;overflow-wrap:break-word;color:var(--ink)",
           };
-          sh.hdrStyle = "position:relative;display:flex;align-items:stretch;margin:0 0 14px;padding:8px;border-radius:10px;background:" + LEAK(SUBJECT.accent) + ";box-shadow:0 10px 24px -16px color-mix(in srgb, " + SUBJECT.accent + " 60%, #000)";
+          sh.hdrStyle = "position:relative;display:flex;align-items:stretch;margin:0 0 14px;padding:8px;border-radius:10px;background:" + SECGRAD(SUBJECT.accent) + ";box-shadow:0 6px 16px -14px color-mix(in srgb, " + SUBJECT.accent + " 60%, #000)";
           sh.lineStyle = "display:none";
           sh.numStyle = "display:flex;align-items:center;justify-content:center;width:clamp(38px,6vw,44px);height:clamp(38px,6vw,44px);border-radius:7px;background:linear-gradient(160deg, rgba(255,255,255,.34), rgba(255,255,255,.08));border:1px solid rgba(255,255,255,.35);font-family:var(--f-sans);font-size:clamp(1rem,2.4vw,1.15rem);font-weight:650;line-height:1;font-variant-numeric:tabular-nums;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.3)";
           sh.h2Style = sh.h2Style.replace("color:var(--ink)", "color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.25)");
@@ -10475,13 +10721,27 @@ class Component extends DCLogic {
         numOnly: String(isExam ? pos + 1 : i + 1),
         numTotal: "of " + (isExam ? iter.length : total),
         q: it.q,
-        r: String(it.r || "").replace(/\s*\(Sec\.[^)]*\)\s*$/, ""),
+        r: RICHEL(String(it.r || "").replace(/\s*\(Sec\.[^)]*\)\s*$/, "")),
         hasSrc: done && !!src, src: src || "",
         examPending: isExam && (pending || chosen === undefined),
         examMsg: !pending ? "Not answered in this sitting." : chosen !== undefined ? "Answer saved. You can change it until you submit." : "The key and rationale stay hidden until you submit.",
         hasErrTags: done && !ok,
         errTags: (done && !ok) ? ERR_TYPES.map(function(t){ var on = errSt[aKey] === t[0]; return {label: t[1], on: on ? "true" : "false", style: (on ? CHIP_ON : CHIP) + ";min-height:44px", onClick: function(){ self.setErr(aKey, on ? null : t[0]); }}; }) : [],
         showRationale: done,
+        /* MR-PATCH rationale v2 */
+        ratAnsLetter: "ABCDEFGH".charAt(it.a), ratAnsText: (it.opts || [])[it.a] || "",
+        ratPickedWrong: done && !ok,
+        whyRows: (function(){
+          var W = it.w || (((window.QUIZ_WHY || {})[SUBJECT.code + "|" + (self.state.mod || "") + "|" + bank.key]) || [])[i] || null;
+          if(!W) return [];
+          return (it.opts || []).map(function(o, j){
+            if(j === it.a) return null;
+            var pick = done && j === chosen;
+            return {letter: "ABCDEFGH".charAt(j), text: o, why: RICHEL(W[j] || ""), pick: pick,
+              rowStyle: "display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 11px;align-items:start;padding:10px 12px;border-radius:11px;background:color-mix(in srgb, var(--surface) 62%, var(--rat-bg));" + (pick ? "box-shadow:inset 3px 0 0 var(--err-fg),0 0 0 1px color-mix(in srgb, var(--err-fg) 35%, transparent)" : "box-shadow:0 0 0 0.5px color-mix(in srgb, var(--rat-lb) 22%, transparent)"),
+              badgeStyle: "grid-row:span 2;display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:7px;font-family:var(--f-mono);font-size:0.74rem;font-weight:700;" + (pick ? "background:#C02626;color:#fff" : "background:color-mix(in srgb, var(--rat-lb) 16%, transparent);color:var(--rat-lb)")};
+          }).filter(Boolean);
+        })(),
         notAnswered: !done && !isExam,
         showRatBtn: false,
         ratBtnLabel: (self.state.ratOpen || {})[bank.key + ":" + i] ? "Hide rationale" : "Show rationale",
@@ -10668,7 +10928,7 @@ class Component extends DCLogic {
             n: String(sxWhole ? sxNo : wi + 1),
             q: it.q,
             a: isMC ? (it.opts[it.a] || "") : it.a,
-            note: it.note,
+            note: RICHEL(it.note),
             open: isOpen || (isMC && answered),
             isMC: isMC,
             hasBatches: batches.length > 0,
@@ -10955,10 +11215,29 @@ class Component extends DCLogic {
         var lastSec = null;
         cards = ws.map(function(w){
           var key = w.s ? w.s.id : "__other";
-          w.c.hasSecHead = key !== lastSec; lastSec = key;
+          w.c.hasSecHead = key !== lastSec; lastSec = key; w.c.__sk = key; /* MR-PATCH quiz sections v2 */
           w.c.secHead = w.s ? w.s.title : "Other questions";
           return w.c;
         });
+        (function(){
+          var N = cards.length, SC = {}, ORD = [], inSec = {};
+          cards.forEach(function(c){ var e = SC[c.__sk]; if(!e){ e = SC[c.__sk] = {n:0, done:0, ok:0, title:c.secHead}; ORD.push(c.__sk); } e.n++; if(c.showResult){ e.done++; if(c.resultOk) e.ok++; } });
+          cards.forEach(function(c, k){
+            var e = SC[c.__sk], rm = /^([IVXLC]+)\.\s*/.exec(c.secHead || "");
+            inSec[c.__sk] = (inSec[c.__sk] || 0) + 1;
+            c.hasWhy = (c.whyRows || []).length > 0;
+            c.numOnly = String(k + 1); c.numTotal = "of " + N; c.num = (k + 1) + " of " + N;
+            c.secPosLabel = "Q" + inSec[c.__sk] + " of " + e.n + " in section";
+            c.secNum = rm ? rm[1] : "\u00b7"; c.secTitle = rm ? c.secHead.slice(rm[0].length) : c.secHead;
+            c.secAnchor = "qsec-" + c.__sk;
+            c.secMeta = e.n + (e.n === 1 ? " question" : " questions") + " \u00b7 " + e.done + " answered" + (e.done ? " \u00b7 " + Math.round(e.ok / e.done * 100) + "% correct" : "");
+            c.secBarStyle = "height:100%;border-radius:4px;background:var(--ac-solid);transition:width .4s;width:" + Math.round(e.done / e.n * 100) + "%";
+          });
+          var start = 0;
+          self.__qSecs = ORD.map(function(k){ var e = SC[k], rm = /^([IVXLC]+)\.\s*/.exec(e.title || ""), first = start; start += e.n;
+            return {key:k, num: rm ? rm[1] : "\u00b7", title: rm ? e.title.slice(rm[0].length) : e.title, val: e.done + "/" + e.n, first: first,
+              valStyle: "font-family:var(--f-mono);font-size:0.66rem;color:" + (e.done === e.n ? "var(--case-fg)" : "var(--muted)")}; });
+        })();
         self.__allCards = cards;
         var shown = ((self.state.qShowBy || {})[qSig]) || 20;
         self.__qShown = shown; self.__qSigNow = qSig;
@@ -10966,6 +11245,12 @@ class Component extends DCLogic {
         return cards.slice(0, shown);
       })(),
       quizStickyAttr: quizScroll ? "1" : "0",
+      hasQSecs: quizScroll && !isMatchMode && (self.__qSecs || []).length > 1,
+      qSecList: (quizScroll && !isMatchMode ? (self.__qSecs || []) : []).map(function(s){ return Object.assign({}, s, {onClick: function(){
+        var need = s.first + 30, sig = self.__qSigNow;
+        var jump = function(){ var el = document.getElementById("qsec-" + s.key); if(!el) return; var hh = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--hdr-h")) || 60; window.scrollTo({top: el.getBoundingClientRect().top + window.scrollY - hh - 16, behavior: "smooth"}); };
+        if((self.__qShown || 20) < need){ self.setState(function(st){ var m = Object.assign({}, st.qShowBy || {}); m[sig] = need; return {qShowBy: m}; }, function(){ setTimeout(jump, 60); }); } else jump();
+      }}); }),
       isMatch: isMatchMode, notMatch: !isMatchMode, mx: mx || {},
       ex: ex, hasReport: !!rep, rep: rep || {groups: [], errRows: []}, notExam: !isExam,
       modeTabs: [["learn", "Learning", "Rationale opens after each answer"], ["exam", "Exam", "Sittings of 20; key hidden until you submit"]].map(function(t){ var on = (self.state.quizMode || "learn") === t[0]; return {label: t[1], hint: t[2], style: "display:flex;align-items:center;justify-content:center;min-height:38px;padding:0 10px;border:0;border-radius:9px;cursor:pointer;font-family:var(--f-sans);font-size:0.8rem;font-weight:600;transition:background .22s cubic-bezier(.32,.72,0,1),color .22s ease,box-shadow .22s ease;" + (on ? "background:var(--ac-solid);color:#fff;box-shadow:0 2px 6px rgba(0,0,0,.18)" : "background:transparent;color:var(--muted)"), onClick: function(){ self.setState({quizMode: t[0], showReport: false}); }}; }),
@@ -11076,6 +11361,55 @@ class Component extends DCLogic {
 }
 
 </script>
+<script data-hub-link>
+(function(){var a=document.createElement('a');a.href='index.html#midterms/PATHO20';a.textContent='← All subjects';a.id='rv-all-subjects';
+a.setAttribute('style','flex:0 0 auto;display:inline-flex;align-items:center;font:600 13px system-ui,-apple-system,sans-serif;padding:9px 13px;border-radius:999px;background:rgba(27,26,30,.88);color:#fff;text-decoration:none;box-shadow:0 1px 3px rgba(0,0,0,.10),0 4px 12px rgba(0,0,0,.12);white-space:nowrap');
+function place(){if(!document.body)return;var s=[].find.call(document.querySelectorAll('span.sc-interp'),function(e){return /^(Prelims|Midterms|Finals) ·/.test(e.textContent.trim())});var w=s&&s.closest('button');w=w&&w.parentElement;if(!w||!w.parentElement)return;if(a.nextSibling!==w)w.parentElement.insertBefore(a,w)}
+function go(){place();new MutationObserver(place).observe(document.body,{childList:true,subtree:true})}document.body?go():document.addEventListener('DOMContentLoaded',go)})();
+</script><!-- CALM-LAYER v1 (scoped by data-calm on .rv-module) -->
+<style id="calm-layer">
+.rv-module[data-calm] .rv-sec{margin-bottom:84px!important}
+.rv-module[data-calm] [data-head-block="1"]{background:transparent!important;box-shadow:none!important;border-radius:0!important;border-left:3px solid var(--ac-solid);margin:44px 0 14px!important;align-items:center!important}
+.rv-module[data-calm] [data-head-block="1"]>span{background:none!important;color:var(--ac-dk)!important;font-family:var(--f-mono)!important;font-weight:700!important;min-width:auto!important;padding:2px 4px 2px 12px!important;border:0!important}
+.rv-module[data-calm] [data-head-block="1"] h3{color:var(--ink)!important;padding:2px 10px!important;font-weight:650!important}
+.rv-module[data-calm] .calm-rep{display:none!important}
+.rv-module[data-calm] .rv-blocks p,.rv-module[data-calm] .rv-blocks>div>ul{max-width:76ch}
+.rv-module[data-calm] .rv-table>div:first-child[style*="ac-solid"]{background:color-mix(in srgb,var(--ac-solid) 16%,var(--card))!important;border-left:4px solid var(--ac-solid)!important;padding:12px 16px 10px!important}
+.rv-module[data-calm] .rv-table>div:first-child[style*="ac-solid"] *{color:var(--ink)!important}
+.rv-module[data-calm] .rv-table>div:first-child[style*="ac-solid"]>div:first-child{color:var(--ac-dk)!important;opacity:1!important}
+.rv-module[data-calm] .rv-table>div:first-child[style*="ac-solid"]>div:nth-child(2){font-size:1.02rem!important}
+.rv-module[data-calm] .rv-table th{background:var(--card)!important;color:var(--ac-dk)!important;font-weight:800!important;border-bottom:2px solid var(--ac-solid)!important}
+.rv-module[data-calm] .rv-table td[style*="ac-dk"]{background:color-mix(in srgb,var(--ac-solid) 5%,var(--card))!important}
+.rv-module[data-calm] .rv-table tbody tr:hover td{background:color-mix(in srgb,var(--ac-solid) 8%,var(--card))!important}
+.rv-module[data-calm] .calm-sn{padding:8px 14px!important;max-height:2.6em;overflow:hidden;cursor:pointer}
+.rv-module[data-calm] .calm-sn>span:first-child{margin-bottom:8px!important}
+.rv-module[data-calm] .calm-sn>span:first-child::after{content:"Tap to view";margin-left:auto;font-weight:600;letter-spacing:.04em;text-transform:none;opacity:.8}
+.rv-module[data-calm] .calm-sn{transition:max-height .35s cubic-bezier(.2,.8,.2,1),box-shadow .25s}
+.rv-module[data-calm] .calm-sn>:not(:first-child){opacity:0;transform:translateY(-4px);transition:opacity .25s .05s,transform .3s}
+.rv-module[data-calm] .calm-sn.open>:not(:first-child){opacity:1;transform:none}
+.rv-module[data-calm] .calm-sn.open{box-shadow:0 6px 18px -12px var(--rat-lb)}
+.rv-module[data-calm] .calm-sn>span:first-child::before{content:"";order:9;margin-left:6px;width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .3s}
+.rv-module[data-calm] .calm-sn.open>span:first-child::before{transform:rotate(225deg) translate(-1px,-1px)}
+.rv-module[data-calm] .calm-sn>span:first-child::after{order:8}
+@media(prefers-reduced-motion:reduce){.rv-module[data-calm] .calm-sn,.rv-module[data-calm] .calm-sn *{transition:none!important}}
+.rv-module[data-calm] .calm-sn.open>span:first-child::after{content:"Tap to hide"}
+</style>
+<script id="calm-script">(function(){
+var ON=/./, CH=/^(must know|book|old trans|old transes)$/i;
+function run(){var m=document.querySelector('.rv-module');if(!m)return;var s=m.querySelector('.rv-sec[id]');var id=s?s.id.split('-')[0]:'';
+ if(!ON.test(id)){if(m.hasAttribute('data-calm'))m.removeAttribute('data-calm');return}
+ if(m.getAttribute('data-calm')!==id)m.setAttribute('data-calm',id);
+ m.querySelectorAll('.rv-card[style*="--rat-bg"]:not(.calm-sn)').forEach(function(c){c.classList.add('calm-sn');c.addEventListener('click',function(){var o=c.classList.toggle('open');c.style.maxHeight=o?c.scrollHeight+'px':''})});
+ m.querySelectorAll('.rv-sec').forEach(function(sec){var seen={};sec.querySelectorAll('span').forEach(function(sp){if(sp.children.length)return;var t=sp.textContent.trim();if(!CH.test(t))return;var chip=sp.closest('[data-dc-tpl]')||sp;if(chip.closest('.calm-sn'))return;var k=t.toLowerCase();if(seen[k])chip.classList.add('calm-rep');else seen[k]=1})})}
+var q=0;new MutationObserver(function(){if(!q){q=1;requestAnimationFrame(function(){q=0;run()})}}).observe(document.documentElement,{childList:true,subtree:true});
+document.addEventListener('DOMContentLoaded',run);setTimeout(run,300);})();</script>
+
+<style data-mr-static-contrast>/* MR-PATCH static contrast (Dec 2026): fixed colours for light and dark, no runtime checking */
+[style*="opacity: 0.85"][style*="font-size: 0.72rem"],[style*="opacity: 0.85"][style*="font-size: 0.66rem"],[style*="opacity: 0.9"][style*="font-size: 0.7rem"],[style*="opacity: 0.92"][style*="gap: 6px"],[style*="opacity: 0.7"][style*="font-size: 0.66rem"]{opacity:1!important}
+[style*="background: rgba(255, 255, 255, 0.22)"][style*="font-family: var(--f-mono)"]{background:rgba(0,0,0,.22)!important}
+</style><style data-mr-theme-fix-css>/* MR-PATCH theme fix v3: the top bar is near-opaque so its tab labels read over bright content scrolled under it */
+div.no-print[style*="position: sticky"][style*="backdrop-filter"]{background:color-mix(in srgb, var(--surface) 95%, transparent)!important}
+</style>
 </body>
 </html>
 
