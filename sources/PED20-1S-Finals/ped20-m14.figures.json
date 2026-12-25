@@ -1,0 +1,31 @@
+{
+ "pdf": "[14] PED20 - INTEGRATED MANAGEMENT OF CHILDHOOD ILLNESS.pdf",
+ "slots": {
+  "m14-m14-f1": {
+   "page": 2,
+   "xref": 16,
+   "mode": "embedded"
+  },
+  "m14-m14-f104": {
+   "page": 7,
+   "xref": 42,
+   "mode": "embedded"
+  },
+  "m14-m14-f14": {
+   "page": 9,
+   "xref": 53,
+   "mode": "embedded"
+  },
+  "m14-m14-f18": {
+   "page": 10,
+   "rect": [
+    109,
+    354,
+    213,
+    408
+   ],
+   "mode": "render",
+   "zoom": 5
+  }
+ }
+}
