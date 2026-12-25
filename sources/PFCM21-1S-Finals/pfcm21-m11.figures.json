@@ -1,0 +1,83 @@
+{
+ "source_pdf": "[11] PFCM21 - Scientific Writing of Research Proposal.docx.pdf",
+ "slots": {
+  "m11-f1": {
+   "mode": "render",
+   "page": 3,
+   "rect": [
+    37.0,
+    278.0,
+    289.0,
+    358.0
+   ],
+   "zoom": 5
+  },
+  "m11-f2": {
+   "mode": "render",
+   "page": 3,
+   "rect": [
+    37.0,
+    440.0,
+    293.0,
+    524.0
+   ],
+   "zoom": 5
+  },
+  "m11-f4": {
+   "mode": "render",
+   "xref": 23,
+   "page": 3,
+   "rect": [
+    325.5,
+    148.6,
+    577.5,
+    256.6
+   ],
+   "zoom": 5
+  },
+  "m11-f5": {
+   "mode": "embedded",
+   "xref": 26,
+   "page": 4,
+   "rect": [
+    37.5,
+    400.8,
+    289.5,
+    520.0
+   ]
+  },
+  "m11-f6": {
+   "mode": "embedded",
+   "xref": 29,
+   "page": 5,
+   "rect": [
+    61.5,
+    466.4,
+    262.5,
+    664.9
+   ]
+  },
+  "m11-f7": {
+   "mode": "embedded",
+   "xref": 30,
+   "page": 5,
+   "rect": [
+    325.5,
+    241.8,
+    577.5,
+    385.0
+   ]
+  },
+  "m11-f8": {
+   "mode": "embedded",
+   "xref": 31,
+   "page": 5,
+   "rect": [
+    343.5,
+    454.3,
+    556.5,
+    541.3
+   ]
+  }
+ }
+}
