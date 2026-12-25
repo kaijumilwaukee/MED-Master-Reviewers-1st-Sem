@@ -1,0 +1,40 @@
+{
+ "pdf": "[4] PED20 - Preventive Pediatrics REUPLOAD.docx.pdf",
+ "slots": {
+  "m4-f1": {
+   "page": 2,
+   "xref": 16,
+   "mode": "embedded"
+  },
+  "m4-f3": {
+   "page": 7,
+   "xref": 29,
+   "mode": "embedded"
+  },
+  "m4-f5": {
+   "page": 9,
+   "xref": 35,
+   "mode": "embedded"
+  },
+  "m4-f6": {
+   "page": 9,
+   "xref": 36,
+   "mode": "embedded"
+  },
+  "m4-f7": {
+   "page": 10,
+   "xref": 39,
+   "mode": "embedded"
+  },
+  "m4-f9": {
+   "page": 15,
+   "xref": 52,
+   "mode": "embedded"
+  },
+  "m4-f10": {
+   "page": 15,
+   "xref": 53,
+   "mode": "embedded"
+  }
+ }
+}
