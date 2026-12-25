@@ -1,0 +1,39 @@
+{
+ "source_pdf": "[8] MED20 - Hematologic Alterations.pdf",
+ "slots": {
+  "m8-f1": {
+   "mode": "embedded",
+   "xref": 16,
+   "page": 2,
+   "rect": [
+    37.5,
+    127.9,
+    289.5,
+    364.2
+   ]
+  },
+  "m8-f2": {
+   "mode": "render",
+   "xref": 23,
+   "page": 4,
+   "rect": [
+    37.5,
+    418.9,
+    289.5,
+    727.9
+   ],
+   "zoom": 5
+  },
+  "m8-f3": {
+   "mode": "render",
+   "page": 5,
+   "rect": [
+    34.0,
+    124.0,
+    293.0,
+    357.0
+   ],
+   "zoom": 5
+  }
+ }
+}
