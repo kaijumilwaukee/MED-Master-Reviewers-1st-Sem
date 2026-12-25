@@ -1,0 +1,20 @@
+{
+ "pdf": "[5] PED20 - Adolescent Medicine.pdf",
+ "slots": {
+  "m5-f1": {
+   "page": 1,
+   "xref": 15,
+   "mode": "embedded"
+  },
+  "m5-f8": {
+   "page": 5,
+   "xref": 35,
+   "mode": "embedded"
+  },
+  "m5-f6": {
+   "page": 3,
+   "xref": 29,
+   "mode": "embedded"
+  }
+ }
+}
