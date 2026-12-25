@@ -1,0 +1,51 @@
+{
+ "source_pdf": "[6] MED20 - Obesity, Malnutrition, and Nutritional Assessment.docx.pdf",
+ "slots": {
+  "m6-f1": {
+   "mode": "render",
+   "xref": 16,
+   "page": 2,
+   "rect": [
+    67.5,
+    55.5,
+    256.5,
+    261.8
+   ],
+   "zoom": 5
+  },
+  "m6-f3": {
+   "mode": "embedded",
+   "xref": 18,
+   "page": 2,
+   "rect": [
+    352.1,
+    241.8,
+    547.9,
+    417.3
+   ]
+  },
+  "m6-f4": {
+   "mode": "embedded",
+   "xref": 19,
+   "page": 2,
+   "rect": [
+    342.8,
+    441.4,
+    557.2,
+    673.1
+   ]
+  },
+  "m6-f6": {
+   "mode": "render",
+   "xref": 28,
+   "page": 4,
+   "rect": [
+    366.0,
+    96.9,
+    534.0,
+    275.4
+   ],
+   "zoom": 5
+  }
+ }
+}
