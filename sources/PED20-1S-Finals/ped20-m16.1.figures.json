@@ -1,0 +1,30 @@
+{
+ "pdf": "[16.1] PED20- PEDIATRIC THERAPEUTIC 1 (Reupload).docx.pdf",
+ "slots": {
+  "m16.1-m161-f1": {
+   "page": 3,
+   "xref": 19,
+   "mode": "embedded"
+  },
+  "m16.1-m161-f3": {
+   "page": 3,
+   "xref": 21,
+   "mode": "embedded"
+  },
+  "m16.1-m161-f4": {
+   "page": 4,
+   "xref": 24,
+   "mode": "embedded"
+  },
+  "m16.1-m161-f5": {
+   "page": 5,
+   "xref": 28,
+   "mode": "embedded"
+  },
+  "m16.1-m161-f6": {
+   "page": 6,
+   "xref": 31,
+   "mode": "embedded"
+  }
+ }
+}
