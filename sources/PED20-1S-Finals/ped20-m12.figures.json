@@ -1,0 +1,85 @@
+{
+ "pdf": "[12] PED20 - Principles of Allergic Disorders.docx.pdf",
+ "slots": {
+  "m12-f1": {
+   "page": 2,
+   "xref": 20,
+   "mode": "embedded"
+  },
+  "m12-f3t": {
+   "page": 3,
+   "xref": 23,
+   "mode": "embedded"
+  },
+  "m12-f5": {
+   "page": 5,
+   "xref": 35,
+   "mode": "embedded"
+  },
+  "m12-f8": {
+   "page": 6,
+   "xref": 43,
+   "mode": "embedded"
+  },
+  "m12-f10": {
+   "page": 7,
+   "xref": 47,
+   "mode": "embedded"
+  },
+  "m12-f12": {
+   "page": 8,
+   "xref": 51,
+   "mode": "embedded"
+  },
+  "m12-f14": {
+   "page": 8,
+   "xref": 53,
+   "mode": "embedded"
+  },
+  "m12-f18": {
+   "page": 9,
+   "xref": 59,
+   "mode": "embedded"
+  },
+  "m12-f19": {
+   "page": 9,
+   "xref": 60,
+   "mode": "embedded"
+  },
+  "m12-f26": {
+   "page": 11,
+   "xref": 72,
+   "mode": "embedded"
+  },
+  "m12-f28": {
+   "page": 11,
+   "xref": 74,
+   "mode": "embedded"
+  },
+  "m12-f31": {
+   "page": 13,
+   "xref": 82,
+   "mode": "embedded"
+  },
+  "m12-f32": {
+   "page": 14,
+   "xref": 86,
+   "mode": "embedded"
+  },
+  "m12-f35": {
+   "page": 15,
+   "xref": 91,
+   "mode": "embedded"
+  },
+  "m12-f37": {
+   "page": 16,
+   "xref": 95,
+   "mode": "embedded"
+  },
+  "m12-f39": {
+   "page": 19,
+   "xref": 105,
+   "mode": "embedded"
+  }
+ }
+}
