@@ -1,0 +1,117 @@
+{
+ "pdf": "[10.1] PED20 - Hematology I.docx.pdf",
+ "slots": {
+  "m10.1-f1": {
+   "page": 2,
+   "xref": 16,
+   "mode": "embedded"
+  },
+  "m10.1-f3": {
+   "page": 2,
+   "xref": 18,
+   "mode": "embedded"
+  },
+  "m10.1-f4": {
+   "page": 3,
+   "xref": 21,
+   "mode": "embedded"
+  },
+  "m10.1-f5": {
+   "page": 3,
+   "xref": 22,
+   "mode": "embedded"
+  },
+  "m10.1-f6": {
+   "page": 3,
+   "xref": 23,
+   "mode": "embedded"
+  },
+  "m10.1-f8": {
+   "page": 4,
+   "xref": 29,
+   "mode": "embedded"
+  },
+  "m10.1-f9": {
+   "page": 5,
+   "xref": 32,
+   "mode": "embedded"
+  },
+  "m10.1-f12": {
+   "page": 5,
+   "xref": 35,
+   "mode": "embedded"
+  },
+  "m10.1-f13": {
+   "page": 7,
+   "xref": 40,
+   "mode": "embedded"
+  },
+  "m10.1-f14": {
+   "page": 8,
+   "xref": 43,
+   "mode": "embedded"
+  },
+  "m10.1-f15": {
+   "page": 8,
+   "xref": 44,
+   "mode": "embedded"
+  },
+  "m10.1-f18a": {
+   "page": 9,
+   "rect": [
+    480,
+    262,
+    578,
+    345
+   ],
+   "mode": "render",
+   "zoom": 5
+  },
+  "m10.1-f18b": {
+   "page": 9,
+   "rect": [
+    326,
+    351,
+    403,
+    442
+   ],
+   "mode": "render",
+   "zoom": 5
+  },
+  "m10.1-f19": {
+   "page": 10,
+   "xref": 52,
+   "mode": "embedded"
+  },
+  "m10.1-f11b": {
+   "page": 11,
+   "xref": 55,
+   "mode": "embedded"
+  },
+  "m10.1-f20": {
+   "page": 13,
+   "xref": 61,
+   "mode": "embedded"
+  },
+  "m10.1-f22": {
+   "page": 14,
+   "xref": 65,
+   "mode": "embedded"
+  },
+  "m10.1-f24": {
+   "page": 15,
+   "xref": 69,
+   "mode": "embedded"
+  },
+  "m10.1-f25": {
+   "page": 15,
+   "xref": 70,
+   "mode": "embedded"
+  },
+  "m10.1-f26": {
+   "page": 15,
+   "xref": 71,
+   "mode": "embedded"
+  }
+ }
+}
