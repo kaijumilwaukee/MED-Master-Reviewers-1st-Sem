@@ -1,0 +1,64 @@
+{
+ "source_pdf": "[9] MIC20 - Review of the Immune System.docx.pdf",
+ "slots": {
+  "m9-f1": {
+   "mode": "embedded",
+   "xref": 14,
+   "page": 1,
+   "rect": [
+    333.0,
+    276.8,
+    567.0,
+    432.1
+   ]
+  },
+  "m9-f2": {
+   "mode": "render",
+   "xref": 16,
+   "page": 1,
+   "rect": [
+    325.5,
+    466.5,
+    577.5,
+    630.8
+   ],
+   "zoom": 5
+  },
+  "m9-f3": {
+   "mode": "render",
+   "xref": 19,
+   "page": 2,
+   "rect": [
+    353.2,
+    523.6,
+    547.5,
+    650.4
+   ],
+   "zoom": 5
+  },
+  "m9-f4": {
+   "mode": "render",
+   "xref": 22,
+   "page": 3,
+   "rect": [
+    54.8,
+    94.8,
+    270.8,
+    194.5
+   ],
+   "zoom": 5
+  },
+  "m9-f5": {
+   "mode": "render",
+   "xref": 23,
+   "page": 3,
+   "rect": [
+    37.5,
+    310.6,
+    289.5,
+    389.4
+   ],
+   "zoom": 5
+  }
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "source_pdf": "[7] MIC20 - Bacterial Physiology.pdf",
+ "slots": {
+  "m7-f1": {
+   "mode": "render",
+   "xref": 15,
+   "page": 1,
+   "rect": [
+    364.9,
+    142.3,
+    535.1,
+    245.0
+   ],
+   "zoom": 5
+  },
+  "m7-f2": {
+   "mode": "embedded",
+   "xref": 17,
+   "page": 1,
+   "rect": [
+    349.5,
+    413.4,
+    551.2,
+    521.4
+   ]
+  },
+  "m7-f3": {
+   "mode": "render",
+   "xref": 21,
+   "page": 2,
+   "rect": [
+    100.5,
+    355.0,
+    201.8,
+    498.3
+   ],
+   "zoom": 5
+  },
+  "m7-f4": {
+   "mode": "embedded",
+   "xref": 22,
+   "page": 2,
+   "rect": [
+    387.8,
+    498.3,
+    538.5,
+    687.3
+   ]
+  },
+  "m7-f5": {
+   "mode": "render",
+   "xref": 26,
+   "page": 3,
+   "rect": [
+    37.5,
+    272.8,
+    222.0,
+    409.3
+   ],
+   "zoom": 5
+  },
+  "m7-f6": {
+   "mode": "render",
+   "xref": 25,
+   "page": 3,
+   "rect": [
+    83.2,
+    608.2,
+    224.2,
+    734.2
+   ],
+   "zoom": 5
+  },
+  "m7-f7": {
+   "mode": "render",
+   "xref": 27,
+   "page": 3,
+   "rect": [
+    325.5,
+    152.4,
+    521.2,
+    299.4
+   ],
+   "zoom": 5
+  },
+  "m7-f8": {
+   "mode": "embedded",
+   "xref": 28,
+   "page": 3,
+   "rect": [
+    325.5,
+    368.6,
+    456.8,
+    473.6
+   ]
+  },
+  "m7-f9": {
+   "mode": "embedded",
+   "xref": 29,
+   "page": 3,
+   "rect": [
+    325.5,
+    522.2,
+    528.0,
+    607.7
+   ]
+  }
+ }
+}
