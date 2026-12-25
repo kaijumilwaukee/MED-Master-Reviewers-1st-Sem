@@ -1,0 +1,50 @@
+{
+ "pdf": "[11] PED20 - Diagnostic Approach and Evaluation of Immunodeficiency in Children.pdf",
+ "slots": {
+  "m11-f1": {
+   "page": 2,
+   "xref": 18,
+   "mode": "embedded"
+  },
+  "m11-f2": {
+   "page": 2,
+   "xref": 19,
+   "mode": "embedded"
+  },
+  "m11-f3": {
+   "page": 3,
+   "xref": 24,
+   "mode": "embedded"
+  },
+  "m11-f4": {
+   "page": 3,
+   "xref": 25,
+   "mode": "embedded"
+  },
+  "m11-f6": {
+   "page": 5,
+   "xref": 31,
+   "mode": "embedded"
+  },
+  "m11-f7": {
+   "page": 5,
+   "xref": 33,
+   "mode": "embedded"
+  },
+  "m11-f8": {
+   "page": 6,
+   "xref": 36,
+   "mode": "embedded"
+  },
+  "m11-f15": {
+   "page": 9,
+   "xref": 53,
+   "mode": "embedded"
+  },
+  "m11-f17": {
+   "page": 10,
+   "xref": 57,
+   "mode": "embedded"
+  }
+ }
+}
