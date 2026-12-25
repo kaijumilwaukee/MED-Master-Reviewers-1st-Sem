@@ -1,0 +1,20 @@
+{
+ "pdf": "[7] PED20 - Developmental Disorders.docx.pdf",
+ "slots": {
+  "m7-f2": {
+   "page": 4,
+   "xref": 22,
+   "mode": "embedded"
+  },
+  "m7-f7": {
+   "page": 7,
+   "xref": 33,
+   "mode": "embedded"
+  },
+  "m7-f6": {
+   "page": 7,
+   "xref": 32,
+   "mode": "embedded"
+  }
+ }
+}
