@@ -1,0 +1,130 @@
+{
+ "pdf": "[1] PED20 - Introduction to Pediatrics REUPLOAD.pdf",
+ "slots": {
+  "m1-f1": {
+   "page": 2,
+   "xref": 17,
+   "mode": "embedded"
+  },
+  "m1-f2": {
+   "page": 4,
+   "xref": 22,
+   "mode": "embedded"
+  },
+  "m1-f3": {
+   "page": 4,
+   "xref": 23,
+   "mode": "embedded"
+  },
+  "m1-f4": {
+   "page": 4,
+   "xref": 24,
+   "mode": "embedded"
+  },
+  "m1-f5": {
+   "page": 4,
+   "xref": 25,
+   "mode": "embedded"
+  },
+  "m1-f6": {
+   "page": 5,
+   "xref": 28,
+   "mode": "embedded"
+  },
+  "m1-f7": {
+   "page": 5,
+   "xref": 29,
+   "mode": "embedded"
+  },
+  "m1-f8": {
+   "page": 5,
+   "xref": 30,
+   "mode": "embedded"
+  },
+  "m1-f9": {
+   "page": 5,
+   "xref": 31,
+   "mode": "embedded"
+  },
+  "m1-f11": {
+   "page": 6,
+   "xref": 35,
+   "mode": "embedded"
+  },
+  "m1-f12": {
+   "page": 6,
+   "xref": 36,
+   "mode": "embedded"
+  },
+  "m1-f13": {
+   "page": 6,
+   "xref": 37,
+   "mode": "embedded"
+  },
+  "m1-f15": {
+   "page": 7,
+   "xref": 41,
+   "mode": "embedded"
+  },
+  "m1-f16": {
+   "page": 7,
+   "xref": 42,
+   "mode": "embedded"
+  },
+  "m1-f17": {
+   "page": 7,
+   "xref": 43,
+   "mode": "embedded"
+  },
+  "m1-f18": {
+   "page": 7,
+   "xref": 44,
+   "mode": "embedded"
+  },
+  "m1-f19": {
+   "page": 8,
+   "xref": 47,
+   "mode": "embedded"
+  },
+  "m1-f20": {
+   "page": 9,
+   "xref": 50,
+   "mode": "embedded"
+  },
+  "m1-f22": {
+   "page": 9,
+   "xref": 52,
+   "mode": "embedded"
+  },
+  "m1-f23": {
+   "page": 9,
+   "xref": 54,
+   "mode": "embedded"
+  },
+  "m1-f25": {
+   "page": 10,
+   "xref": 58,
+   "mode": "embedded"
+  },
+  "m1-f27": {
+   "page": 10,
+   "xref": 62,
+   "mode": "embedded"
+  },
+  "m1-f28": {
+   "page": 10,
+   "xref": 63,
+   "mode": "embedded"
+  },
+  "m1-f29": {
+   "page": 11,
+   "xref": 67,
+   "mode": "embedded"
+  },
+  "m1-f30": {
+   "page": 11,
+   "xref": 68,
+   "mode": "embedded"
+  }
+ }
+}
