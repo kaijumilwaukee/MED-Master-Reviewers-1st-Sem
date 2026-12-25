@@ -1,0 +1,17 @@
+{
+ "source_pdf": "[14] MED20 - Diarrhea and Constipation.pdf",
+ "slots": {
+  "m14-f15": {
+   "mode": "render",
+   "xref": 53,
+   "page": 13,
+   "rect": [
+    37.5,
+    149.5,
+    289.5,
+    257.2
+   ],
+   "zoom": 5
+  }
+ }
+}
