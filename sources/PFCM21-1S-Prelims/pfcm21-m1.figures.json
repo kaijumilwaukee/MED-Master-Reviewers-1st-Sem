@@ -1,0 +1,98 @@
+{
+ "source_pdf": "[1] PFCM21 - Introduction to Epidemiology.pdf",
+ "slots": {
+  "m1-f1": {
+   "mode": "render",
+   "xref": 17,
+   "page": 2,
+   "rect": [
+    356.6,
+    258.9,
+    543.4,
+    432.1
+   ],
+   "zoom": 5
+  },
+  "m1-f2": {
+   "mode": "render",
+   "xref": 18,
+   "page": 2,
+   "rect": [
+    351.4,
+    545.2,
+    548.6,
+    711.7
+   ],
+   "zoom": 5
+  },
+  "m1-f3": {
+   "mode": "render",
+   "xref": 22,
+   "page": 3,
+   "rect": [
+    42.8,
+    263.4,
+    284.2,
+    377.4
+   ],
+   "zoom": 5
+  },
+  "m1-f4": {
+   "mode": "embedded",
+   "xref": 25,
+   "page": 4,
+   "rect": [
+    322.6,
+    417.3,
+    572.2,
+    491.5
+   ]
+  },
+  "m1-f4b": {
+   "mode": "render",
+   "xref": 30,
+   "page": 5,
+   "rect": [
+    42.8,
+    145.0,
+    284.2,
+    246.3
+   ],
+   "zoom": 5
+  },
+  "m1-f5": {
+   "mode": "embedded",
+   "xref": 31,
+   "page": 5,
+   "rect": [
+    352.9,
+    587.3,
+    547.1,
+    691.5
+   ]
+  },
+  "m1-f6": {
+   "mode": "embedded",
+   "xref": 34,
+   "page": 6,
+   "rect": [
+    49.1,
+    62.2,
+    274.9,
+    159.0
+   ]
+  },
+  "m1-f7": {
+   "mode": "render",
+   "xref": 35,
+   "page": 6,
+   "rect": [
+    330.8,
+    476.2,
+    572.2,
+    603.0
+   ],
+   "zoom": 5
+  }
+ }
+}

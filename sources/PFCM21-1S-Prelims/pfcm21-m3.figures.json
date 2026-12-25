@@ -1,0 +1,121 @@
+{
+ "source_pdf": "[3] PFCM21 - Descriptive Epidemiology - Time.pdf",
+ "slots": {
+  "m3-f1": {
+   "mode": "embedded",
+   "xref": 17,
+   "page": 2,
+   "rect": [
+    81.8,
+    55.5,
+    242.2,
+    256.5
+   ]
+  },
+  "m3-f2": {
+   "mode": "render",
+   "xref": 18,
+   "page": 2,
+   "rect": [
+    51.8,
+    422.6,
+    272.2,
+    547.9
+   ],
+   "zoom": 5
+  },
+  "m3-f3": {
+   "mode": "render",
+   "xref": 19,
+   "page": 2,
+   "rect": [
+    341.2,
+    207.7,
+    558.8,
+    357.7
+   ],
+   "zoom": 5
+  },
+  "m3-f4": {
+   "mode": "embedded",
+   "xref": 22,
+   "page": 3,
+   "rect": [
+    37.5,
+    338.0,
+    289.5,
+    473.7
+   ]
+  },
+  "m3-f5": {
+   "mode": "render",
+   "xref": 25,
+   "page": 4,
+   "rect": [
+    37.5,
+    138.3,
+    237.8,
+    314.5
+   ],
+   "zoom": 5
+  },
+  "m3-f6": {
+   "mode": "embedded",
+   "xref": 26,
+   "page": 4,
+   "rect": [
+    37.5,
+    400.7,
+    289.5,
+    572.5
+   ]
+  },
+  "m3-f7": {
+   "mode": "render",
+   "page": 5,
+   "rect": [
+    58.0,
+    182.0,
+    265.0,
+    300.0
+   ],
+   "zoom": 5
+  },
+  "m3-f8": {
+   "mode": "render",
+   "xref": 31,
+   "page": 5,
+   "rect": [
+    37.5,
+    441.4,
+    289.5,
+    585.4
+   ],
+   "zoom": 5
+  },
+  "m3-f9": {
+   "mode": "render",
+   "xref": 32,
+   "page": 5,
+   "rect": [
+    325.5,
+    55.5,
+    577.5,
+    217.5
+   ],
+   "zoom": 5
+  },
+  "m3-f10": {
+   "mode": "render",
+   "xref": 35,
+   "page": 6,
+   "rect": [
+    37.5,
+    65.8,
+    289.5,
+    170.8
+   ],
+   "zoom": 5
+  }
+ }
+}
