@@ -1,0 +1,16 @@
+{
+ "source_pdf": "[10] MED20 - Approach to a Patient With Jaundice.docx.pdf",
+ "slots": {
+  "m10-f1": {
+   "mode": "render",
+   "page": 4,
+   "rect": [
+    366.0,
+    72.0,
+    538.0,
+    320.0
+   ],
+   "zoom": 5
+  }
+ }
+}
