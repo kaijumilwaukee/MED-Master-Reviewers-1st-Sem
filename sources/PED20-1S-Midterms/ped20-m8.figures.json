@@ -1,0 +1,86 @@
+{
+ "pdf": "[8] PED20 - Breastfeeding.pdf",
+ "slots": {
+  "m8-f1": {
+   "page": 1,
+   "xref": 14,
+   "mode": "embedded"
+  },
+  "m8-f3": {
+   "page": 2,
+   "xref": 23,
+   "mode": "embedded"
+  },
+  "m8-f4": {
+   "page": 2,
+   "xref": 24,
+   "mode": "embedded"
+  },
+  "m8-f5": {
+   "page": 2,
+   "xref": 25,
+   "mode": "embedded"
+  },
+  "m8-f6": {
+   "page": 4,
+   "xref": 31,
+   "mode": "embedded"
+  },
+  "m8-f9": {
+   "page": 7,
+   "xref": 48,
+   "mode": "embedded"
+  },
+  "m8-f10": {
+   "page": 7,
+   "xref": 47,
+   "mode": "embedded"
+  },
+  "m8-f11": {
+   "page": 8,
+   "xref": 54,
+   "mode": "embedded"
+  },
+  "m8-f12": {
+   "page": 8,
+   "rect": [
+    60,
+    300,
+    260,
+    418
+   ],
+   "mode": "render",
+   "zoom": 5
+  },
+  "m8-f15": {
+   "page": 9,
+   "xref": 57,
+   "mode": "embedded"
+  },
+  "m8-f16": {
+   "page": 9,
+   "xref": 58,
+   "mode": "embedded"
+  },
+  "m8-f17": {
+   "page": 10,
+   "xref": 61,
+   "mode": "embedded"
+  },
+  "m8-f18": {
+   "page": 10,
+   "xref": 64,
+   "mode": "embedded"
+  },
+  "m8-f19": {
+   "page": 10,
+   "xref": 62,
+   "mode": "embedded"
+  },
+  "m8-f20": {
+   "page": 10,
+   "xref": 63,
+   "mode": "embedded"
+  }
+ }
+}
