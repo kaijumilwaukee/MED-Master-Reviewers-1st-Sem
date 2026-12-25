@@ -1,0 +1,39 @@
+{
+ "source_pdf": "[4] PPR21 - Basic Human Attitudes.pdf",
+ "slots": {
+  "m4-f1": {
+   "mode": "embedded",
+   "xref": 17,
+   "page": 2,
+   "rect": [
+    348.0,
+    86.5,
+    552.0,
+    214.0
+   ]
+  },
+  "m4-f2": {
+   "mode": "render",
+   "xref": 20,
+   "page": 3,
+   "rect": [
+    325.5,
+    200.4,
+    574.5,
+    447.9
+   ],
+   "zoom": 5
+  },
+  "m4-f3": {
+   "mode": "embedded",
+   "xref": 32,
+   "page": 8,
+   "rect": [
+    87.8,
+    262.5,
+    236.2,
+    417.0
+   ]
+  }
+ }
+}
