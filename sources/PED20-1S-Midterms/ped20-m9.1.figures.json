@@ -1,0 +1,92 @@
+{
+ "pdf": "[9.1] PED20 - Nutrition.docx.pdf",
+ "slots": {
+  "m9.1-f3": {
+   "page": 2,
+   "xref": 18,
+   "mode": "embedded"
+  },
+  "m9.1-f4": {
+   "page": 2,
+   "xref": 19,
+   "mode": "embedded"
+  },
+  "m9.1-f5": {
+   "page": 2,
+   "xref": 20,
+   "mode": "embedded"
+  },
+  "m9.1-f8": {
+   "page": 3,
+   "xref": 26,
+   "mode": "embedded"
+  },
+  "m9.1-f9": {
+   "page": 3,
+   "xref": 27,
+   "mode": "embedded"
+  },
+  "m9.1-f12": {
+   "page": 4,
+   "xref": 32,
+   "mode": "embedded"
+  },
+  "m9.1-f13": {
+   "page": 4,
+   "xref": 33,
+   "mode": "embedded"
+  },
+  "m9.1-f14a": {
+   "page": 5,
+   "rect": [
+    38,
+    255,
+    170,
+    303
+   ],
+   "mode": "render",
+   "zoom": 5
+  },
+  "m9.1-f14b": {
+   "page": 5,
+   "rect": [
+    222,
+    255,
+    290,
+    303
+   ],
+   "mode": "render",
+   "zoom": 5
+  },
+  "m9.1-f16": {
+   "page": 6,
+   "xref": 40,
+   "mode": "embedded"
+  },
+  "m9.1-f19": {
+   "page": 7,
+   "xref": 45,
+   "mode": "embedded"
+  },
+  "m9.1-f30": {
+   "page": 14,
+   "xref": 76,
+   "mode": "embedded"
+  },
+  "m9.1-f31": {
+   "page": 14,
+   "xref": 77,
+   "mode": "embedded"
+  },
+  "m9.1-f35": {
+   "page": 16,
+   "xref": 87,
+   "mode": "embedded"
+  },
+  "m9.1-f38": {
+   "page": 17,
+   "xref": 93,
+   "mode": "embedded"
+  }
+ }
+}
