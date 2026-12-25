@@ -6,7 +6,7 @@
   sections: [
   { id:"mB1-s1", title:"I. Corynebacterium diphtheriae: Epidemiology", blocks:[
     {t:"note", label:"Source note", text:"Built from Module B1 of the trans, based on the discussion of Dr. Juco (July 24, 2026). The trans states the toxin and diagnosis parts twice. They are merged here. The post-exposure picture was typed out as a table."},
-    {t:"prose", text:"*Corynebacterium diphtheriae* causes **diphtheria**. It is the **principal human pathogen** of the genus. Diphtheria is rare in developed countries but **common in the Philippines**."},
+    {t:"prose", text:"Corynebacterium diphtheriae causes **diphtheria**. It is the **principal human pathogen** of the genus. Diphtheria is rare in developed countries but **common in the Philippines**."},
     {t:"table", title:"Epidemiology", head:["Item", "Fact"], rows:[["Only known host", "**Humans**"], ["Source", "**Healthy, asymptomatic, immune carriers**, mostly in the **nose**"], ["Spread", "**Airborne droplets** from the nose, or **direct contact** with skin infection"], ["Survival", "Many weeks in **dust and fomites**"], ["At risk", "Infants **3–6 months** and older children who are **not fully immunized**"]], noFolders:true, widths:[28, 72], pad:"snug"},
     {t:"prose", text:"A **fomite** is an object that carries infection, such as a towel or toy."},
     {t:"case", label:"Question", prompt:"A child with diphtheria has no sick contact. Where did the infection most likely come from?", answer:"A healthy carrier", rationale:"Immune people can carry the organism in the nose with no symptoms."},
@@ -14,7 +14,7 @@
   ]},
   { id:"mB1-s2", title:"II. Morphology, Culture and Species", blocks:[
     {t:"entity", kind:"Agent", name:"Corynebacterium diphtheriae", subtitle:"Gram-positive club-shaped bacillus", rows:[["Gram stain", "**Gram-positive bacillus, club-shaped**. Coryne is Greek for club"], ["Lacks", "**Unencapsulated, nonmotile, nonsporulating**"], ["Size", "0.5–1 µm wide and several micrometers long"], ["Inside", "**Metachromatic granules**, which give a **beaded** look"], ["Arrangement", "Parallel or at acute angles: **Chinese characters**"], ["Oxygen", "Grows aerobically on most ordinary media"]]},
-    {t:"figure", slot:"mB1-n1", label:"Figure No. ", caption:"Gram stain of Corynebacterium", describes:"Club-shaped rods beside a lantern with Asian characters, to show the arrangement."},
+    {t:"figure", slot:"mB1-n1", label:"Gram stain", caption:"Gram stain of Corynebacterium", describes:"Club-shaped rods beside a lantern with Asian characters, to show the arrangement."},
     {t:"prose", text:"**Metachromatic granules** are phosphate stores that take a different color from the rest of the cell with **methylene blue**."},
     {t:"table", title:"Colonies", head:["Medium", "Appearance"], rows:[["**Blood agar**", "**Small, granular, gray**, irregular edges, small zones of **hemolysis**"], ["**Tellurite agar**", "**Brown to black**. Tellurite is reduced **inside the cell**"]], noFolders:true, widths:[30, 70], pad:"snug"},
     {t:"prose", text:"There are **four biotypes**: gravis, mitis, intermedius, belfanti. The **gravis** type causes **more severe disease**."},
@@ -36,14 +36,14 @@
   ]},
   { id:"mB1-s4", title:"IV. Respiratory Diphtheria: Pathogenesis", blocks:[
     {t:"flow", label:"Diagram 1", title:"From toxin to distant damage", nodes:[{t:"Toxin is absorbed into the mucous membrane"}, {t:"Epithelium is destroyed", sub:"Superficial inflammation"}, {t:"Pseudomembrane forms", sub:"Necrotic epithelium, fibrin, red cells, white cells"}, {t:"More toxin is made and absorbed"}, {t:"Distant damage", sub:"Heart, nerves, liver, adrenals"}]},
-    {t:"prose", text:"The **pseudomembrane** is on the **tonsils, pharynx or larynx**. **Removal causes bleeding**. The lecturer's exam clue: **pseudomembrane + club-shaped rod = *Corynebacterium*** {HL}."},
+    {t:"prose", text:"The **pseudomembrane** is on the **tonsils, pharynx or larynx**. **Removal causes bleeding**. The lecturer's exam clue: **pseudomembrane + club-shaped rod = Corynebacterium** {HL}."},
     {t:"prose", text:"Severe respiratory disease is **multisystemic**. It can cause **myocarditis**, nerve damage, **liver** injury and **adrenal hemorrhage**."},
     {t:"case", label:"Question", prompt:"Why does the membrane bleed when it is pulled off?", answer:"It includes the dead epithelium", rationale:"The membrane is stuck to the tissue and vessels under it."},
     {t:"case", label:"Why?", prompt:"1. Why is it called a pseudomembrane? 2. Why is there damage in the heart when the bacteria stay in the throat?", answer:"1. It is not true tissue. It is a layer of dead cells, fibrin and blood cells. 2. The bacteria do not invade the blood. The toxin does."}
   ]},
   { id:"mB1-s5", title:"V. Respiratory Diphtheria: Clinical Picture", blocks:[
     {t:"prose", text:"**Incubation period: 2–6 days** {MK}."},
-    {t:"checks", label:"Diagram 1", title:"Clinical diagnosis", items:[{t:"**Sore throat**"}, {t:"**Adherent pseudomembrane** on the tonsils, pharynx or nose"}, {t:"**Low-grade fever**"}, {t:"Plus isolation of ***C. diphtheriae*** or matching Gram-positive bacilli on histology"}]},
+    {t:"checks", label:"Diagram 1", title:"Clinical diagnosis", items:[{t:"**Sore throat**"}, {t:"**Adherent pseudomembrane** on the tonsils, pharynx or nose"}, {t:"**Low-grade fever**"}, {t:"Plus isolation of **C. diphtheriae** or matching Gram-positive bacilli on histology"}]},
     {t:"figrow", figs:[{slot:"mB1-f1", label:"Figure No. 1", caption:"Pseudomembranous lesion in the tonsillopharyngeal region", describes:"A gray-white membrane on the tonsil."}, {slot:"mB1-f2", label:"Figure No. 2", caption:"Bull neck", describes:"Massive swelling below the jaw."}]},
     {t:"prose", text:"The membrane is gray or whitish, sharply demarcated and **tightly adherent**. The most common site is the **tonsillopharyngeal** region."},
     {t:"prose", text:"**Bull neck** is **massive edema** of the submandibular and paratracheal region. The lymph nodes enlarge and can obstruct the airway. It comes with **foul breath, thick speech** and **stridor**. **Hoarseness** points to **laryngeal diphtheria**."},
