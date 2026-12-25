@@ -1,0 +1,35 @@
+{
+ "pdf": "[13] PED20 - Immunodeficiencies.docx.pdf",
+ "slots": {
+  "m13-f5": {
+   "page": 4,
+   "xref": 40,
+   "mode": "embedded"
+  },
+  "m13-f5a": {
+   "page": 6,
+   "xref": 50,
+   "mode": "embedded"
+  },
+  "m13-f5b": {
+   "page": 6,
+   "xref": 51,
+   "mode": "embedded"
+  },
+  "m13-f7": {
+   "page": 6,
+   "xref": 52,
+   "mode": "embedded"
+  },
+  "m13-f9": {
+   "page": 7,
+   "xref": 58,
+   "mode": "embedded"
+  },
+  "m13-f13": {
+   "page": 9,
+   "xref": 71,
+   "mode": "embedded"
+  }
+ }
+}
