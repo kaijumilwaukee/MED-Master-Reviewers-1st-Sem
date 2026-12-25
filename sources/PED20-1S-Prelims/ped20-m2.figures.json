@@ -1,0 +1,20 @@
+{
+ "pdf": "[2] PED20 - Community Pediatrics.docx.pdf",
+ "slots": {
+  "m2-f1": {
+   "page": 2,
+   "xref": 18,
+   "mode": "embedded"
+  },
+  "m2-f2": {
+   "page": 3,
+   "xref": 21,
+   "mode": "embedded"
+  },
+  "m2-f3": {
+   "page": 3,
+   "xref": 22,
+   "mode": "embedded"
+  }
+ }
+}
