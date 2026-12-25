@@ -1,0 +1,41 @@
+{
+ "source_pdf": "[10] MIC20 - Immune Response.docx.pdf",
+ "slots": {
+  "m10-f1": {
+   "mode": "render",
+   "xref": 16,
+   "page": 2,
+   "rect": [
+    61.9,
+    55.5,
+    262.1,
+    366.0
+   ],
+   "zoom": 5
+  },
+  "m10-f2": {
+   "mode": "render",
+   "xref": 21,
+   "page": 3,
+   "rect": [
+    54.8,
+    355.6,
+    269.2,
+    679.6
+   ],
+   "zoom": 5
+  },
+  "m10-f3": {
+   "mode": "render",
+   "xref": 24,
+   "page": 4,
+   "rect": [
+    37.5,
+    397.0,
+    289.5,
+    553.8
+   ],
+   "zoom": 5
+  }
+ }
+}

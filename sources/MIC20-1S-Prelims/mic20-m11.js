@@ -1,0 +1,238 @@
+// MIC20 1st Sem M11 Complement System
+(window.MODULE_PATCHES = window.MODULE_PATCHES || []).push({code: "MIC20", module:
+{ id: "m11", short: "M11 · Complement System",
+  meta: "Module 11 · Dr. Alyssa Faye Juco · July 10, 2026",
+  look: "vivid",
+  sections: [
+  { id:"m11-s1", title:"I. What the Complement System Is", blocks:[
+    {t:"note", label:"Source note", text:"Built from Module 11 of the trans (July 10, 2026). The header names Dr. Alyssa Faye Juco, and the reference box says Dr. Alfa Juco. Figures No. 2 and 6 of the trans are the same pathway chart, so it is shown once. Additions tagged {BK} are from the book cited by the trans."},
+    {t:"prose", text:"The **complement system** is a **cascade of serum and membrane-bound proteins** that defend against microbes. It belongs to **innate** defense and also helps the **specific** response."},
+    {t:"list", items:["An antibody can help **by itself**: it can coat a virus, as in **anti-polio antibodies**, or bind a toxin, as in **diphtheria** or **tetanus**.", "Most of the time, binding does nothing useful until it **activates an effector mechanism**. Complement is that mechanism.", "Antibodies \"finger\" the target. Complement destroys it. Antibody gives the **specificity**, complement gives the **protection**."]},
+    {t:"head", text:"Discovery", lvl:1},
+    {t:"prose", text:"**Jules Bordet** discovered complement in the **1890s** with **sheep antiserum**."},
+    {t:"table", title:"The experiment", head:["Mixture", "Result with Vibrio cholerae"], rows:[["**Heated** antiserum", "**No killing**"], ["Heated antiserum **plus nonheated** antiserum", "**Lytic activity returns**"]], noFolders:true, widths:[50, 50], pad:"snug", caption:"The part destroyed by heat is complement. Antibody survives the heat."},
+    {t:"checks", label:"Diagram 1", title:"Properties", items:[{t:"About 30 **serum proteins**, **heat labile**, in blood plasma"}, {t:"Genes on **chromosome 6**, in the **HLA complex**, between the D and B regions"}, {t:"**Acute phase proteins**", sub:"They rise in acute inflammation"}, {t:"Numbered **in order of discovery**"}, {t:"Mostly **inactive proenzymes**", sub:"Each must be cut by a protease"}]},
+    {t:"figure", slot:"m11-f1", label:"Figure No. 1", caption:"Complement genes on chromosome 6", describes:"The complement region lies between HLA-D and HLA-B."},
+    {t:"flow", label:"Diagram 1", title:"How the cascade grows", nodes:[{t:"A protease cuts an inactive protein"}, {t:"That protein becomes a protease"}, {t:"It cuts the next protein", sub:"The signal grows, as in blood clotting"}]},
+    {t:"prose", text:"Cutting gives two fragments: **\"b\" is larger** and **\"a\" is smaller**."},
+    {t:"case", label:"Question", prompt:"Serum is heated and then fails to lyse bacteria, though antibody is present. What was lost?", answer:"Complement", rationale:"It is heat labile."},
+    {t:"case", label:"Why?", prompt:"1. Why is a cascade useful? 2. Why are complement proteins kept inactive?", answer:"1. A few triggers at the start produce many active molecules at the end. 2. Active complement would damage the body's own cells."}
+  ]},
+  { id:"m11-s2", title:"II. Four Major Outcomes", blocks:[
+    {t:"table", title:"Outcomes of complement activation", head:["Outcome", "Component", "What happens"], rows:[["**Cytolysis**", "**C5b, 6, 7, 8, 9** (**MAC**, membrane attack complex)", "Lyses bacteria, virus-infected cells and tumor cells"], ["**Chemotaxis**", "**C5a**, a potent chemoattractant", "Leukocytes move along a gradient to the infection"], ["**Opsonization**", "**C3b**", "Enhances phagocytosis"], ["**Anaphylatoxins**", "**C3a, C5a**", "Release histamine and bradykinin, attract macrophages and eosinophils"]], noFolders:true, widths:[24, 36, 40], pad:"snug"},
+    {t:"prose", text:"Complement has about 30 proteins. The three routes are the **classical, alternative and lectin pathways**. All end in the same MAC."},
+    {t:"figure", slot:"m11-f2", label:"Figure No. 2", caption:"Complement reaction sequence", describes:"Classical, lectin and alternative pathways join at C3, then form C5 convertase and the MAC."},
+    {t:"case", label:"Question", prompt:"Which fragment coats bacteria, and which one calls neutrophils?", answer:"C3b coats, C5a calls", rationale:"C3b is the opsonin, C5a the chemoattractant."},
+    {t:"case", label:"Why?", prompt:"1. Why do small fragments act far from the microbe? 2. Why can C3b act as an opsonin?", answer:"1. The \"a\" fragments do not attach to the surface. They diffuse away and act on cells nearby. 2. Phagocytes have receptors for C3b, so they grip the coated microbe."}
+  ]},
+  { id:"m11-s3", title:"III. Classical Pathway: Triggers and C1", blocks:[
+    {t:"prose", text:"In the **classical pathway**, **antibody bound to antigen** triggers complement."},
+    {t:"checks", label:"Diagram 1", title:"Other triggers", items:[{t:"**Trypsin-like enzymes**"}, {t:"**Staphylococcal protein A**"}, {t:"**C-reactive protein**"}, {t:"**Lipid A of endotoxin**"}]},
+    {t:"prose", text:"The first component is **C1**, made of **C1q, C1r and C1s**. The **Fc portion** of **IgM** (mu chain) and some **IgG** (gamma chain) has a binding site for **C1q**."},
+    {t:"table", title:"IgM vs IgG in the classical pathway", head:["Feature", "IgM", "IgG"], rows:[["Potency (key)", "**More potent**", "**Less efficient**"], ["Molecules needed", "**One** is enough", "**Many**"]], of:"Agent"},
+    {t:"case", label:"Question", prompt:"One antibody molecule on a red cell starts complement. Which class is it?", answer:"IgM", rationale:"IgG needs many molecules."},
+    {t:"case", label:"Why?", prompt:"1. Why is one IgM enough? 2. Why does free antibody in the blood not start the cascade?", answer:"1. C1q must bind more than one Fc region. A pentamer supplies five in one molecule. 2. C1q binds well only after the antibody has bound its antigen."}
+  ]},
+  { id:"m11-s4", title:"IV. Classical Pathway: C3 Convertase", blocks:[
+    {t:"flow", label:"Diagram 1", title:"From C1 to C3 convertase", nodes:[{t:"C1q binds the Fc portion", sub:"Antibody is on its antigen"}, {t:"C1r and C1s are activated", sub:"C1s is a serine protease"}, {t:"C1s cuts C4", sub:"C4b binds the cell surface covalently. C4a diffuses away"}, {t:"C1s cuts C2", sub:"C2b binds C4b noncovalently. C2a diffuses away"}, {t:"C4b2b forms", sub:"This is C3 convertase, also a serine protease"}]},
+    {t:"figure", slot:"m11-n1", label:"", caption:"C1qrs cuts C2 and C4", describes:"C4b and C2b join on the plasma membrane to form C3 convertase."},
+    {t:"note", label:"AI explains", text:"Many newer books, and some newer figures, call the large C2 fragment **C2a** and write the C3 convertase as **C4b2a**. It is the same enzyme. Use the lecture's **C4b2b** for this exam."},
+    {t:"prose", text:"The newer name for the same C3 convertase is C4b2a, with C2a as the large fragment."},
+    {t:"head", text:"C3 is the central molecule", lvl:1},
+    {t:"prose", text:"**C3** is the **most abundant** complement protein, about **1.3 mg/ml**. It can **activate itself**, so it greatly magnifies the response."},
+    {t:"figure", slot:"m11-n2", label:"", caption:"C3 convertase cleaves C3", describes:"C3a leaves. Many C3b molecules coat the membrane."},
+    {t:"table", title:"Fragments of C3", head:["Fragment", "What it does"], rows:[["**C3b**", "Binds the surface covalently. Receptors on **macrophages and neutrophils** hold it. It is an **opsonin**"], ["**C3a**", "**Anaphylatoxin**. Makes **basophils and mast cells** release **histamine**. Causes smooth muscle contraction, **vasodilation** and higher vascular permeability"]], noFolders:true, widths:[20, 80], pad:"snug"},
+    {t:"case", label:"Question", prompt:"What is the C3 convertase in the classical pathway?", answer:"C4b2b", rationale:"It cuts C3 into C3a and C3b."},
+    {t:"case", label:"Why?", prompt:"1. Why does C3a cause swelling? 2. Why is C3 called the central molecule?", answer:"1. Endothelial cells contract in postcapillary venules, so fluid leaks out. 2. All three pathways meet at C3, and its loss stops all of them."}
+  ]},
+  { id:"m11-s5", title:"V. C5 Convertase and the Membrane Attack Complex", blocks:[
+    {t:"flow", label:"Diagram 1", title:"From C3b to the pore", nodes:[{t:"C3b joins C4b2b", sub:"C5 convertase, C4b2bC3b {BK}"}, {t:"C5 is cut", sub:"C5a diffuses away, C5b stays as an anchor"}, {t:"C6, C7 and C8 join", sub:"C5b678 forms"}, {t:"C9 polymerizes", sub:"As many as 18 molecules make a tube"}, {t:"Water enters by osmosis", sub:"The cell lyses"}]},
+    {t:"prose", text:"**C5a** is a **potent anaphylatoxin** and a **chemotactic attractant for neutrophils**. **Diapedesis** is the passage of leukocytes through the vessel wall to the infection."},
+    {t:"prose", text:"The **MAC** is a **channel** in the lipid bilayer that lets **ions and small molecules** pass."},
+    {t:"head", text:"Questions of the lecturer", lvl:1},
+    {t:"case", label:"Question", prompt:"What forms the membrane attack complex?", answer:"One molecule each of C5b, C6, C7 and C8, plus 18 molecules of C9", rationale:"The C9 tube is the pore."},
+    {t:"case", label:"Question", prompt:"What is the C5 convertase in the classical pathway?", answer:"C4b2bC3b", rationale:"It is C3 convertase with C3b added."},
+    {t:"case", label:"Why?", prompt:"1. Why does a pore kill the cell? 2. Why are gram-positive bacteria resistant to the MAC?", answer:"1. Ions leak and water rushes in, so the cell swells and bursts. 2. Their thick peptidoglycan keeps the complex away from the membrane."}
+  ]},
+  { id:"m11-s6", title:"VI. Effector Functions and Inflammation", blocks:[
+    {t:"prose", text:"Besides lysis, complement **mobilizes other defenses**."},
+    {t:"checks", label:"Diagram 1", title:"Other jobs of complement", items:[{t:"**Opsonization** by C3b", sub:"Phagocytosis is more efficient"}, {t:"**Chemotaxis** by C5a", sub:"Helped by capillary permeability from C3a and C5a"}, {t:"**Pus formation**", sub:"Follows diapedesis"}, {t:"**Clearing immune complexes**", sub:"Early components keep antigen-antibody complexes soluble. Failure leads to **immune complex disorders**"}, {t:"**Promoting antibody formation**", sub:"**C3d**, from C3b, helps dendritic cells and B cells take up antigen"}]},
+    {t:"figure", slot:"m11-f3", label:"Figure No. 3", caption:"Response to chemotactic factors", describes:"Phagocytes leave the vessels by diapedesis and gather at the damaged tissue, forming pus."},
+    {t:"prose", text:"The receptor for the **C3d** complex on B cells is the same one used by the **Epstein-Barr virus (EBV)**, which causes **mononucleosis** and sometimes **Burkitt lymphoma**."},
+    {t:"prose", text:"Lysis of antibody-coated cells may do **more harm than good**. Examples are **Rh disease, immune hemolytic anemia** and **immune thrombocytopenic purpura**, where the body destroys its own red cells and platelets."},
+    {t:"table", title:"Complement in inflammation", head:["Effect", "Component"], rows:[["Degranulation of **mast cells and basophils**", "**C3a, C4a, C5a**"], ["Degranulation of **eosinophils**", "C3a, C5a"], ["Extravasation and chemotaxis of **neutrophils**", "C3a, **C5a**, C5b67"], ["Aggregation of **platelets**", "C3a, C5a"], ["Inhibits monocyte and macrophage **migration**, induces spreading", "**Bb**"], ["Release of neutrophils from **bone marrow**", "**C3c**"], ["Release of **hydrolytic enzymes** from neutrophils", "C5a"], ["More **CR1 and CR3** receptors on neutrophils", "C5a"], ["**Opsonization**", "**C3b, C4b, C3bi**"], ["**Cell lysis**", "**MAC**"], ["**Virus neutralization**", "C3b, MAC"], ["Clearance of **immune complexes**", "C3b"]], noFolders:true, widths:[62, 38], pad:"snug"},
+    {t:"case", label:"Question", prompt:"Which three fragments are anaphylatoxins?", answer:"C3a, C4a and C5a", rationale:"They degranulate mast cells and basophils."},
+    {t:"case", label:"Why?", prompt:"1. Why does poor complement function lead to kidney disease? 2. Why does EBV infect B cells?", answer:"1. Immune complexes are not cleared, so they settle in the glomeruli. 2. It enters through the receptor for C3d, which B cells carry."}
+  ]},
+  { id:"m11-s7", title:"VII. Alternative Pathway", blocks:[
+    {t:"prose", text:"The **alternative pathway** starts on **microbial surfaces**, even **without antigen-antibody complexes**."},
+    {t:"list", items:["**C3** turns into **C3b spontaneously** in serum, by hydrolysis.", "On the body's own cells, C3b is **inactivated** by **inhibitory proteins** and **sialic acid**.", "Microbes **lack** these, so C3b stays and the pathway starts."]},
+    {t:"checks", label:"Diagram 1", title:"Activators", items:[{t:"**Microbial polysaccharides**"}, {t:"Some **parasites**"}, {t:"**Cobra venom**"}, {t:"**Trypsin-like enzymes**"}]},
+    {t:"flow", label:"Diagram 1", title:"Alternative pathway", nodes:[{t:"C3b sits on the microbe"}, {t:"Factor B binds C3b"}, {t:"Factor D cuts factor B", sub:"Into Ba and Bb"}, {t:"C3bBb forms", sub:"C3 convertase, stabilized by properdin"}, {t:"More C3b is made", sub:"Positive feedback loop"}, {t:"C3bBbC3b forms", sub:"C5 convertase, then the MAC"}]},
+    {t:"figure", slot:"m11-f4", label:"Figure No. 4", caption:"C3 convertase of the alternative pathway", describes:"C3b joins factor B to form C3bBb, which cuts more C3."},
+    {t:"case", label:"Question", prompt:"A person never exposed to a bacterium has complement activated within minutes. Which pathway fits?", answer:"Alternative", rationale:"It needs no antibody."},
+    {t:"case", label:"Why?", prompt:"1. Why does sialic acid protect our cells? 2. Why do some bacteria coat themselves in sialic acid?", answer:"1. It helps the regulators inactivate C3b before the convertase forms. 2. They copy the host surface and escape the alternative pathway."}
+  ]},
+  { id:"m11-s8", title:"VIII. Lectin Pathway and Comparison", blocks:[
+    {t:"prose", text:"The **lectin pathway** uses mannose-binding lectin (MBL), also called mannan-binding protein. MBL is in the **same family as C1q**."},
+    {t:"flow", label:"Diagram 1", title:"Lectin pathway", nodes:[{t:"MBL binds mannose on the bacterium"}, {t:"MASP and MASP2 act like C1r and C1s", sub:"MBL-associated serum proteases"}, {t:"C4 and C2 are cut"}, {t:"C4b2b forms", sub:"Then the same steps as the classical pathway"}]},
+    {t:"figure", slot:"m11-f5", label:"Figure No. 5", caption:"Lectin pathway", describes:"MBL with MASP and MASP2 on the surface, next to C4b and C2b."},
+    {t:"table", title:"The three pathways", head:["Feature", "Classical", "Lectin", "Alternative"], rows:[["**Trigger**", "**Antigen-antibody complex**", "**Mannose** on microbes", "**Microbial surface**"], ["**First players**", "C1q, C1r, C1s", "MBL, MASP, MASP2", "C3b, factor B, factor D"], ["**C3 convertase**", "**C4b2b**", "**C4b2b**", "**C3bBb**"], ["**C5 convertase**", "C4b2bC3b", "C4b2bC3b", "C3bBbC3b"], ["**Needs antibody**", "**Yes**", "No", "No"], ["**End**", "MAC", "MAC", "MAC"]], noFolders:true, widths:[22, 28, 25, 25], pad:"snug", minW:560},
+    {t:"case", label:"Question", prompt:"C4 is absent. Which pathway can still form a C3 convertase?", answer:"Alternative", rationale:"It uses C3b and factor B, not C4 or C2."},
+    {t:"case", label:"Why?", prompt:"1. Why does the lectin pathway belong to innate immunity? 2. Why is the alternative pathway called an amplification loop?", answer:"1. It recognizes sugar patterns, not specific antigens, so no antibody is needed. 2. Its convertase makes C3b, and C3b makes more convertase."}
+  ]},
+  { id:"m11-s9", title:"IX. Regulation of Complement", blocks:[
+    {t:"prose", text:"Complement can be explosive, so it is **tightly controlled**. **At least 12 proteins** do this."},
+    {t:"table", title:"Regulatory proteins", head:["Protein", "Action"], rows:[["**C1 inhibitor (C1INH)**", "Binds activated **C1r and C1s**. C1 has only a brief time to cut C4 and C2"], ["**C4 binding protein**", "Binds **C4b** and helps factor I destroy it"], ["**Factor H**", "Removes **Bb** from the alternative C3 convertase and binds C3b"], ["**Factor I**", "Inactivates **C3b** that is bound to H"], ["**Decay accelerating factor (DAF)**", "Membrane glycoprotein. Prevents assembly of **C3 convertase** in both pathways"], ["**Anaphylatoxin inactivator**", "Alpha globulin that destroys **C3a, C4a and C5a**"], ["**S-protein**", "Soluble. Binds **C5b67**, which could settle on normal cells"], ["**Homologous restriction factor (HRF)**", "Membrane glycoprotein. Prevents **C9 polymerization**"]], noFolders:true, widths:[36, 64], pad:"snug"},
+    {t:"figure", slot:"m11-f7", label:"Figure No. 7", caption:"Sites where regulatory proteins act", describes:"Lecture slide: C1 inhibitor, MCP, DAF, factor H, factor I and S-protein on the pathway."},
+    {t:"prose", text:"In Figure No. 7, the trans places **C1INH** on C1, **MCP** (membrane cofactor protein) and **DAF** on C3 convertase, **factors H and I** on C5, and **S-protein** on C5b67."},
+    {t:"case", label:"Question", prompt:"A red cell membrane lacks DAF and HRF. What will happen to the red cell?", answer:"It is lysed by complement", rationale:"Both proteins protect normal cells from the MAC."},
+    {t:"case", label:"Why?", prompt:"1. Why does loss of factor H use up C3? 2. Why must C5b67 be controlled?", answer:"1. The feedback loop is no longer stopped, so C3 is cut until little is left. 2. It can float to nearby normal cells and start a pore there."}
+  ]},
+  { id:"m11-s10", title:"X. Disorders of the Complement System", blocks:[
+    {t:"table", title:"Deficiencies", head:["Component", "Result"], rows:[["**C3**", "**Severe recurrent bacterial infection**, mostly **encapsulated** bacteria. No classical or alternative pathway"], ["**C2** and early components (**C1q, C1r, C1s, C4**)", "**Immune complex disorders**, not infection. Often in **systemic lupus erythematosus (SLE)**"], ["**C9**", "**No more infections** than others. C5b678 alone can lyse, but less well"], ["**C1INH**", "**Hereditary angioneurotic edema (HANE)**"]], noFolders:true, widths:[34, 66], pad:"snug"},
+    {t:"prose", text:"In **C3 deficiency**, the bacteria are usually gram-negative: ***Klebsiella***, ***Haemophilus***, ***Neisseria*** and ***Escherichia***. Gram-positives are ***Streptococcus pneumoniae*** and ***Staphylococcus aureus***. Respiratory infections such as pneumonia recur."},
+    {t:"prose", text:"A **low C3** can point to **SLE** and **membranoproliferative glomerulonephritis**. SLE may show both C3 and C2 deficiency."},
+    {t:"head", text:"Hereditary angioneurotic edema", lvl:1},
+    {t:"causefx", title:"Why C1INH deficiency swells", rows:[{a:"C1INH is missing", b:"C1 is not switched off"}, {a:"Complement fires explosively", b:"C3a and C5a are released in large amounts"}, {a:"Vessels leak", b:"Edema of the airway, skin and intestine"}]},
+    {t:"figure", slot:"m11-f8", label:"Figure No. 8", caption:"Hereditary angioedema", describes:"Swollen eyelids and lips. Eyes, mouth, genitals, hands and feet are commonly affected."},
+    {t:"prose", text:"HANE is **usually short-lived** but can be **life-threatening** when the **airway** swells."},
+    {t:"note", label:"AI explains", text:"Current texts explain most of the swelling by **bradykinin**, since C1 inhibitor also controls the kinin system. This is why antihistamines and epinephrine work poorly. Loss of **C5 to C8** raises the risk of recurrent Neisseria infection."},
+    {t:"case", label:"Question", prompt:"A teenager has repeated swelling of the lips and airway with no hives, like the parent. Which protein is low?", answer:"C1 inhibitor", rationale:"This is hereditary angioneurotic edema."},
+    {t:"case", label:"Why?", prompt:"1. Why does C2 deficiency not cause many infections? 2. Why is C3 loss the most severe?", answer:"1. The alternative pathway still works, so C3b and the MAC can form. 2. Opsonization, chemotaxis and lysis all depend on it."}
+  ]},
+  { id:"m11-s11", title:"XI. Detecting Complement", blocks:[
+    {t:"checks", label:"Diagram 1", title:"Methods", items:[{t:"**Complement fixation test**"}, {t:"**Simple radial diffusion** in agar"}, {t:"**Decrease in immune adherence titer** of the serum"}, {t:"**Immunofluorescent test (IFT)**", sub:"Shows complement in tissue with specific antibodies"}]},
+    {t:"head", text:"Complement fixation test", lvl:1},
+    {t:"prose", text:"This test looks for **antibody** in the patient's serum. The **indicator cells** are sheep red cells coated with antibody (**lysins**)."},
+    {t:"flow", label:"Diagram 1", title:"Steps", nodes:[{t:"Heat the patient's serum", sub:"Inactivates the patient's own complement"}, {t:"Add a specific antigen", sub:"A complex forms if antibody is present"}, {t:"Add guinea pig complement", sub:"It is fixed if a complex is there"}, {t:"Add indicator cells", sub:"Watch for lysis"}]},
+    {t:"table", title:"Positive vs negative complement fixation test", head:["Feature", "Positive", "Negative"], rows:[["Red cells (key)", "**No hemolysis**", "**Hemolysis**"], ["Antibody in serum", "**Present**", "**Absent**"], ["Complement", "**Fixed**, used up", "**Free**, attacks the red cells"]], of:"Test"},
+    {t:"figure", slot:"m11-f9", label:"Figure No. 9", caption:"Positive test", describes:"The complex uses the complement, so the red cells stay intact."},
+    {t:"figure", slot:"m11-f10", label:"Figure No. 10", caption:"Negative test", describes:"Free complement lyses the red cells."},
+    {t:"case", label:"Question", prompt:"In a positive complement fixation test, what happens to the indicator red cells?", answer:"They are not lysed", rationale:"The complement was already used."},
+    {t:"table", title:"Match for the classical pathway", head:["Phrase", "Answer"], rows:[["Activated by antibody binding to antigen", "**C1**"], ["Convertase enzyme that acts on C3", "**C4b2b**"], ["Central component of the cascade", "**C3**"], ["Makes up most of the MAC", "**C9**"]], noFolders:true, widths:[65, 35], pad:"snug", caption:"Question 1 at the end of the trans."},
+    {t:"case", label:"Why?", prompt:"1. Why is the patient's serum heated first? 2. Why does no lysis mean positive?", answer:"1. The patient's own complement would change the result. Only the measured guinea pig complement should be present. 2. The antigen-antibody complex took all the complement, so none is left for the red cells."}
+  ]},
+  { id:"m11-s12", title:"XII. Final Review", blocks:[
+    {t:"key", label:"Must remember", items:["**\"b\" is bigger**, \"a\" diffuses away.", "**C3b** opsonin, **C5a** chemotaxis, C3a, C4a, C5a anaphylatoxins, **C5b to C9** MAC.", "**Classical**: antibody, C1. **Lectin**: mannose, MBL. **Alternative**: microbial surface, factor B, factor D, properdin.", "C3 convertase: **C4b2b** classical and lectin, **C3bBb** alternative.", "**IgM** is the more potent trigger.", "**C3 deficiency**: encapsulated bacteria. **C2 deficiency**: immune complexes, SLE. C1INH deficiency: HANE.", "**Complement fixation**: no hemolysis is positive."]}
+  ]}
+  ],
+  summary: [
+    "## I. What the Complement System Is",
+    "About 30 heat-labile serum proteins",
+    "Discovered by Jules Bordet",
+    "Genes on chromosome 6",
+    "b fragment: larger. a fragment: smaller",
+    "Antibody finds the target, complement destroys it",
+    "## II. Four Major Outcomes",
+    "Cytolysis: C5b, 6, 7, 8, 9",
+    "Chemotaxis: C5a",
+    "Opsonization: C3b",
+    "Anaphylatoxins: C3a, C5a",
+    "## III. Classical Pathway: Triggers and C1",
+    "Trigger: antigen-antibody complex",
+    "C1q binds the Fc portion",
+    "IgM: one molecule is enough",
+    "## IV. Classical Pathway: C3 Convertase",
+    "C1s cuts C4 and C2",
+    "C3 convertase: C4b2b",
+    "C3: most abundant component",
+    "## V. C5 Convertase and the Membrane Attack Complex",
+    "C5 convertase: C4b2bC3b",
+    "C5b anchors C6, C7, C8",
+    "C9: up to 18 molecules form the pore",
+    "## VI. Effector Functions and Inflammation",
+    "C3d: antigen uptake by B cells, same receptor as EBV",
+    "C3c: neutrophil release from marrow",
+    "Clearing of immune complexes: C3b",
+    "## VII. Alternative Pathway",
+    "Spontaneous C3b on microbial surface",
+    "Factor D cuts factor B",
+    "C3 convertase: C3bBb, stabilized by properdin",
+    "## VIII. Lectin Pathway and Comparison",
+    "MBL binds mannose",
+    "MASP acts like C1r and C1s",
+    "## IX. Regulation of Complement",
+    "C1INH: C1r and C1s",
+    "Factor H: removes Bb. Factor I: inactivates C3b",
+    "DAF: C3 convertase. HRF: C9",
+    "S-protein: C5b67",
+    "## X. Disorders of the Complement System",
+    "C3: encapsulated bacteria",
+    "C2: immune complexes, lupus",
+    "C9: no extra infections",
+    "C1INH: hereditary angioneurotic edema",
+    "## XI. Detecting Complement",
+    "Positive fixation test: no hemolysis",
+    "Negative fixation test: hemolysis"
+  ],
+  quiz: [
+  {key:"exam", label:"Recall and Understanding", items:[
+    {q:"Who discovered complement?", lvl:1, opts:["Jules Bordet", "Robert Koch", "Louis Pasteur", "Edward Jenner"], a:0, r:"He used sheep antiserum. (Sec. I)", w:["", "He is known for tuberculosis", "He is known for the germ theory", "He is known for smallpox vaccination"]},
+    {q:"What happens to complement when serum is heated?", lvl:1, opts:["It becomes antibody", "It becomes stronger", "It turns into IgM", "It is inactivated"], a:3, r:"Antibody survives the heat. (Sec. I)", w:["Proteins do not change this way", "It is heat labile", "It does not", ""]},
+    {q:"On which chromosome are the complement genes in the lecture?", lvl:1, opts:["9", "6", "11", "21"], a:1, r:"They lie in the HLA complex. (Sec. I)", w:["Not the site given", "", "Not the site given", "Not the site given"]},
+    {q:"Which fragment is usually larger?", lvl:2, opts:["a", "Both are equal", "b", "Neither"], a:2, r:"C3b stays on the surface. (Sec. I)", w:["It is the smaller one that diffuses away", "They differ in size", "", "One is larger"]},
+    {q:"Which component is the main chemoattractant?", lvl:1, opts:["C3b", "C5a", "C9", "C4b"], a:1, r:"It calls neutrophils. (Sec. II)", w:["It is an opsonin", "", "It forms the pore", "It is part of C3 convertase"]},
+    {q:"Which component is the main opsonin?", lvl:1, opts:["C5a", "C3a", "C9", "C3b"], a:3, r:"Phagocytes have receptors for it. (Sec. II)", w:["It is a chemoattractant", "It is an anaphylatoxin", "It forms the pore", ""]},
+    {q:"What does MAC stand for?", lvl:1, opts:["Membrane attack complex", "Major antibody complex", "Microbial adhesion complex", "Macrophage activating complex"], a:0, r:"It causes lysis. (Sec. II)", w:["", "It is not made of antibody", "It is not for adhesion", "It does not do this"]},
+    {q:"What starts the classical pathway?", lvl:1, opts:["Mannose on a bacterial cell", "C3b on a bare microbe", "Antigen-antibody complex", "Cobra venom"], a:2, r:"C1 is the first component. (Sec. III)", w:["This is the lectin pathway", "This is the alternative pathway", "", "This is the alternative pathway"]},
+    {q:"Which part of C1 binds the antibody?", lvl:2, opts:["C1r", "C1s", "C1q", "C1INH"], a:2, r:"It binds the Fc portion. (Sec. III)", w:["It is activated after", "It cuts C4 and C2", "", "It is the inhibitor"]},
+    {q:"Which antibody is the most potent trigger?", lvl:1, opts:["IgM", "IgG", "IgE", "IgD"], a:0, r:"One molecule is enough. (Sec. III)", w:["", "Many molecules are needed", "It binds mast cells", "It is on B cells"]},
+    {q:"What does C1s cut?", lvl:2, opts:["C5 and C6", "C4 and C2", "C3 and C9", "Factor B"], a:1, r:"It is a serine protease. (Sec. IV)", w:["C5 is cut by C5 convertase", "", "C3 is cut by C3 convertase", "It is cut by factor D"]},
+    {q:"What is the C3 convertase of the classical pathway?", lvl:1, opts:["C3bBb", "C5b678", "C4b2bC3b", "C4b2b"], a:3, r:"It cuts C3. (Sec. IV)", w:["This is the alternative pathway", "This is part of the MAC", "This is C5 convertase", ""]},
+    {q:"Which is the most abundant complement protein?", lvl:1, opts:["C3", "C1", "C5", "C9"], a:0, r:"It is about 1.3 mg/ml. (Sec. IV)", w:["", "It is the first component", "It is less abundant", "It is less abundant"]},
+    {q:"What does C3a make mast cells release?", lvl:2, opts:["Granzyme", "Interferon", "Lysozyme", "Histamine"], a:3, r:"C3a is an anaphylatoxin. (Sec. IV)", w:["It is from CD8 cells", "It is made in viral infection", "It is in tears", ""]},
+    {q:"How many C9 molecules can form the pore?", lvl:1, opts:["Exactly 1", "As many as 18", "Exactly 4", "More than 100"], a:1, r:"They form a tube. (Sec. V)", w:["This is true of C6, C7 and C8", "", "This is too few", "This is too many"]},
+    {q:"Which molecule anchors the assembly of the MAC?", lvl:2, opts:["C3a", "C4a", "C5b", "C2b"], a:2, r:"C6, C7 and C8 bind to it. (Sec. V)", w:["It diffuses away", "It diffuses away", "", "It is part of C3 convertase"]},
+    {q:"How does the MAC kill the cell?", lvl:2, opts:["DNA is cut", "Ribosomes stop", "Water enters by osmosis", "The cell wall is digested"], a:2, r:"The pore lets ions pass. (Sec. V)", w:["This is not its action", "This is antibiotic action", "", "This is lysozyme"]},
+    {q:"Which virus uses the receptor for C3d?", lvl:2, opts:["Epstein-Barr virus", "Chronic hepatitis B virus", "Influenza virus", "HIV"], a:0, r:"It enters B cells this way. (Sec. VI)", w:["", "It infects liver cells", "It uses sialic acid", "It uses CD4"]},
+    {q:"Which fragment releases neutrophils from the bone marrow?", lvl:2, opts:["C3b", "C3c", "C4b", "C9"], a:1, r:"This is in the inflammation table. (Sec. VI)", w:["It is an opsonin", "", "It is an opsonin and part of convertase", "It forms the pore"]},
+    {q:"Which factor cuts factor B?", lvl:1, opts:["Factor H", "Factor I", "Properdin", "Factor D"], a:3, r:"Ba and Bb are formed. (Sec. VII)", w:["It removes Bb", "It inactivates C3b", "It stabilizes the convertase", ""]},
+    {q:"What stabilizes the alternative pathway convertase?", lvl:1, opts:["S-protein", "DAF", "C1INH", "Properdin"], a:3, r:"It keeps C3bBb together. (Sec. VII)", w:["It binds C5b67", "It prevents assembly", "It acts on C1", ""]},
+    {q:"What does MBL bind?", lvl:1, opts:["Sialic acid", "The Fc portion", "Mannose", "Mycolic acid"], a:2, r:"Mannose is on the bacterial surface. (Sec. VIII)", w:["It protects host cells", "C1q binds this", "", "It is in mycobacteria"]},
+    {q:"Which proteins act like C1r and C1s in the lectin pathway?", lvl:2, opts:["MASP and MASP2", "Factors B and D", "Factors H and I", "C8 and C9"], a:0, r:"They cut C4 and C2. (Sec. VIII)", w:["", "They are in the alternative pathway", "They are regulators", "They form the MAC"]},
+    {q:"Which protein switches off C1r and C1s?", lvl:1, opts:["Complement factor I", "C1 inhibitor", "HRF", "S-protein"], a:1, r:"Its lack causes HANE. (Sec. IX)", w:["It inactivates C3b", "", "It prevents C9 polymerization", "It binds C5b67"]},
+    {q:"Which protein prevents C9 polymerization?", lvl:2, opts:["DAF", "Factor H", "C1INH", "HRF"], a:3, r:"It is a membrane glycoprotein. (Sec. IX)", w:["It acts on C3 convertase", "It removes Bb", "It acts on C1", ""]},
+    {q:"Which deficiency causes hereditary angioneurotic edema?", lvl:1, opts:["C1INH", "C2 or C4", "C3", "C9"], a:0, r:"The airway may swell. (Sec. X)", w:["", "It causes immune complex disease", "It causes infections", "It causes few problems"]},
+    {q:"Which deficiency gives recurrent encapsulated bacterial infection?", lvl:2, opts:["C9", "C2", "C3", "C1INH"], a:2, r:"Opsonization is lost. (Sec. X)", w:["It gives no more infections than normal", "It gives immune complex disease", "", "It gives edema"]},
+    {q:"What is seen in a positive complement fixation test?", lvl:1, opts:["Complete hemolysis", "No hemolysis", "Clumping of latex", "A green color"], a:1, r:"The complement was used up. (Sec. XI)", w:["This is negative", "", "This is another test", "This is not part of the test"]}
+  ]},
+  {key:"cases", label:"Application and Analysis", items:[
+    {q:"A bacterium is swallowed 10 times faster after serum is added. The serum has no antibody. Which component coated it?", lvl:3, opts:["C3b", "C9", "C5a", "C3a"], a:0, r:"C3b is the opsonin. (Sec. II)", w:["", "It makes pores", "It calls neutrophils", "It releases histamine"]},
+    {q:"A patient receives blood of the wrong ABO type and the red cells lyse in minutes. Which antibody and pathway are involved?", lvl:4, opts:["IgE, alternative", "IgA, lectin", "IgM, classical", "IgD, classical"], a:2, r:"IgM to ABO antigens is preformed. (Sec. III)", w:["IgE does not activate it here", "The lectin pathway needs no antibody", "", "IgD does not fix complement"]},
+    {q:"A baby with no antibodies yet still activates complement on E. coli. Which component starts it on the surface?", lvl:3, opts:["C1q", "C3b", "C4b2b", "C9"], a:1, r:"This is the alternative pathway. (Sec. VII)", w:["It needs antibody", "", "It follows C1 or MBL", "It is the last step"]},
+    {q:"A 5-year-old has had many episodes of pneumonia and meningitis from encapsulated bacteria. Antibody levels are normal. What is missing?", lvl:3, opts:["C2", "C9", "C1INH", "C3"], a:3, r:"C3 is needed for opsonization. (Sec. X)", w:["It mostly causes immune complex disease", "It causes few infections", "It causes swelling", ""]},
+    {q:"A woman has a malar rash and low complement. Her sister has lupus. Which inherited deficiency is likely?", lvl:3, opts:["C9", "C2", "C1INH", "Factor D"], a:1, r:"Early components clear immune complexes. (Sec. X)", w:["It causes few problems", "", "It causes swelling", "It affects the alternative pathway"]},
+    {q:"A man has throat swelling after dental work. Epinephrine does not help. His father died the same way. What explains it?", lvl:4, opts:["Uncontrolled C1", "Penicillin allergy", "Loss of C9", "Too much DAF"], a:0, r:"C1 inhibitor deficiency runs in families. (Sec. X)", w:["", "Hives and a response to epinephrine are expected", "It gives few problems", "It would lower complement activity"]},
+    {q:"A patient's red cells lack membrane proteins that block C3 convertase and C9. The urine is dark in the morning. What is happening?", lvl:4, opts:["Bacterial lysis of red cells", "Loss of iron from diet", "Complement lysis of own cells", "IgE-mediated allergy"], a:2, r:"DAF and HRF protect normal cells. (Sec. IX)", w:["There is no infection here", "This does not cause dark urine", "", "Red cells are not the target"]},
+    {q:"A serum is tested by complement fixation. The red cells are lysed at the end. What do you report?", lvl:3, opts:["Positive", "Antigen excess", "Positive with low titer", "Negative"], a:3, r:"Free complement lysed the cells. (Sec. XI)", w:["The cells would be intact", "This cannot be told from lysis", "The cells would be intact", ""]},
+    {q:"A technician forgets to heat the patient's serum. Which false result may follow?", lvl:4, opts:["False negative", "False positive", "Correct result", "No red cells left to see"], a:0, r:"Extra complement lyses the red cells even if antibody is present. (Sec. XI)", w:["", "Extra complement favors lysis, not its absence", "Extra complement disturbs the test", "The cells are added later"]},
+    {q:"A kidney biopsy shows clumps of antigen and antibody in the glomeruli. Which complement job failed?", lvl:3, opts:["Forming the MAC", "Calling neutrophils to tissue", "Clearing immune complexes", "Neutralizing viruses"], a:2, r:"Early components and C3b clear complexes. (Sec. VI)", w:["This is for lysis", "This is C5a", "", "This is not the problem"]},
+    {q:"A test shows low C4 but normal factor B. Which pathway was used?", lvl:4, opts:["Alternative pathway only", "Classical or lectin", "None of them", "All three equally"], a:1, r:"C4 is cut in these two only. (Sec. VIII)", w:["Factor B would be low", "", "C4 was consumed", "Factor B is normal"]}
+  ]},
+  {key:"prof", label:"Professor-style (Unit Test pattern)", items:[
+    {q:"Why does the lecturer say antibodies finger the target?", lvl:2, opts:["They cut the microbe open by themselves", "They count the microbes", "They remove complement", "They mark, complement destroys"], a:3, r:"Pattern: lecturer phrase. Specificity against protection. (Sec. I)", w:["Complement does the lysis", "They do not", "They activate it", ""]},
+    {q:"All are functions of complement EXCEPT", lvl:3, opts:["Opsonization of bacteria", "Chemotaxis", "Making antibody genes", "Cytolysis"], a:2, r:"Pattern: negative stem. B cells hold the antibody genes. (Sec. II)", w:["True", "True", "", "True"]},
+    {q:"Why is IgG a weaker trigger than IgM?", lvl:2, opts:["It has no Fc portion", "It is found only in milk", "It binds only mast cells", "Many molecules are needed"], a:3, r:"Pattern: why item. C1q must bind several Fc regions. (Sec. III)", w:["It has one", "It is in serum", "This is IgE", ""]},
+    {q:"Which pair is correct?", lvl:3, opts:["C3a, opsonin of bacteria", "C5b, anchor of the MAC", "C5a, pore former", "C4b, chemoattractant"], a:1, r:"Pattern: series. Match every fragment with one job. (Sec. V)", w:["It is an anaphylatoxin", "", "C9 forms the pore", "C5a is"]},
+    {q:"Why is C3b harmless to our own cells?", lvl:2, opts:["Regulators inactivate it", "Our cells have no membrane", "C3b is never formed in us", "Our cells have mannose tails"], a:0, r:"Pattern: why item. Sialic acid and inhibitory proteins protect us. (Sec. VII)", w:["", "They have one", "It forms all the time", "This is not the reason"]},
+    {q:"Which is NOT an activator of the alternative pathway?", lvl:3, opts:["Cobra venom", "Antigen-antibody complex", "Microbial polysaccharide", "Some parasites"], a:1, r:"Pattern: negative stem. This is the classical trigger. (Sec. VII)", w:["Activator", "", "Activator", "Activator"]},
+    {q:"Which component is shared by the classical and lectin pathways but NOT by the alternative?", lvl:3, opts:["C3", "C5", "C9", "C4"], a:3, r:"Pattern: one discriminator. The alternative uses factor B. (Sec. VIII)", w:["All use it", "All use it", "All use it", ""]},
+    {q:"Which pair is mismatched?", lvl:3, opts:["Factor H, binds C1s", "DAF, C3 convertase", "S-protein, C5b67", "HRF, C9"], a:0, r:"Pattern: negative stem. C1INH binds C1s. (Sec. IX)", w:["", "Correct", "Correct", "Correct"]},
+    {q:"Why is a lack of C9 mild?", lvl:2, opts:["C9 is not a complement protein", "C3 is lost with it", "C5b678 can still lyse", "Antibody replaces C9"], a:2, r:"Pattern: why item. Opsonization also still works. (Sec. X)", w:["It is", "C3 is normal", "", "It does not"]},
+    {q:"Why does no lysis mean a positive test?", lvl:2, opts:["The red cells were removed", "Complement was used up", "The antibody was destroyed", "The antigen protects the cells"], a:1, r:"Pattern: reversed reading. Remember no hemolysis is positive. (Sec. XI)", w:["They are still there", "", "It survives heating", "It does not"]},
+    {q:"Which statement on HANE is false?", lvl:3, opts:["It can close the airway", "It is usually short-lived", "It can affect the intestine", "It is caused by lack of C3"], a:3, r:"Pattern: negative stem. It is a lack of C1 inhibitor. (Sec. X)", w:["True", "True", "True", ""]}
+  ]}
+  ],
+  match: [
+    {id:"m11-mt1", title:"Fragment to job", left:"Fragment", right:"Job", pairs:[["C3b", "Opsonin", "Coats microbes"], ["C5a", "Chemoattractant", "Calls neutrophils"], ["C9", "Forms the pore", "Most of the MAC"], ["C3a", "Releases histamine", "Anaphylatoxin"], ["C3d", "Helps antigen uptake by B cells", "Same receptor as EBV"]]},
+    {id:"m11-mt2", title:"Regulator to target", left:"Regulator", right:"Target", pairs:[["C1INH", "C1r and C1s", "Lack causes HANE"], ["DAF", "C3 convertase", "Membrane bound"], ["S-protein", "C5b67", "Soluble"], ["HRF", "C9", "Membrane bound"], ["Factor H", "Bb", "Alternative pathway"]]},
+    {id:"m11-mt3", title:"Pathway to trigger", left:"Pathway", right:"Trigger", pairs:[["Classical", "Antigen-antibody complex", "C1"], ["Lectin", "Mannose", "MBL"], ["Alternative", "Microbial surface", "Factor B"]], extra:["Sterols"]}
+  ]
+}});
+(window.SUMMARY_TABLE_PATCHES = window.SUMMARY_TABLE_PATCHES || []).push({key:"MIC20|m11", value:{title:"M11 · Complement System", tables:[
+  {title:"Pathways", head:["Pathway", "Trigger", "C3 convertase"], rows:[["**Classical**", "Antigen-antibody complex", "C4b2b"], ["**Lectin**", "Mannose", "C4b2b"], ["**Alternative**", "Microbial surface", "C3bBb"]]},
+  {title:"Regulators", head:["Protein", "Target"], rows:[["**C1INH**", "C1r and C1s"], ["**Factor H**", "Bb"], ["**Factor I**", "C3b"], ["**DAF**", "C3 convertase"], ["**S-protein**", "C5b67"], ["**HRF**", "C9"]]},
+  {title:"Deficiencies", head:["Component", "Disease"], rows:[["**C3**", "Recurrent bacterial infection"], ["**C2**", "Lupus"], ["**C1INH**", "Hereditary angioneurotic edema"], ["**C9**", "Few problems"]]}
+]}});
+if (window.__dcApplyPatches) window.__dcApplyPatches();
