@@ -1,0 +1,46 @@
+{
+ "pdf": "[9.2] PED20 - Pediatric Nutrition.pdf",
+ "slots": {
+  "m9.2-f9": {
+   "page": 4,
+   "xref": 49,
+   "mode": "embedded"
+  },
+  "m9.2-f14": {
+   "page": 8,
+   "xref": 62,
+   "mode": "embedded"
+  },
+  "m9.2-f15": {
+   "page": 8,
+   "xref": 63,
+   "mode": "embedded"
+  },
+  "m9.2-f19": {
+   "page": 9,
+   "rect": [
+    354,
+    482,
+    546,
+    542
+   ],
+   "mode": "render",
+   "zoom": 5
+  },
+  "m9.2-f26": {
+   "page": 11,
+   "xref": 82,
+   "mode": "embedded"
+  },
+  "m9.2-f29": {
+   "page": 12,
+   "xref": 87,
+   "mode": "embedded"
+  },
+  "m9.2-f31": {
+   "page": 12,
+   "xref": 90,
+   "mode": "embedded"
+  }
+ }
+}
