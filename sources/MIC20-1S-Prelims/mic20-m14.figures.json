@@ -1,0 +1,96 @@
+{
+ "source_pdf": "[A14] Immunization Including COVID-19 Vaccines and Monkeypox.pdf",
+ "slots": {
+  "m14-f1": {
+   "mode": "render",
+   "page": 1,
+   "rect": [
+    36.0,
+    583.0,
+    288.0,
+    712.0
+   ],
+   "zoom": 5
+  },
+  "m14-f2": {
+   "mode": "render",
+   "xref": 15,
+   "page": 1,
+   "rect": [
+    325.5,
+    225.1,
+    577.5,
+    393.1
+   ],
+   "zoom": 5
+  },
+  "m14-f4": {
+   "mode": "embedded",
+   "xref": 24,
+   "page": 4,
+   "rect": [
+    326.0,
+    301.2,
+    588.8,
+    462.8
+   ]
+  },
+  "m14-f5": {
+   "mode": "render",
+   "xref": 25,
+   "page": 4,
+   "rect": [
+    325.5,
+    474.3,
+    577.5,
+    625.0
+   ],
+   "zoom": 5
+  },
+  "m14-f8": {
+   "mode": "render",
+   "xref": 31,
+   "page": 6,
+   "rect": [
+    325.5,
+    241.8,
+    577.5,
+    311.5
+   ],
+   "zoom": 5
+  },
+  "m14-f10": {
+   "mode": "embedded",
+   "xref": 36,
+   "page": 7,
+   "rect": [
+    351.8,
+    71.1,
+    541.5,
+    260.8
+   ]
+  },
+  "m14-f10b": {
+   "mode": "embedded",
+   "xref": 37,
+   "page": 7,
+   "rect": [
+    351.8,
+    261.1,
+    541.5,
+    450.9
+   ]
+  },
+  "m14-f11": {
+   "mode": "embedded",
+   "xref": 40,
+   "page": 8,
+   "rect": [
+    37.5,
+    422.8,
+    289.5,
+    483.6
+   ]
+  }
+ }
+}

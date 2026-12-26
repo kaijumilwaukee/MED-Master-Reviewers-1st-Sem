@@ -64,7 +64,8 @@ def scan():
             mods.append({"id": mid.group(1), "tag": tag if title else mid.group(1).upper(), "title": title or tag, "secs": secs})
         def key(x):
             n = re.findall(r"[\d.]+", x["tag"]) or ["999"]
-            return [float(p) if p else 0 for p in n[0].split(".")]
+            letter = re.match(r"([A-LN-Z])\d", x["tag"])  # MIC20: M1 to M14 first, then B1 to B26
+            return [ord(letter.group(1)) if letter else 0] + [float(p) if p else 0 for p in n[0].split(".")]
         try: mods.sort(key=key)
         except Exception: pass
         subjects.setdefault(code, {})[period] = {"file": f, "mods": mods, "name": meta.get("name")}

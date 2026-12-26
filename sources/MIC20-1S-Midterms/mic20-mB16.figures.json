@@ -1,0 +1,124 @@
+{
+ "source_pdf": "[B16] MIC20 - The Vibrios.docx.pdf",
+ "slots": {
+  "mB16-f1": {
+   "mode": "render",
+   "xref": 19,
+   "page": 2,
+   "rect": [
+    37.5,
+    55.5,
+    283.5,
+    261.0
+   ],
+   "zoom": 5
+  },
+  "mB16-f2": {
+   "mode": "render",
+   "xref": 20,
+   "page": 2,
+   "rect": [
+    37.5,
+    367.9,
+    273.8,
+    574.1
+   ],
+   "zoom": 5
+  },
+  "mB16-f3": {
+   "mode": "render",
+   "xref": 21,
+   "page": 2,
+   "rect": [
+    325.5,
+    65.8,
+    576.0,
+    149.1
+   ],
+   "zoom": 5
+  },
+  "mB16-f4a": {
+   "mode": "render",
+   "xref": 22,
+   "page": 2,
+   "rect": [
+    360.8,
+    245.6,
+    442.5,
+    321.4
+   ],
+   "zoom": 5
+  },
+  "mB16-f4b": {
+   "mode": "render",
+   "xref": 24,
+   "page": 2,
+   "rect": [
+    371.0,
+    324.8,
+    526.1,
+    474.1
+   ],
+   "zoom": 5
+  },
+  "mB16-f4c": {
+   "mode": "render",
+   "xref": 23,
+   "page": 2,
+   "rect": [
+    445.5,
+    246.4,
+    540.5,
+    321.4
+   ],
+   "zoom": 5
+  },
+  "mB16-f5": {
+   "mode": "render",
+   "xref": 28,
+   "page": 3,
+   "rect": [
+    75.0,
+    303.9,
+    249.0,
+    552.1
+   ],
+   "zoom": 5
+  },
+  "mB16-f6": {
+   "mode": "render",
+   "xref": 32,
+   "page": 4,
+   "rect": [
+    37.5,
+    55.5,
+    289.5,
+    285.8
+   ],
+   "zoom": 5
+  },
+  "mB16-f7": {
+   "mode": "render",
+   "xref": 33,
+   "page": 4,
+   "rect": [
+    69.0,
+    342.6,
+    255.0,
+    557.1
+   ],
+   "zoom": 5
+  },
+  "mB16-f8": {
+   "mode": "embedded",
+   "xref": 34,
+   "page": 4,
+   "rect": [
+    325.5,
+    55.5,
+    577.5,
+    145.5
+   ]
+  }
+ }
+}

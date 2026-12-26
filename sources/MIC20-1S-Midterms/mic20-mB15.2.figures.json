@@ -1,0 +1,52 @@
+{
+ "source_pdf": "[B15.2] MIC20 - Enterobacteriaceae D.pdf",
+ "slots": {
+  "mB15.2-f1": {
+   "mode": "render",
+   "xref": 18,
+   "page": 2,
+   "rect": [
+    392.2,
+    632.2,
+    507.8,
+    734.9
+   ],
+   "zoom": 5
+  },
+  "mB15.2-f2": {
+   "mode": "render",
+   "xref": 21,
+   "page": 3,
+   "rect": [
+    91.5,
+    465.1,
+    240.8,
+    609.9
+   ],
+   "zoom": 5
+  },
+  "mB15.2-f3": {
+   "mode": "embedded",
+   "xref": 25,
+   "page": 4,
+   "rect": [
+    325.5,
+    118.1,
+    577.5,
+    250.1
+   ]
+  },
+  "mB15.2-f4": {
+   "mode": "render",
+   "xref": 26,
+   "page": 4,
+   "rect": [
+    321.8,
+    364.0,
+    573.8,
+    459.4
+   ],
+   "zoom": 5
+  }
+ }
+}
