@@ -1,0 +1,52 @@
+{
+ "source_pdf": "[5.1] PPR21 - Ethics of Human Life, Sexuality, and Love.docx",
+ "slots": {
+  "m5.1-f1": {
+   "mode": "render",
+   "xref": 342,
+   "page": 2,
+   "rect": [
+    113.2,
+    162.5,
+    228.8,
+    278.0
+   ],
+   "zoom": 5
+  },
+  "m5.1-f2": {
+   "mode": "render",
+   "xref": 727,
+   "page": 3,
+   "rect": [
+    324.0,
+    266.0,
+    557.8,
+    432.4
+   ],
+   "zoom": 5
+  },
+  "m5.1-f4": {
+   "mode": "embedded",
+   "xref": 998,
+   "page": 5,
+   "rect": [
+    36.0,
+    152.2,
+    288.0,
+    323.2
+   ]
+  },
+  "m5.1-f6": {
+   "mode": "render",
+   "xref": 1631,
+   "page": 7,
+   "rect": [
+    368.8,
+    214.3,
+    531.2,
+    426.5
+   ],
+   "zoom": 5
+  }
+ }
+}

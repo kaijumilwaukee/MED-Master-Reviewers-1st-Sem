@@ -1,0 +1,28 @@
+{
+ "source_pdf": "[6] PPR21 - On Death and Dying.pdf",
+ "slots": {
+  "m6-f2": {
+   "mode": "embedded",
+   "xref": 31,
+   "page": 8,
+   "rect": [
+    325.5,
+    55.5,
+    577.5,
+    248.2
+   ]
+  },
+  "m6-f3": {
+   "mode": "render",
+   "xref": 36,
+   "page": 10,
+   "rect": [
+    37.5,
+    334.9,
+    283.5,
+    470.7
+   ],
+   "zoom": 5
+  }
+ }
+}
