@@ -1,0 +1,51 @@
+{
+ "source_pdf": "[2] MED20 - General Survey and Vital Signs.docx.pdf",
+ "slots": {
+  "m2-f2": {
+   "mode": "embedded",
+   "xref": 17,
+   "page": 2,
+   "rect": [
+    325.5,
+    599.7,
+    574.5,
+    734.7
+   ]
+  },
+  "m2-f3": {
+   "mode": "render",
+   "xref": 24,
+   "page": 4,
+   "rect": [
+    324.0,
+    120.5,
+    576.0,
+    343.2
+   ],
+   "zoom": 5
+  },
+  "m2-f4": {
+   "mode": "render",
+   "xref": 28,
+   "page": 5,
+   "rect": [
+    36.0,
+    280.3,
+    278.2,
+    443.1
+   ],
+   "zoom": 5
+  },
+  "m2-f5": {
+   "mode": "embedded",
+   "xref": 31,
+   "page": 6,
+   "rect": [
+    373.1,
+    117.6,
+    526.9,
+    294.6
+   ]
+  }
+ }
+}

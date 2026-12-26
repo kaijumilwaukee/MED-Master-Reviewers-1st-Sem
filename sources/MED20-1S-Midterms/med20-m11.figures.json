@@ -1,0 +1,16 @@
+{
+ "source_pdf": "[11] MED20 - Nausea, Vomiting and Indigestion.docx.pdf",
+ "slots": {
+  "m11-f14": {
+   "mode": "embedded",
+   "xref": 46,
+   "page": 8,
+   "rect": [
+    325.5,
+    27.0,
+    577.5,
+    203.2
+   ]
+  }
+ }
+}
