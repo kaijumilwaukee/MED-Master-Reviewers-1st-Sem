@@ -100,7 +100,7 @@
   ]},
   { id:"m8-s9", title:"IX. Competence and Compassion", blocks:[
     {t:"prose", text:"Two things go to the making of a doctor, said **Paul Tournier, MD**: great **scientific competence** and a great **heart**. The lecturer added that it should not be all intelligence, for we should also have a heart. {MK}"},
-    {t:"table", title:"Competence and compassion", head:["Without it", "What happens"], rows:[["**Competence**", "A kind doctor may still harm the patient by a wrong decision"], ["**Compassion**", "A skilled doctor may treat the disease and forget the person"]], widths:[28, 72], pad:"snug"},
+    {t:"list", items:["Without **competence**, a kind doctor may still harm the patient by a wrong decision.", "Without **compassion**, a skilled doctor may treat the disease and forget the person."]},
     {t:"case", label:"Why?", prompt:"Why are both competence and heart needed?", answer:"Competence finds the right treatment. Compassion helps the patient trust it, follow it and feel respected."}
   ]},
   { id:"m8-s10", title:"X. Final Review", blocks:[
