@@ -82,7 +82,7 @@
     {t:"case", label:"Why?", prompt:"1. Why does TCBS turn yellow? 2. Why does the ear become infected?", answer:"1. Sucrose fermentation makes acid, which changes the dye. 2. Seawater stays in the canal and softens the skin."}
   ]},
   { id:"mB16-s9", title:"IX. Final Review", blocks:[
-    {t:"key", label:"Must remember", items:["***Vibrio***: curved Gram-negative rod, **oxidase positive**, single polar flagellum.", "*V. cholerae*: O1 and O139. **El Tor** caused the 7th pandemic. **Yellow** on TCBS.", "**Cholera toxin**: B binds **GM1**, A keeps **Gs** on, **cAMP** rises. Rice-water stool.", "**Fluids first**. Antibiotics are an adjunct.", "***V. parahaemolyticus***: **green**, salt-loving, **Kanagawa** test, seafood.", "***V. vulnificus***: **liver disease and iron**, **hemorrhagic bullae**, doxycycline + ceftazidime.", "***V. alginolyticus***: **ear and wound** after seawater."]}
+    {t:"key", label:"Must remember", items:["***Vibrio***: curved Gram-negative rod, **oxidase positive**, single polar flagellum.", "V. cholerae: O1 and O139. **El Tor** caused the 7th pandemic. **Yellow** on TCBS.", "**Cholera toxin**: B binds **GM1**, A keeps **Gs** on, **cAMP** rises. Rice-water stool.", "**Fluids first**. Antibiotics are an adjunct.", "***V. parahaemolyticus***: **green**, salt-loving, **Kanagawa** test, seafood.", "***V. vulnificus***: **liver disease and iron**, **hemorrhagic bullae**, doxycycline + ceftazidime.", "***V. alginolyticus***: **ear and wound** after seawater."]}
   ]}
   ],
   summary: [
