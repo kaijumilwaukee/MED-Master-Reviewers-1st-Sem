@@ -6,10 +6,10 @@
   sections: [
   { id:"mB2-s1", title:"I. The Genus Staphylococcus", blocks:[
     {t:"note", label:"Source note", text:"Built from Module B2 of the trans, based on the discussion of Dr. Valentin (July 17, 2026). Figure No. 8 has four pictures, shown here in the Picture Review. The two printed summary tables were merged into the sections."},
-    {t:"prose", text:"**Staphylococcus** comes from the Greek ***staphyle***, bunch of grapes, and ***kokkos***, berry. **Sir Alexander Ogston** first described it in 1880 from the pus of a surgical abscess."},
+    {t:"prose", text:"**Staphylococcus** comes from the Greek ***staphyle**, bunch of grapes, and **kokkos***, berry. **Sir Alexander Ogston** first described it in 1880 from the pus of a surgical abscess."},
     {t:"entity", kind:"Agent", name:"Staphylococcus", subtitle:"Gram-positive cocci in clusters", rows:[["Gram stain", "**Gram-positive cocci in grape-like clusters**"], ["Structure", "**Nonmotile, non-spore-forming**"], ["Oxygen", "**Facultative anaerobe**"], ["Key enzyme", "**Catalase positive**"], ["Colonies", "Round, convex, white to **golden-yellow**. Golden suggests ***S. aureus***"], ["Role", "**Normal flora** and **opportunistic** pathogen"]]},
     {t:"prose", text:"They grow well on nutrient agar, blood agar and **mannitol salt agar**."},
-    {t:"table", title:"Medically important species", head:["Species", "Point"], rows:[["***S. aureus***", "The **most important** pathogen"], ["***S. epidermidis***", "**Nosocomial** infection, **biofilm**"], ["***S. saprophyticus***", "**Urinary tract infection** in young women"], ["***S. lugdunensis, S. haemolyticus***", "Less common"]], noFolders:true, widths:[42, 58], pad:"snug"},
+    {t:"table", title:"Medically important species", head:["Species", "Point"], rows:[["***S. aureus***", "The **most important** pathogen"], ["***S. epidermidis***", "**Nosocomial** infection, **biofilm**"], ["***S. saprophyticus***", "**Urinary tract infection** in young women"], ["**S. lugdunensis, S. haemolyticus**", "Less common"]], noFolders:true, widths:[42, 58], pad:"snug"},
     {t:"case", label:"Question", prompt:"Gram-positive cocci in clusters bubble in hydrogen peroxide. Which genus?", answer:"Staphylococcus", rationale:"Streptococci are catalase negative."},
     {t:"case", label:"Why?", prompt:"1. Why do staphylococci form clusters? 2. Why can normal flora cause disease?", answer:"1. They divide in several planes, and the daughter cells stay together. 2. A break in the skin or a device takes it to a sterile site."}
   ]},

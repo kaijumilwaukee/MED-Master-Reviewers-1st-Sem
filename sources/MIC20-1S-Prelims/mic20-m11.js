@@ -91,7 +91,7 @@
   ]},
   { id:"m11-s10", title:"X. Disorders of the Complement System", blocks:[
     {t:"table", title:"Deficiencies", head:["Component", "Result"], rows:[["**C3**", "**Severe recurrent bacterial infection**, mostly **encapsulated** bacteria. No classical or alternative pathway"], ["**C2** and early components (**C1q, C1r, C1s, C4**)", "**Immune complex disorders**, not infection. Often in **systemic lupus erythematosus (SLE)**"], ["**C9**", "**No more infections** than others. C5b678 alone can lyse, but less well"], ["**C1INH**", "**Hereditary angioneurotic edema (HANE)**"]], noFolders:true, widths:[34, 66], pad:"snug"},
-    {t:"prose", text:"In **C3 deficiency**, the bacteria are usually gram-negative: ***Klebsiella***, ***Haemophilus***, ***Neisseria*** and ***Escherichia***. Gram-positives are ***Streptococcus pneumoniae*** and ***Staphylococcus aureus***. Respiratory infections such as pneumonia recur."},
+    {t:"prose", text:"In **C3 deficiency**, the bacteria are usually gram-negative: ***Klebsiella**, **Haemophilus**, **Neisseria*** and ***Escherichia***. Gram-positives are ***Streptococcus pneumoniae*** and ***Staphylococcus aureus***. Respiratory infections such as pneumonia recur."},
     {t:"prose", text:"A **low C3** can point to **SLE** and **membranoproliferative glomerulonephritis**. SLE may show both C3 and C2 deficiency."},
     {t:"head", text:"Hereditary angioneurotic edema", lvl:1},
     {t:"causefx", title:"Why C1INH deficiency swells", rows:[{a:"C1INH is missing", b:"C1 is not switched off"}, {a:"Complement fires explosively", b:"C3a and C5a are released in large amounts"}, {a:"Vessels leak", b:"Edema of the airway, skin and intestine"}]},
