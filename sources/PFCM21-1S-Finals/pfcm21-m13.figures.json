@@ -1,0 +1,41 @@
+{
+ "source_pdf": "[13] PFCM21 - Investigation of an Outbreak.pdf",
+ "slots": {
+  "m13-f1": {
+   "mode": "render",
+   "xref": 37,
+   "page": 3,
+   "rect": [
+    334.4,
+    64.4,
+    565.6,
+    179.8
+   ],
+   "zoom": 5
+  },
+  "m13-f2": {
+   "mode": "render",
+   "xref": 38,
+   "page": 3,
+   "rect": [
+    367.2,
+    221.2,
+    532.8,
+    385.1
+   ],
+   "zoom": 5
+  },
+  "m13-f3": {
+   "mode": "render",
+   "xref": 41,
+   "page": 4,
+   "rect": [
+    324.0,
+    265.2,
+    576.0,
+    412.2
+   ],
+   "zoom": 5
+  }
+ }
+}
