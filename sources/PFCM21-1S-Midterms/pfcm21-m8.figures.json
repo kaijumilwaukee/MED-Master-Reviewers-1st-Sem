@@ -1,0 +1,164 @@
+{
+ "source_pdf": "[8] PFCM21 - Experimental and Interventional Studies (1).pdf",
+ "slots": {
+  "m8-f1": {
+   "mode": "embedded",
+   "xref": 17,
+   "page": 2,
+   "rect": [
+    37.5,
+    428.1,
+    289.5,
+    559.3
+   ]
+  },
+  "m8-f2": {
+   "mode": "embedded",
+   "xref": 18,
+   "page": 2,
+   "rect": [
+    325.5,
+    552.3,
+    577.5,
+    663.3
+   ]
+  },
+  "m8-f3": {
+   "mode": "embedded",
+   "xref": 21,
+   "page": 3,
+   "rect": [
+    370.1,
+    593.7,
+    529.9,
+    724.2
+   ]
+  },
+  "m8-f4": {
+   "mode": "embedded",
+   "xref": 24,
+   "page": 4,
+   "rect": [
+    37.5,
+    107.2,
+    306.8,
+    247.5
+   ]
+  },
+  "m8-f5": {
+   "mode": "embedded",
+   "xref": 25,
+   "page": 4,
+   "rect": [
+    37.5,
+    602.8,
+    289.5,
+    720.5
+   ]
+  },
+  "m8-f6": {
+   "mode": "render",
+   "xref": 26,
+   "page": 4,
+   "rect": [
+    339.8,
+    284.3,
+    560.2,
+    444.1
+   ],
+   "zoom": 5
+  },
+  "m8-f7": {
+   "mode": "render",
+   "xref": 29,
+   "page": 5,
+   "rect": [
+    45.0,
+    98.0,
+    279.0,
+    278.8
+   ],
+   "zoom": 5
+  },
+  "m8-f8": {
+   "mode": "render",
+   "xref": 35,
+   "page": 6,
+   "rect": [
+    37.5,
+    562.6,
+    289.5,
+    736.6
+   ],
+   "zoom": 5
+  },
+  "m8-f10": {
+   "mode": "embedded",
+   "xref": 43,
+   "page": 9,
+   "rect": [
+    57.8,
+    65.8,
+    266.2,
+    226.3
+   ]
+  },
+  "m8-f11": {
+   "mode": "embedded",
+   "xref": 44,
+   "page": 9,
+   "rect": [
+    357.0,
+    386.7,
+    543.0,
+    491.7
+   ]
+  },
+  "m8-f12": {
+   "mode": "render",
+   "xref": 47,
+   "page": 10,
+   "rect": [
+    62.2,
+    159.0,
+    261.8,
+    232.5
+   ],
+   "zoom": 5
+  },
+  "m8-f14": {
+   "mode": "render",
+   "page": 10,
+   "rect": [
+    325.0,
+    588.5,
+    577.0,
+    676.0
+   ],
+   "zoom": 5
+  },
+  "m8-f15": {
+   "mode": "render",
+   "xref": 52,
+   "page": 11,
+   "rect": [
+    340.9,
+    148.6,
+    559.1,
+    250.6
+   ],
+   "zoom": 5
+  },
+  "m8-f16": {
+   "mode": "embedded",
+   "xref": 53,
+   "page": 11,
+   "rect": [
+    325.5,
+    367.9,
+    577.5,
+    490.9
+   ]
+  }
+ }
+}
