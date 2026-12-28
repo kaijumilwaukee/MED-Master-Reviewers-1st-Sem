@@ -1,0 +1,95 @@
+{
+ "source_pdf": "[B15] Enterobacteriaceae (Introduction, E. coli, Salmonella, Shigella).docx.pdf",
+ "slots": {
+  "mB15-f1": {
+   "mode": "render",
+   "page": 2,
+   "rect": [
+    69.0,
+    414.0,
+    254.0,
+    577.0
+   ],
+   "zoom": 5
+  },
+  "mB15-f3": {
+   "mode": "render",
+   "page": 3,
+   "rect": [
+    328.0,
+    416.0,
+    446.0,
+    527.0
+   ],
+   "zoom": 5
+  },
+  "mB15-f3b": {
+   "mode": "render",
+   "page": 3,
+   "rect": [
+    449.0,
+    417.0,
+    571.0,
+    527.0
+   ],
+   "zoom": 5
+  },
+  "mB15-f4": {
+   "mode": "render",
+   "page": 4,
+   "rect": [
+    325.0,
+    416.0,
+    577.0,
+    575.0
+   ],
+   "zoom": 5
+  },
+  "mB15-f5": {
+   "mode": "render",
+   "xref": 30,
+   "page": 5,
+   "rect": [
+    342.4,
+    219.9,
+    463.9,
+    345.9
+   ],
+   "zoom": 5
+  },
+  "mB15-f5b": {
+   "mode": "render",
+   "xref": 31,
+   "page": 5,
+   "rect": [
+    466.9,
+    222.1,
+    557.6,
+    345.9
+   ],
+   "zoom": 5
+  },
+  "mB15-f6": {
+   "mode": "render",
+   "page": 5,
+   "rect": [
+    344.0,
+    514.0,
+    447.0,
+    572.0
+   ],
+   "zoom": 5
+  },
+  "mB15-f6b": {
+   "mode": "render",
+   "page": 5,
+   "rect": [
+    450.0,
+    514.0,
+    555.0,
+    572.0
+   ],
+   "zoom": 5
+  }
+ }
+}

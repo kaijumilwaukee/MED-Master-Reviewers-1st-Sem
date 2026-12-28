@@ -1,0 +1,84 @@
+{
+ "source_pdf": "[B9] MIC20 - Other Anaerobic Gram Positive Bacilli and Cocci.docx.pdf",
+ "slots": {
+  "mB9-f1": {
+   "mode": "render",
+   "page": 2,
+   "rect": [
+    37.0,
+    510.0,
+    289.0,
+    690.0
+   ],
+   "zoom": 5
+  },
+  "mB9-f2": {
+   "mode": "embedded",
+   "xref": 19,
+   "page": 2,
+   "rect": [
+    344.6,
+    231.4,
+    573.4,
+    359.7
+   ]
+  },
+  "mB9-f3": {
+   "mode": "render",
+   "page": 2,
+   "rect": [
+    369.0,
+    570.0,
+    530.0,
+    674.0
+   ],
+   "zoom": 5
+  },
+  "mB9-f4": {
+   "mode": "render",
+   "xref": 23,
+   "page": 3,
+   "rect": [
+    85.9,
+    55.5,
+    238.1,
+    198.8
+   ],
+   "zoom": 5
+  },
+  "mB9-f5": {
+   "mode": "embedded",
+   "xref": 24,
+   "page": 3,
+   "rect": [
+    330.0,
+    358.8,
+    570.0,
+    483.3
+   ]
+  },
+  "mB9-f6": {
+   "mode": "render",
+   "xref": 27,
+   "page": 4,
+   "rect": [
+    74.2,
+    55.5,
+    249.8,
+    225.8
+   ],
+   "zoom": 5
+  },
+  "mB9-f8": {
+   "mode": "render",
+   "page": 4,
+   "rect": [
+    325.0,
+    55.0,
+    577.0,
+    207.0
+   ],
+   "zoom": 5
+  }
+ }
+}

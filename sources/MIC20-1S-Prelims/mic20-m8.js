@@ -1,0 +1,256 @@
+// MIC20 1st Sem M8 Host-Parasite Interaction and Disease Transmission
+(window.MODULE_PATCHES = window.MODULE_PATCHES || []).push({code: "MIC20", module:
+{ id: "m8", short: "M8 · Host-Parasite Interaction and Disease Transmission",
+  meta: "Module 8 · Dr. Kimmy Valentin · July 10, 2026",
+  look: "vivid",
+  sections: [
+  { id:"m8-s1", title:"I. Epidemiologic Triad and Host-Parasite Relationships", blocks:[
+    {t:"note", label:"Source note", text:"Built from Module 8 of the trans, based on the discussion of Dr. Valentin (July 10, 2026). Corrections are checked against Jawetz, Melnick and Adelberg's Medical Microbiology and World Health Organization (WHO) infection control guidance."},
+    {t:"prose", text:"The **epidemiologic triad** has three parts that must meet for disease to occur: **agent, host and environment**."},
+    {t:"figure", slot:"m8-f1", label:"Figure No. 1", caption:"The epidemiologic triad", describes:"Environment, agent and host at the corners of a triangle."},
+    {t:"table", title:"The three corners", head:["Part", "Meaning"], rows:[["**Agent**", "The **microbe** that causes the disease"], ["**Host**", "The **human or animal** that can get the disease"], ["**Environment**", "**Extrinsic factors** that affect the agent or the chance of exposure: climate, biologic factors, vectors, socioeconomic factors and availability of health services"]], noFolders:true, widths:[25, 75], pad:"snug"},
+    {t:"prose", text:"**Symbiosis** is a **close interaction** between **two living organisms**."},
+    {t:"table", title:"Types of symbiosis", head:["Type", "Who benefits", "Example"], rows:[["**Mutualism**", "**Both** benefit", "Gut bacteria that make **vitamin K**"], ["**Commensalism**", "**One** benefits, the other is **not harmed**", "**Normal skin flora**"], ["**Parasitism**", "**One** benefits, the other is **harmed**", "**Tuberculosis**"]], noFolders:true, widths:[25, 40, 35], pad:"snug"},
+    {t:"case", label:"Question", prompt:"Gut bacteria use our food and give us vitamin K. Which relationship is this?", answer:"Mutualism", rationale:"Both sides benefit."},
+    {t:"case", label:"Why?", prompt:"1. Why can a commensal become a pathogen? 2. Why is the environment part of the triad?", answer:"1. The host changes. When skin is broken or immunity falls, normal flora can reach sites where it causes harm. 2. It decides if agent and host meet. Flooding, crowding and vectors all raise exposure."}
+  ]},
+  { id:"m8-s2", title:"II. Attributes of Infectious Agents", blocks:[
+    {t:"table", title:"Attributes", head:["Term", "Meaning"], rows:[["**Infectivity**", "Ability to enter, survive and multiply in the host. High infectivity means **few organisms** are needed. Example: **measles virus**"], ["**Pathogenicity**", "Ability to **cause disease**"], ["**Virulence**", "**Degree** or severity of pathogenicity"], ["**Invasiveness**", "Ability to **spread into tissues**: tissue penetration, intracellular survival, bloodstream invasion"], ["**Toxigenicity**", "Ability to make **toxins**"]], noFolders:true, widths:[25, 75], pad:"snug"},
+    {t:"prose", text:"A **pathogen** is a microorganism capable of causing disease. A **primary** pathogen affects **healthy** people. An **opportunistic** pathogen affects the **immunocompromised**."},
+    {t:"table", title:"Exotoxin vs endotoxin", head:["Feature", "Exotoxin", "Endotoxin"], rows:[["Source in the lecture (key)", "**Gram-positive** bacteria", "**Gram-negative** bacteria"], ["Nature", "Secreted protein", "**Lipopolysaccharide** of the outer membrane"]], of:"Agent"},
+    {t:"note", label:"AI explains", text:"Some gram-negatives also make exotoxins, such as cholera toxin from Vibrio cholerae. Endotoxin comes only from gram-negatives, since only they have lipopolysaccharide."},
+    {t:"case", label:"Question", prompt:"Virus A infects 9 of 10 people exposed but few are very ill. Is its infectivity or its virulence high?", answer:"Infectivity", rationale:"Virulence is about how severe the disease is."},
+    {t:"case", label:"Why?", prompt:"1. Why is a low infective dose dangerous in a school? 2. Why can virulence be high when infectivity is low?", answer:"1. Only a few organisms are enough, so brief contact can start an infection. 2. They measure different things. One is about getting in, the other is about severity after disease starts."}
+  ]},
+  { id:"m8-s3", title:"III. Virulence Factors", blocks:[
+    {t:"prose", text:"**Virulence factors** increase the ability of microorganisms to **survive** and damage host tissue."},
+    {t:"table", title:"Structures and toxins", head:["Factor", "Role", "Example"], rows:[["**Pili and fimbriae**", "**Attachment**, colonization, biofilm formation", ""], ["**Flagella**", "**Motility**, tissue invasion, colonization", "***Helicobacter pylori***"], ["**Capsule**", "**Prevents phagocytosis**, so survival rises", "***Klebsiella**, **Streptococcus pneumoniae***"], ["**Biofilm**", "Protects bacteria and raises **antibiotic resistance**", "**Staphylococcus epidermidis, Pseudomonas aeruginosa**"], ["**Toxins**", "Exotoxins and endotoxins", ""]], noFolders:true, widths:[24, 42, 34], pad:"snug"},
+    {t:"note", label:"Corrected · Jawetz", text:"The trans prints \"more virulent than encapsulated\" under the capsule. It should read more virulent than **nonencapsulated** bacteria."},
+    {t:"head", text:"Enzymes", lvl:1},
+    {t:"table", title:"Virulence enzymes", head:["Enzyme", "Action", "Example"], rows:[["**Hyaluronidase**", "**Spreading factor**. Breaks connective tissue", ""], ["**Coagulase**", "**Makes a fibrin clot**", "***Staphylococcus aureus***"], ["**Streptokinase**", "**Dissolves** the fibrin clot, so bacteria spread deeper", "***Streptococcus pyogenes***"], ["**Collagenase**", "Destroys **collagen**", "***Clostridium perfringens***"], ["**DNase**", "**Liquefies pus**", ""], ["**IgA protease**", "Destroys **secretory IgA**", "***Neisseria**, **Haemophilus influenzae***"]], noFolders:true, widths:[25, 40, 35], pad:"snug"},
+    {t:"prose", text:"Nonencapsulated strains are easily eaten by phagocytes, so they are less virulent."},
+    {t:"case", label:"Question", prompt:"One bacterium builds a clot around itself. Another dissolves clots to spread. Name the two enzymes.", answer:"Coagulase and streptokinase", rationale:"Staphylococcus aureus makes the first and Streptococcus pyogenes the second."},
+    {t:"case", label:"Why?", prompt:"1. Why does S. aureus stay in an abscess while S. pyogenes spreads as cellulitis? 2. Why does IgA protease help Neisseria?", answer:"1. Coagulase walls off the area with fibrin. Streptokinase, hyaluronidase and DNase open the tissue. 2. Secretory IgA guards the mucosa. Without it, the bacteria can attach."}
+  ]},
+  { id:"m8-s4", title:"IV. Types of Hosts and Vectors", blocks:[
+    {t:"table", title:"Hosts", head:["Type", "Meaning"], rows:[["**Natural host**", "**Normal habitat** of the organism. Example: humans for the **measles virus**"], ["**Reservoir host**", "**Long-term host** that maintains the organism in nature: human, animal or environmental"], ["**Carrier**", "Infected person **without symptoms** who can transmit disease"]], noFolders:true, widths:[27, 73], pad:"snug"},
+    {t:"table", title:"Types of carriers", head:["Carrier", "When they transmit"], rows:[["**Healthy**", "**Never** had symptoms"], ["**Incubatory**", "During the **incubation period**"], ["**Convalescent**", "During **recovery**"], ["**Chronic**", "For **months to years**. Example: **Typhoid Mary** (Mary Mallon), first identified asymptomatic carrier of typhoid fever in the US in the 1900s"]], noFolders:true, widths:[27, 73], pad:"snug"},
+    {t:"figure", slot:"m8-f2", label:"Figure No. 2", caption:"Typhoid Mary", describes:"Newspaper article on Mary Mallon."},
+    {t:"prose", text:"A **vector** is a **living organism** that transmits pathogens."},
+    {t:"table", title:"Mechanical vs biologic vector", head:["Feature", "Mechanical", "Biologic"], rows:[["Pathogen in the vector (key)", "**No multiplication**", "**Develops** in the vector"], ["Example", "**Housefly** (***Musca domestica***)", "**Mosquito**: dengue, malaria"]], of:"Agent"},
+    {t:"case", label:"Question", prompt:"A cook feels well but spreads typhoid for years. What type of carrier is this?", answer:"Chronic carrier", rationale:"Typhoid Mary is the example."},
+    {t:"case", label:"Why?", prompt:"1. Why are carriers hard to control? 2. Why does a biologic vector need time before it can infect?", answer:"1. They have no symptoms, so they are not isolated or treated. 2. The pathogen must first develop or multiply inside it."}
+  ]},
+  { id:"m8-s5", title:"V. Innate Immunity", blocks:[
+    {t:"prose", text:"Innate immunity is present at birth, **immediate** and **nonspecific**. It has **no memory**."},
+    {t:"table", title:"Defenses of innate immunity", head:["Group", "Examples"], rows:[["**Anatomical**", "**Skin** (physical barrier), **mucous membrane** (traps organisms), **cilia** (sweep them out), **tears** (wash away), **urine flow** (flushes)"], ["**Physiologic**", "**Fever** (inhibits growth), **inflammation** (localizes infection), **normal body temperature** (not all microbes survive it)"], ["**Chemical**", "**Lysozyme** from tears and saliva, **gastric acid**, **sebum**, **defensins**"], ["**Cellular**", "**Macrophages**, **neutrophils** (first line of response), **natural killer (NK) cells**. They destroy bacteria or viruses"], ["**Complement** (alternative pathway)", "**Opsonization, cell lysis, chemotaxis, inflammation**"], ["**Interferon**", "Made in **viral infection**. Prevents viral replication, activates NK cells, enhances macrophages"], ["**Psychological**", "**Stress** raises **cortisol**, suppresses immunity, delays wound healing and leads to recurrent infection"]], noFolders:true, widths:[27, 73], pad:"snug"},
+    {t:"note", label:"Corrected · Jawetz", text:"The trans lists gastric acid as high pH. Stomach acid kills microbes because its pH is **low**."},
+    {t:"prose", text:"Gastric acid has a **low** pH, about 1 to 3, which most microbes cannot survive."},
+    {t:"case", label:"Question", prompt:"A smoker loses ciliary function. Which defense is lost, and what infection follows?", answer:"An anatomical defense, and respiratory infection", rationale:"Microbes trapped in mucus are no longer swept out."},
+    {t:"case", label:"Why?", prompt:"1. Why do people on acid-suppressing drugs have more gut infections? 2. Why is interferon useful against viruses?", answer:"1. Less acid means more swallowed microbes survive. 2. It warns nearby cells, which then block viral replication."}
+  ]},
+  { id:"m8-s6", title:"VI. Adaptive Immunity", blocks:[
+    {t:"prose", text:"**Adaptive immunity** is **specific**, has **memory** and is stronger with repeated exposure. It has two major types."},
+    {t:"table", title:"Cell-mediated vs humoral immunity", head:["Feature", "Cell-mediated", "Humoral"], rows:[["Main cell (key)", "**T lymphocytes**", "**B lymphocytes**"], ["Best against", "**Viruses, tuberculosis, fungi, intracellular bacteria**", "**Extracellular bacteria**"], ["Tools", "**CD4** helper cells coordinate. **CD8** cytotoxic cells destroy infected cells", "**Antibodies**: IgG, IgM, IgA, IgE, IgD"], ["Actions", "Kill infected cells", "**Neutralization, opsonization, complement activation**"]], of:"Agent"},
+    {t:"head", text:"How immunity is acquired", lvl:1},
+    {t:"table", title:"Types of adaptive immunity", head:["Type", "Source of antibodies", "Example"], rows:[["**Natural active**", "Made after **natural infection**. **Long-lasting memory**", "Chickenpox infection"], ["**Artificial active**", "Made after **vaccination**. Produces memory cells", "Hepatitis B vaccine"], ["**Natural passive**", "**Maternal** antibodies, temporary", "**IgG** through the placenta, **IgA** in breast milk"], ["**Artificial passive**", "**Preformed** antibodies given medically. **Immediate but temporary**", "**Rabies** and **tetanus immune globulin**"]], noFolders:true, widths:[25, 45, 30], pad:"snug"},
+    {t:"case", label:"Question", prompt:"A patient with a deep dog bite gets both rabies vaccine and rabies immune globulin. What does each give?", answer:"The vaccine gives active immunity, the globulin gives passive immunity", rationale:"The globulin protects at once while the vaccine builds memory."},
+    {t:"case", label:"Why?", prompt:"1. Why does passive immunity fade? 2. Why does advanced HIV lead to tuberculosis and fungal infection?", answer:"1. The body did not make memory cells. The given antibodies are broken down within weeks to months. 2. HIV destroys CD4 T cells, which direct cell-mediated immunity."}
+  ]},
+  { id:"m8-s7", title:"VII. Chain of Infection", blocks:[
+    {t:"prose", text:"Knowing how disease spreads helps to prevent outbreaks, protect vulnerable patients, practice proper infection control, reduce healthcare-associated infections and **improve public health**. Infectious diseases remain among the leading causes of illness worldwide."},
+    {t:"prose", text:"Disease develops through the **chain of infection**. If any one link is broken, transmission stops."},
+    {t:"figure", slot:"m8-f3", label:"Figure No. 3", caption:"Chain of infection", describes:"Agent, reservoir, portal of exit, mode of transmission, portal of entry and susceptible host."},
+    {t:"table", title:"The six links", head:["Link", "What it means"], rows:[["**Infectious agent**", "Organism that can cause disease"], ["**Reservoir**", "Human, animal, environment, hospital equipment"], ["**Portal of exit**", "**Influenza** by the respiratory tract, ***Vibrio** by the GI tract, **E. coli*** by the urinary tract, **HIV** by blood"], ["**Mode of transmission**", "How it reaches another host"], ["**Portal of entry**", "Often similar to the portal of exit: respiratory, GI or urinary tract, broken skin"], ["**Susceptible host**", "**Extremes of age**, **immunocompromised** (diabetes, HIV), pregnant women"]], noFolders:true, widths:[28, 72], pad:"snug"},
+    {t:"case", label:"Question", prompt:"You wash your hands between patients. Which link do you break?", answer:"Mode of transmission", rationale:"The organism cannot reach the next host."},
+    {t:"case", label:"Why?", prompt:"1. Why is hand hygiene the most useful single step? 2. Why does vaccination break the chain?", answer:"1. Hands carry microbes between many patients, so cleaning them stops many chains at once. 2. It removes the last link, the susceptible host."}
+  ]},
+  { id:"m8-s8", title:"VIII. Stages of Infection", blocks:[
+    {t:"figure", slot:"m8-f4", label:"Figure No. 4", caption:"Stages of infection", describes:"Two curves over time: pathogen load and severity of symptoms. The text gives blue for severity and red for pathogen load."},
+    {t:"table", title:"Five periods", head:["Period", "Length", "What happens"], rows:[["**Incubation**", "Days to weeks", "From infection to **first symptoms**. **COVID-19** 2 to 14 days, **hepatitis B** weeks to months"], ["**Prodromal**", "Hours to days", "**Early nonspecific** symptoms such as malaise"], ["**Illness** (acute phase)", "", "**Specific** symptoms"], ["**Decline**", "Days", "The immune system begins to **control** the infection"], ["**Convalescence**", "Days to months", "**Recovery**. Patients can **still shed** organisms and infect others"]], noFolders:true, widths:[24, 20, 56], pad:"snug"},
+    {t:"case", label:"Question", prompt:"A child has mild fever and body malaise one day before a typical rash appears. Which period is this?", answer:"Prodromal period", rationale:"The symptoms are not yet specific."},
+    {t:"case", label:"Why?", prompt:"1. Why do some diseases spread before anyone is isolated? 2. Why should a recovering patient still be careful?", answer:"1. The pathogen load can be high in the incubation or prodromal period, before specific signs appear. 2. Convalescent patients may still shed organisms."}
+  ]},
+  { id:"m8-s9", title:"IX. Modes of Transmission", blocks:[
+    {t:"table", title:"Direct transmission", head:["Mode", "Key facts"], rows:[["**Person-to-person contact**", "Handshake, kissing, sexual intercourse"], ["**Droplet**", "Large droplets over 5 µm. Coughing, sneezing, talking. Usually travel **less than 1 meter**. **Influenza, pertussis**"], ["**Vertical**", "**Mother to child**: through the placenta, during delivery, by breastfeeding"]], noFolders:true, widths:[30, 70], pad:"snug"},
+    {t:"note", label:"Corrected · Jawetz", text:"The trans says direct transmission needs an intermediary. It is **indirect** transmission that uses one, such as air, food, water, an object or a vector."},
+    {t:"table", title:"Indirect transmission", head:["Mode", "Key facts"], rows:[["**Airborne**", "Small particles under 5 µm (**droplet nuclei**). Suspended for **hours**. Tuberculosis, measles, varicella. Needs a **negative pressure room** and **N95**"], ["**Foodborne**", "Contaminated food"], ["**Waterborne**", "Contaminated water"], ["**Fomite**", "Contaminated **inanimate object**"], ["**Vector-borne**", "Mechanical: housefly. Biologic: malaria, dengue"]], noFolders:true, widths:[30, 70], pad:"snug"},
+    {t:"table", title:"Droplet vs airborne transmission", head:["Feature", "Droplet", "Airborne"], rows:[["Particle size (key)", "**Over 5 µm**", "**Under 5 µm**"], ["Travel", "**Less than 1 meter**", "Suspended for **hours**"], ["Diseases", "**Influenza, pertussis**, meningococcal disease", "**Tuberculosis, measles, varicella**"], ["Protection", "**Surgical mask**", "**N95** and negative pressure room"]], of:"Agent"},
+    {t:"case", label:"Question", prompt:"Ten people catch measles from a patient who left the clinic an hour earlier. How did it spread?", answer:"Airborne", rationale:"Droplet nuclei stay in the air for hours."},
+    {t:"case", label:"Why?", prompt:"1. Why does a surgical mask not protect you from tuberculosis? 2. Why does standing 1 meter away help against influenza?", answer:"1. Particles under 5 µm pass around and through it. An N95 filters them. 2. Large droplets fall quickly and rarely travel farther."}
+  ]},
+  { id:"m8-s10", title:"X. Important Terms", blocks:[
+    {t:"table", title:"Terms", head:["Term", "Definition"], rows:[["**Epidemiology**", "Study of the **distribution and determinants** of disease in populations, and its use in prevention"], ["**Communicable disease**", "Infectious disease that passes from one person to another, directly or indirectly"], ["**Endemic**", "**Constant presence** in an area. Example: **malaria in Palawan**"], ["**Epidemic**", "**Sudden increase** above expected levels. Example: **measles outbreak**"], ["**Symptomatic carrier**", "Has symptoms and can transmit"], ["**Asymptomatic carrier**", "Has no symptoms but can still spread disease"], ["**Fomite**", "Inanimate object that can transmit microbes"], ["**Droplet nuclei**", "Particles under 5 µm that stay in the air"]], noFolders:true, widths:[30, 70], pad:"snug"},
+    {t:"case", label:"Question", prompt:"A province always reports about the same number of malaria cases each year. What is the term?", answer:"Endemic", rationale:"The disease is constantly present."},
+    {t:"case", label:"Why?", prompt:"1. Why is one case of a rare disease sometimes called an outbreak? 2. Why separate endemic from epidemic?", answer:"1. An epidemic is defined by going above the expected level. If none is expected, one case can matter. 2. An endemic disease needs long-term control. An epidemic needs a fast response."}
+  ]},
+  { id:"m8-s11", title:"XI. Nosocomial Infections", blocks:[
+    {t:"prose", text:"A **nosocomial** or **healthcare-associated infection (HAI)** is acquired during hospital stay and was not present or incubating at admission."},
+    {t:"checks", label:"Diagram 1", title:"When is it an HAI?", items:[{t:"**48 hours or more** after admission"}, {t:"**Within 3 days** after discharge"}, {t:"**Within 30 days** after an operation"}]},
+    {t:"prose", text:"Effects: **higher mortality**, **higher cost**, **longer stay** and antibiotic resistance, which the lecturer calls the worst effect."},
+    {t:"table", title:"Common pathogens", head:["Group", "Organisms"], rows:[["**Gram-positive**", "***Staphylococcus aureus*** including **MRSA** (methicillin-resistant), ***Enterococcus*** including **VRE** (vancomycin-resistant)"], ["**Gram-negative**", "***Escherichia coli**, **Klebsiella pneumoniae**, **Pseudomonas aeruginosa**, **Acinetobacter baumannii***"], ["**Fungi**", "***Candida*** species"]], noFolders:true, widths:[25, 75], pad:"snug"},
+    {t:"table", title:"Risk factors", head:["Patient", "Hospital"], rows:[["Elderly, neonates", "Poor hand hygiene"], ["Diabetes, cancer, HIV", "Crowding, prolonged hospitalization"], ["Malnutrition", "Inadequate sterilization, poor cleaning"], ["Burns", "**Invasive devices**"], ["Immunosuppression", "**Broad-spectrum antibiotics**"]], noFolders:true, widths:[45, 55], pad:"snug"},
+    {t:"table", title:"Common types", head:["Infection", "What to know"], rows:[["**CAUTI**, catheter-associated urinary tract infection", "**Most common** hospital-acquired infection"], ["**CLABSI**, central line-associated bloodstream infection", "***S. aureus***, **coagulase-negative staphylococci**, ***Candida albicans***"], ["**VAP**, ventilator-associated pneumonia", "***Pseudomonas**, **Acinetobacter***, MRSA"], ["**Surgical site infection (SSI)**", "Risks: diabetes, poor aseptic technique, long operation"], ["**CDI**, ***Clostridioides difficile*** infection", "**Prolonged antibiotic use**. Watery diarrhea, **pseudomembranous colitis**"]], noFolders:true, widths:[42, 58], pad:"snug"},
+    {t:"case", label:"Question", prompt:"A patient admitted for a fracture has fever and a new pneumonia on day 5 while on a ventilator. Is this an HAI?", answer:"Yes, ventilator-associated pneumonia", rationale:"It began after 48 hours and was not present at admission."},
+    {t:"case", label:"Why?", prompt:"1. Why do antibiotics cause C. difficile infection? 2. Why remove a urinary catheter early?", answer:"1. They kill the normal gut flora that keeps C. difficile in check. 2. It gives microbes a surface for biofilm and a path into the bladder."}
+  ]},
+  { id:"m8-s12", title:"XII. Precautions and Hand Hygiene", blocks:[
+    {t:"prose", text:"The goal of infection control is to **break the chain of infection**."},
+    {t:"checks", label:"Diagram 1", title:"Standard precautions, for every patient", items:[{t:"**Hand hygiene**"}, {t:"**Personal protective equipment (PPE)**"}, {t:"**Safe injection practices**"}, {t:"**Respiratory hygiene and cough etiquette**", sub:"Proper use of facemasks"}, {t:"**Proper sharps disposal**"}, {t:"**Environmental cleaning**"}, {t:"**Safe handling of linen and waste**"}]},
+    {t:"figure", slot:"m8-f5", label:"Figure No. 5", caption:"WHO Five Moments for Hand Hygiene", describes:"Poster of the five moments."},
+    {t:"list", ord:true, items:["**Before** touching the patient", "**Before** an aseptic procedure", "**After** body fluid exposure risk", "**After** touching the patient", "**After** touching the patient's **surroundings**"]},
+    {t:"prose", text:"Use soap and water or alcohol at each moment."},
+    {t:"table", title:"Transmission-based precautions", head:["Type", "Diseases", "Measures"], rows:[["**Contact**", "**MRSA, VRE, C. difficile**", "Gloves, gown, **dedicated equipment**"], ["**Droplet**", "**Influenza, meningococcal disease, pertussis**", "**Surgical mask**, patient placement, respiratory etiquette"], ["**Airborne**", "**Tuberculosis, measles, varicella**", "**N95**, **negative pressure room**, limit patient transport"]], noFolders:true, widths:[20, 40, 40], pad:"snug", caption:"Isolation depends on the route of transmission."},
+    {t:"note", label:"AI explains", text:"Alcohol does not kill the spores of C. difficile. Wash with **soap and water** after caring for these patients."},
+    {t:"case", label:"Question", prompt:"A patient with suspected pulmonary tuberculosis arrives in the emergency room. What do you arrange?", answer:"Airborne precautions: negative pressure room and N95 for staff", rationale:"Limit moving the patient."},
+    {t:"case", label:"Why?", prompt:"1. Why are standard precautions used for every patient? 2. Why is equipment dedicated for an MRSA patient?", answer:"1. You cannot tell who is a carrier. 2. A shared stethoscope or cuff can act as a fomite."}
+  ]},
+  { id:"m8-s13", title:"XIII. Sterilization, Stewardship and the Control Team", blocks:[
+    {t:"table", title:"Sterilization vs disinfection", head:["Feature", "Sterilization", "Disinfection"], rows:[["Result (key)", "**Destroys all** microorganisms", "**Reduces** them. **May not destroy spores**"], ["Methods", "Steam autoclave, ethylene oxide gas, hydrogen peroxide plasma", "High, intermediate and low levels"]], of:"Test"},
+    {t:"table", title:"Levels of disinfection", head:["Level", "Use"], rows:[["**High**", "**Endoscopes** and delicate equipment that touch **mucous membranes** but do not enter sterile sites"], ["**Intermediate**", "Visible **blood** or spilled body fluids"], ["**Low**", "Everyday cleaning: work area, **stethoscope**, table"]], noFolders:true, widths:[28, 72], pad:"snug"},
+    {t:"prose", text:"**Environmental cleaning** means regular disinfection of bedrails, monitors and equipment."},
+    {t:"head", text:"Antimicrobial stewardship", lvl:1},
+    {t:"prose", text:"**Antimicrobial stewardship** is a systematic effort to measure and optimize how antimicrobials are **prescribed and used**."},
+    {t:"checks", label:"Diagram 1", title:"What to do", items:[{t:"Avoid **unnecessary** antibiotics"}, {t:"Get **cultures before** antibiotics when feasible"}, {t:"Use the **narrowest effective spectrum**"}, {t:"Optimize **dose and duration**"}, {t:"**Review** therapy with the microbiology results"}], caption:"Benefits: less resistance, fewer C. difficile infections, better outcomes."},
+    {t:"head", text:"Occupational health", lvl:1},
+    {t:"list", items:["Get recommended vaccines such as **hepatitis B** and **influenza**.", "**Report** exposures promptly and follow **post-exposure prophylaxis** when indicated.", "Handle sharps safely."]},
+    {t:"head", text:"Infection Control Unit or Committee", lvl:1},
+    {t:"prose", text:"The **Infection Control Unit (ICU)** or Infection Prevention and Control Committee (IPCC) runs the program."},
+    {t:"table", title:"The team", head:["Work", "Members"], rows:[["Surveillance of HAI", "Infectious disease physicians"], ["Outbreak investigation", "Clinical microbiologists, laboratory personnel"], ["Policies, staff education and training", "Infection control nurses"], ["Monitoring of hand hygiene and environment", "Hospital epidemiologists"], ["Antimicrobial stewardship", "Pharmacists"], ["Reports to administration and public health", "Nursing and administrative representatives"]], noFolders:true, widths:[50, 50], pad:"snug", caption:"The two columns are separate lists in the trans."},
+    {t:"case", label:"Question", prompt:"An endoscope will be reused for the next patient. What does it need?", answer:"High-level disinfection", rationale:"It touches mucous membranes but does not enter a sterile site."},
+    {t:"case", label:"Why?", prompt:"1. Why take cultures before giving antibiotics? 2. Why use a narrow spectrum?", answer:"1. The drug can stop growth in the lab, so the organism may be missed. 2. It spares normal flora and slows resistance."}
+  ]},
+  { id:"m8-s14", title:"XIV. Final Review", blocks:[
+    {t:"key", label:"Must remember", items:["**Triad**: agent, host, environment.", "**Infectivity** is entry and multiplication. **Pathogenicity** is causing disease. **Virulence** is severity.", "**Coagulase** makes a clot. **Streptokinase** dissolves it. **Hyaluronidase** is the spreading factor.", "**Vaccine**: artificial active. **Immune globulin**: artificial passive. **Placental IgG**: natural passive.", "**Chain of infection**: break one link and transmission stops.", "**Droplet**: over 5 µm, less than 1 meter, surgical mask. **Airborne**: under 5 µm, N95, negative pressure.", "**Airborne diseases**: tuberculosis, measles, varicella.", "**HAI**: 48 hours after admission, 3 days after discharge, 30 days after an operation.", "**CAUTI** is the most common hospital-acquired infection.", "**Sterilization** kills all, spores included. **Disinfection** may not kill spores."]}
+  ]}
+  ],
+  summary: [
+    "## I. Epidemiologic Triad and Host-Parasite Relationships",
+    "Agent, host, environment",
+    "Mutualism: both benefit",
+    "Commensalism: one benefits, no harm",
+    "Parasitism: one is harmed",
+    "## II. Attributes of Infectious Agents",
+    "Infectivity: enter, survive, multiply",
+    "Pathogenicity: ability to cause disease",
+    "Virulence: severity",
+    "Primary pathogen: healthy people",
+    "Opportunistic: immunocompromised",
+    "## III. Virulence Factors",
+    "Capsule: prevents phagocytosis",
+    "Hyaluronidase: spreading factor",
+    "Coagulase: makes a clot, S. aureus",
+    "Streptokinase: dissolves a clot, S. pyogenes",
+    "IgA protease: Neisseria, H. influenzae",
+    "## IV. Types of Hosts and Vectors",
+    "Carrier: infected without symptoms",
+    "Chronic carrier: Typhoid Mary",
+    "Mechanical vector: housefly",
+    "Biologic vector: mosquito",
+    "## V. Innate Immunity",
+    "Present at birth, immediate, nonspecific, no memory",
+    "Interferon: stops viral replication",
+    "Stress: raises cortisol, lowers immunity",
+    "## VI. Adaptive Immunity",
+    "Specific, memory, stronger on repeat exposure",
+    "T cells: intracellular microbes",
+    "B cells: extracellular bacteria",
+    "Vaccine: active. Immune globulin: passive",
+    "## VII. Chain of Infection",
+    "Agent, reservoir, exit, transmission, entry, host",
+    "Break one link to stop it",
+    "## VIII. Stages of Infection",
+    "Incubation, prodromal, illness, decline, convalescence",
+    "Convalescent patients can still shed organisms",
+    "## IX. Modes of Transmission",
+    "Droplet: over 5 µm, less than 1 meter",
+    "Airborne: under 5 µm, suspended for hours",
+    "Vertical: placenta, delivery, breastfeeding",
+    "## X. Important Terms",
+    "Endemic: constant presence",
+    "Epidemic: sudden increase",
+    "Fomite: inanimate object",
+    "## XI. Nosocomial Infections",
+    "48 hours after admission",
+    "CAUTI: most common",
+    "VAP: Pseudomonas, Acinetobacter, MRSA",
+    "CDI: prolonged antibiotic use",
+    "## XII. Precautions and Hand Hygiene",
+    "Contact: MRSA, VRE, C. difficile",
+    "Droplet: influenza, meningococcal disease, pertussis",
+    "Airborne: tuberculosis, measles, varicella",
+    "## XIII. Sterilization, Stewardship and the Control Team",
+    "High-level disinfection: endoscopes",
+    "Culture before antibiotics",
+    "Narrowest effective spectrum"
+  ],
+  quiz: [
+  {key:"exam", label:"Recall and Understanding", items:[
+    {q:"Which is NOT part of the epidemiologic triad?", lvl:1, opts:["Agent", "Host", "Environment", "Treatment"], a:3, r:"The triad is agent, host and environment. (Sec. I)", w:["It is the microbe", "It is the person or animal", "It covers extrinsic factors", ""]},
+    {q:"In which relationship do both organisms benefit?", lvl:1, opts:["Commensalism", "Parasitism", "Mutualism", "Virulence"], a:2, r:"Vitamin K from gut bacteria is the example. (Sec. I)", w:["Only one benefits", "One is harmed", "", "It is not a relationship"]},
+    {q:"What is virulence?", lvl:1, opts:["Severity of pathogenicity", "Number of people exposed", "Ability to enter a host", "Ability to survive on objects"], a:0, r:"It is the degree of pathogenicity. (Sec. II)", w:["", "This is not a microbe attribute", "This is infectivity", "This is not the definition"]},
+    {q:"What does high infectivity mean?", lvl:2, opts:["All patients die", "Few organisms cause infection", "The microbe makes a toxin", "Only weak hosts are infected"], a:1, r:"Measles virus is the example. (Sec. II)", w:["This is about severity", "", "This is toxigenicity", "This is an opportunist"]},
+    {q:"Which host does an opportunistic pathogen affect?", lvl:1, opts:["Healthy adults only", "The immunocompromised", "Animals only", "Vaccinated people only"], a:1, r:"It needs a weak host. (Sec. II)", w:["This is a primary pathogen", "", "This is not the definition", "This is not the definition"]},
+    {q:"Which enzyme is the spreading factor?", lvl:1, opts:["Hyaluronidase", "Coagulase", "IgA protease", "Collagenase"], a:0, r:"It breaks connective tissue. (Sec. III)", w:["", "It makes a clot", "It destroys IgA", "It destroys collagen, but this name is not used"]},
+    {q:"Which enzyme does Staphylococcus aureus use to make a clot?", lvl:1, opts:["Streptokinase", "DNase", "Coagulase", "Hyaluronidase"], a:2, r:"It produces fibrin. (Sec. III)", w:["It dissolves clots", "It liquefies pus", "", "It breaks connective tissue"]},
+    {q:"How does a capsule raise virulence?", lvl:2, opts:["It makes the cell motile", "It dissolves collagen", "It destroys secretory IgA", "It prevents phagocytosis"], a:3, r:"Klebsiella and S. pneumoniae are examples. (Sec. III)", w:["Flagella do this", "Collagenase does this", "IgA protease does this", ""]},
+    {q:"Who was the chronic carrier of typhoid fever?", lvl:1, opts:["Florence Nightingale", "Marie Curie", "Mary Wortley Montagu", "Mary Mallon"], a:3, r:"She was called Typhoid Mary. (Sec. IV)", w:["She was a nurse who reformed hospital care", "She studied radiation", "She promoted smallpox inoculation", ""]},
+    {q:"What defines a mechanical vector?", lvl:2, opts:["The pathogen develops in the vector", "No multiplication in the vector", "The vector is an object", "The vector has symptoms"], a:1, r:"The housefly is the example. (Sec. IV)", w:["This is a biologic vector", "", "This is a fomite", "This is not the definition"]},
+    {q:"Which is a feature of innate immunity?", lvl:1, opts:["Present at birth", "Memory", "High specificity", "Stronger on repeat exposure"], a:0, r:"It is immediate and nonspecific. (Sec. V)", w:["", "This is adaptive", "This is adaptive", "This is adaptive"]},
+    {q:"Which substance is made during viral infection?", lvl:1, opts:["Lysozyme", "Sebum", "Interferon", "Gastric acid"], a:2, r:"It prevents viral replication. (Sec. V)", w:["It is always in tears and saliva", "It is always on the skin", "", "It is always in the stomach"]},
+    {q:"What does constant stress raise?", lvl:2, opts:["Cortisol", "Interferon", "Lysozyme", "Defensins"], a:0, r:"Cortisol suppresses immunity. (Sec. V)", w:["", "This is not the effect described", "This is not the effect described", "This is not the effect described"]},
+    {q:"Which cells are the main cells of humoral immunity?", lvl:1, opts:["T lymphocytes", "Neutrophils", "Macrophages", "B lymphocytes"], a:3, r:"They produce antibodies. (Sec. VI)", w:["They run cell-mediated immunity", "They are innate", "They are innate", ""]},
+    {q:"What type of immunity does a hepatitis B vaccine give?", lvl:1, opts:["Natural active", "Artificial active", "Natural passive", "Artificial passive"], a:1, r:"The body makes its own memory cells. (Sec. VI)", w:["This follows infection", "", "This is from the mother", "This is from immune globulin"]},
+    {q:"Which immunoglobulin crosses the placenta?", lvl:2, opts:["IgA", "IgM", "IgG", "IgE"], a:2, r:"This is natural passive immunity. (Sec. VI)", w:["It is in breast milk", "It is too large to cross", "", "It binds mast cells"]},
+    {q:"What happens if one link of the chain of infection is broken?", lvl:1, opts:["Transmission stops", "Transmission is faster", "Virulence rises", "The host becomes a carrier"], a:0, r:"This is the goal of infection control. (Sec. VII)", w:["", "It stops", "Virulence does not depend on the chain", "The host is not infected"]},
+    {q:"What is the portal of exit of Vibrio?", lvl:2, opts:["Respiratory tract", "GI tract", "Blood", "Urinary tract"], a:1, r:"It leaves in the stool. (Sec. VII)", w:["This is influenza", "", "This is HIV", "This is E. coli in the lecture"]},
+    {q:"Which period has early nonspecific symptoms?", lvl:1, opts:["Incubation", "Decline", "Prodromal", "Illness"], a:2, r:"Body malaise is an example. (Sec. VIII)", w:["There are no symptoms yet", "The infection is being controlled", "", "Symptoms are specific"]},
+    {q:"What is true of the convalescence period?", lvl:2, opts:["Symptoms are at their worst", "No pathogen is ever present", "It comes before the prodrome", "Patients can still infect others"], a:3, r:"It is the period of recovery. (Sec. VIII)", w:["This is the period of illness", "They may still shed", "It is the last period", ""]},
+    {q:"What is the size of respiratory droplets in droplet transmission?", lvl:1, opts:["Under 5 µm", "Under 0.5 µm", "Exactly 1 µm", "Over 5 µm"], a:3, r:"They travel less than 1 meter. (Sec. IX)", w:["This is airborne", "This is too small", "This would be airborne", ""]},
+    {q:"Which disease is airborne?", lvl:1, opts:["Pertussis", "Varicella", "Influenza", "Meningococcal disease"], a:1, r:"Tuberculosis and measles are the others. (Sec. IX)", w:["It is droplet", "", "It is droplet", "It is droplet"]},
+    {q:"What does endemic mean?", lvl:1, opts:["Suddenly increased", "Spread worldwide", "Constantly present", "Never seen in the area"], a:2, r:"Malaria in Palawan is the example. (Sec. X)", w:["This is epidemic", "This is pandemic", "", "This is the opposite"]},
+    {q:"Which is the most common hospital-acquired infection?", lvl:1, opts:["CAUTI", "VAP", "SSI", "CLABSI"], a:0, r:"It is linked to urinary catheters. (Sec. XI)", w:["", "It is common but not the first in the lecture", "It is common but not the first in the lecture", "It is common but not the first in the lecture"]},
+    {q:"After how many hours of admission is an infection called hospital-acquired?", lvl:2, opts:["6", "48", "12", "24"], a:1, r:"It must not be incubating at admission. (Sec. XI)", w:["This is too early", "", "This is too early", "This is too early"]},
+    {q:"Which disease needs contact precautions?", lvl:1, opts:["Measles", "Pertussis", "MRSA infection", "Tuberculosis"], a:2, r:"VRE and C. difficile also need them. (Sec. XII)", w:["It is airborne", "It is droplet", "", "It is airborne"]},
+    {q:"Which method sterilizes?", lvl:1, opts:["Steam autoclave", "Wiping with a damp cloth", "Low-level disinfection", "Hand washing"], a:0, r:"It destroys all microorganisms. (Sec. XIII)", w:["", "This only cleans", "It may leave spores", "It reduces microbes"]},
+    {q:"Which item needs high-level disinfection?", lvl:2, opts:["Stethoscope", "Work table", "Hospital floor", "Endoscope"], a:3, r:"It touches mucous membranes. (Sec. XIII)", w:["It needs low-level", "It needs low-level", "It needs routine cleaning", ""]}
+  ]},
+  {key:"cases", label:"Application and Analysis", items:[
+    {q:"A leg infection spreads fast along the skin with no abscess. Which enzyme set explains this?", lvl:3, opts:["Streptokinase and hyaluronidase", "Coagulase alone", "Coagulase and IgA protease together", "Lysozyme and defensins"], a:0, r:"S. pyogenes dissolves clots and connective tissue. (Sec. III)", w:["", "It walls off the infection", "Neither one opens tissue", "These are host defenses"]},
+    {q:"A nurse with no hepatitis B vaccine has a needlestick from an infected patient. What gives protection at once?", lvl:4, opts:["Vaccine alone", "Breast milk antibodies", "Broad-spectrum antibiotics", "Immune globulin"], a:3, r:"Passive immunity is immediate but temporary. (Sec. VI)", w:["It takes weeks to work", "They protect infants", "They do not act on viruses", ""]},
+    {q:"A 1-month-old is protected from measles although not vaccinated. Why?", lvl:3, opts:["Memory from vaccination", "Memory from past infection", "Maternal IgG", "Immune globulin injection"], a:2, r:"This is natural passive immunity. (Sec. VI)", w:["The infant had none", "The infant had none", "", "None was given"]},
+    {q:"A patient with a very low CD4 count is at highest risk of which infection?", lvl:4, opts:["Streptococcal sore throat", "Tuberculosis", "Boils from S. aureus", "Simple cystitis"], a:1, r:"Cell-mediated immunity handles intracellular bacteria. (Sec. VI)", w:["Antibodies handle extracellular bacteria", "", "Neutrophils handle these", "It is extracellular"]},
+    {q:"A man has had COVID-19 exposure 3 days ago and feels well. Which period may he be in?", lvl:3, opts:["Incubation", "Decline", "Convalescence", "Illness"], a:0, r:"The incubation is 2 to 14 days. (Sec. VIII)", w:["", "He has had no symptoms yet", "He has not been ill", "He has no symptoms"]},
+    {q:"A newborn has HIV. The mother has HIV as well. Which mode of transmission is this?", lvl:3, opts:["Fomite", "Vector-borne", "Airborne", "Vertical"], a:3, r:"It passes through the placenta, delivery or breast milk. (Sec. IX)", w:["No object is involved", "HIV has no vector", "HIV does not spread by air", ""]},
+    {q:"A patient goes home well and has fever with a wound abscess 20 days after surgery. How is it classified?", lvl:4, opts:["Community infection", "An infection incubating at admission", "Surgical site infection, an HAI", "Normal healing"], a:2, r:"The limit after an operation is 30 days. (Sec. XI)", w:["It is within 30 days of the operation", "There is no sign of this", "", "An abscess is not normal"]},
+    {q:"After 3 weeks of broad-spectrum antibiotics, a patient has watery diarrhea and pseudomembranes. What is the cause?", lvl:3, opts:["Vibrio cholerae", "Clostridioides difficile", "Rotavirus", "Candida albicans"], a:1, r:"Antibiotics remove normal flora. (Sec. XI)", w:["It does not form pseudomembranes", "", "It is seen mostly in children", "It is not the usual cause of this picture"]},
+    {q:"A child with whooping cough is admitted. What should staff wear?", lvl:3, opts:["N95 respirator", "Gown only", "No protection", "Surgical mask"], a:3, r:"Pertussis needs droplet precautions. (Sec. XII)", w:["This is for airborne disease", "This is for contact disease", "Pertussis spreads by droplet", ""]},
+    {q:"You examine a patient, then touch the bedrail before leaving. When must you clean your hands?", lvl:4, opts:["Only before the examination", "Only if gloves were not used", "After both", "Not at all"], a:2, r:"Touching the surroundings is one of the five moments. (Sec. XII)", w:["Contact after also counts", "Gloves do not replace hand hygiene", "", "Surroundings carry microbes"]},
+    {q:"A septic patient has cultures sent and starts a broad-spectrum drug. The report shows a bacterium sensitive to a narrow drug. What next?", lvl:4, opts:["Continue the broad drug for a month", "Change to the narrow drug", "Add a second broad drug", "Ignore the report"], a:1, r:"This is antimicrobial stewardship. (Sec. XIII)", w:["This promotes resistance", "", "This is unnecessary", "Therapy should be reviewed"]}
+  ]},
+  {key:"prof", label:"Professor-style (Unit Test pattern)", items:[
+    {q:"Why is measles virus called highly infective?", lvl:2, opts:["Few virions cause infection", "It kills most patients", "It makes an exotoxin", "It survives only in animals"], a:0, r:"Pattern: why item. Infectivity is about dose. (Sec. II)", w:["", "This would be virulence", "It is a virus", "Humans are the natural host"]},
+    {q:"Why is a carrier dangerous to others?", lvl:2, opts:["The carrier has a higher fever", "There are no symptoms", "The carrier has no pathogen", "The carrier is always isolated"], a:1, r:"Pattern: why item. No one suspects them. (Sec. IV)", w:["There is no illness", "", "The pathogen is present", "Most are not found"]},
+    {q:"All are chemical defenses EXCEPT", lvl:3, opts:["Cilia", "Sebum", "Defensins", "Lysozyme"], a:0, r:"Pattern: negative stem. Cilia are anatomical. (Sec. V)", w:["", "Chemical", "Chemical", "Chemical"]},
+    {q:"Which pair is correct?", lvl:3, opts:["Chickenpox infection, artificial active", "Breast milk IgA, artificial passive", "Rabies immune globulin, artificial passive", "Hepatitis B vaccine, natural active"], a:2, r:"Pattern: series. Know the whole table. (Sec. VI)", w:["It is natural active", "It is natural passive", "", "It is artificial active"]},
+    {q:"Why does a second exposure give a stronger response?", lvl:2, opts:["Innate cells have memory", "The pathogen is weaker", "Maternal antibodies return", "Memory cells are ready"], a:3, r:"Pattern: why item. Memory is a feature of adaptive immunity. (Sec. VI)", w:["They do not", "It may be the same", "They do not", ""]},
+    {q:"Which statement on droplets is false?", lvl:3, opts:["They come from coughing", "They travel under 1 meter", "They stay in air for hours", "They are larger than 5 µm"], a:2, r:"Pattern: negative stem. This describes airborne particles. (Sec. IX)", w:["True", "True", "", "True"]},
+    {q:"A disease needs a negative pressure room. Which one is it?", lvl:3, opts:["Influenza", "VRE infection", "Pertussis", "Measles"], a:3, r:"Pattern: reversed association. Airborne diseases need this room. (Sec. IX)", w:["It is droplet", "It is contact", "It is droplet", ""]},
+    {q:"Which is a HOSPITAL factor for infection?", lvl:3, opts:["Crowding", "Burns", "Malnutrition", "Old age"], a:0, r:"Pattern: classification. Separate the two lists. (Sec. XI)", w:["", "Patient factor", "Patient factor", "Patient factor"]},
+    {q:"Which pair is mismatched?", lvl:3, opts:["MRSA, gloves and gown", "Tuberculosis, surgical mask for staff", "Influenza, surgical mask", "Varicella, N95 respirator"], a:1, r:"Pattern: negative stem. Tuberculosis needs an N95. (Sec. XII)", w:["Correct", "", "Correct", "Correct"]},
+    {q:"Why is disinfection not enough for a surgical blade?", lvl:2, opts:["It makes the blade dull", "Spores may survive", "It adds more bacteria", "It works only on viruses"], a:1, r:"Pattern: why item. The blade enters sterile tissue, so it must be sterilized. (Sec. XIII)", w:["This is not the reason", "", "It reduces them", "It acts on many microbes"]},
+    {q:"Three patients in one ward have the same rare MRSA in a week. Who should lead the investigation?", lvl:4, opts:["Infection control committee", "The billing office", "The patients' relatives", "The hospital pharmacy working alone"], a:0, r:"Pattern: role. Outbreak investigation is a function of the IPCC. (Sec. XIII)", w:["", "It handles payment", "They are not trained for this", "It is one member of the team"]}
+  ]}
+  ],
+  match: [
+    {id:"m8-mt1", title:"Disease to precaution", left:"Disease", right:"Precaution", pairs:[["Tuberculosis", "Airborne", "N95, negative pressure"], ["Pertussis", "Droplet", "Surgical mask"], ["VRE infection", "Contact", "Gloves and gown"]], extra:["Vertical"]},
+    {id:"m8-mt2", title:"Enzyme to action", left:"Enzyme", right:"Action", pairs:[["Hyaluronidase", "Breaks connective tissue", "Spreading factor"], ["Coagulase", "Makes a fibrin clot", "S. aureus"], ["Streptokinase", "Dissolves a fibrin clot", "S. pyogenes"], ["DNase", "Liquefies pus", "Destroys DNA"], ["IgA protease", "Destroys secretory IgA", "Neisseria"]]},
+    {id:"m8-mt3", title:"Term to meaning", left:"Term", right:"Meaning", pairs:[["Endemic", "Constant presence", "Malaria in Palawan"], ["Epidemic", "Sudden increase", "Measles outbreak"], ["Fomite", "Contaminated object", "Inanimate"], ["Reservoir", "Long-term host", "Maintains the organism"], ["Vector", "Living transmitter", "Housefly, mosquito"], ["Prodrome", "Early nonspecific symptoms", "Second stage"]]}
+  ]
+}});
+(window.SUMMARY_TABLE_PATCHES = window.SUMMARY_TABLE_PATCHES || []).push({key:"MIC20|m8", value:{title:"M8 · Host-Parasite Interaction and Disease Transmission", tables:[
+  {title:"Precautions", head:["Type", "Disease", "Protection"], rows:[["**Contact**", "MRSA, VRE, C. difficile", "Gloves, gown"], ["**Droplet**", "Influenza, pertussis", "Surgical mask"], ["**Airborne**", "Tuberculosis, measles, varicella", "N95"]]},
+  {title:"Acquired immunity", head:["Type", "Example"], rows:[["**Natural active**", "Chickenpox infection"], ["**Artificial active**", "Hepatitis B vaccine"], ["**Natural passive**", "IgG through the placenta"], ["**Artificial passive**", "Tetanus immune globulin"]]},
+  {title:"Enzymes", head:["Enzyme", "Action"], rows:[["**Hyaluronidase**", "Breaks connective tissue"], ["**Coagulase**", "Makes a fibrin clot"], ["**Streptokinase**", "Dissolves a clot"], ["**Collagenase**", "Destroys collagen"], ["**DNase**", "Liquefies pus"]]}
+]}});
+if (window.__dcApplyPatches) window.__dcApplyPatches();

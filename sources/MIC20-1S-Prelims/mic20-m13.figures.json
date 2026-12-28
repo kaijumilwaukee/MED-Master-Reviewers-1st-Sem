@@ -1,0 +1,97 @@
+{
+ "source_pdf": "[13] MIC20 - Hypersensitivity, Tolerance, GVH Reaction, and Autoimmunity.docx.pdf",
+ "slots": {
+  "m13-f1": {
+   "mode": "render",
+   "xref": 16,
+   "page": 2,
+   "rect": [
+    111.4,
+    247.5,
+    212.6,
+    369.0
+   ],
+   "zoom": 5
+  },
+  "m13-f2": {
+   "mode": "render",
+   "page": 2,
+   "rect": [
+    75.0,
+    500.0,
+    268.0,
+    696.0
+   ],
+   "zoom": 5
+  },
+  "m13-f3": {
+   "mode": "embedded",
+   "xref": 18,
+   "page": 2,
+   "rect": [
+    406.1,
+    114.1,
+    493.9,
+    252.0
+   ]
+  },
+  "m13-f4": {
+   "mode": "embedded",
+   "xref": 19,
+   "page": 2,
+   "rect": [
+    399.8,
+    389.9,
+    500.2,
+    575.9
+   ]
+  },
+  "m13-n1": {
+   "mode": "render",
+   "xref": 23,
+   "page": 3,
+   "rect": [
+    80.2,
+    261.6,
+    199.5,
+    335.8
+   ],
+   "zoom": 5
+  },
+  "m13-n2": {
+   "mode": "embedded",
+   "xref": 24,
+   "page": 3,
+   "rect": [
+    79.5,
+    350.4,
+    198.8,
+    414.9
+   ]
+  },
+  "m13-n3": {
+   "mode": "render",
+   "xref": 22,
+   "page": 3,
+   "rect": [
+    83.2,
+    429.6,
+    202.5,
+    509.1
+   ],
+   "zoom": 5
+  },
+  "m13-n4": {
+   "mode": "render",
+   "xref": 26,
+   "page": 3,
+   "rect": [
+    78.8,
+    530.1,
+    201.0,
+    626.1
+   ],
+   "zoom": 5
+  }
+ }
+}

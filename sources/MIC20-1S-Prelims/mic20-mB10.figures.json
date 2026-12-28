@@ -1,0 +1,121 @@
+{
+ "source_pdf": "[B10] MIC20 - Bacillus cereus and Bacillus anthracis.docx.pdf",
+ "slots": {
+  "mB10-f1": {
+   "mode": "render",
+   "xref": 14,
+   "page": 1,
+   "rect": [
+    41.2,
+    605.7,
+    282.8,
+    668.0
+   ],
+   "zoom": 5
+  },
+  "mB10-f2": {
+   "mode": "embedded",
+   "xref": 16,
+   "page": 1,
+   "rect": [
+    367.1,
+    442.4,
+    532.9,
+    552.6
+   ]
+  },
+  "mB10-f3": {
+   "mode": "embedded",
+   "xref": 20,
+   "page": 2,
+   "rect": [
+    56.2,
+    55.5,
+    267.8,
+    195.8
+   ]
+  },
+  "mB10-f4": {
+   "mode": "embedded",
+   "xref": 21,
+   "page": 2,
+   "rect": [
+    76.1,
+    385.4,
+    247.9,
+    520.4
+   ]
+  },
+  "mB10-f5": {
+   "mode": "embedded",
+   "xref": 22,
+   "page": 2,
+   "rect": [
+    90.8,
+    544.5,
+    233.2,
+    652.5
+   ]
+  },
+  "mB10-f6": {
+   "mode": "render",
+   "xref": 23,
+   "page": 2,
+   "rect": [
+    352.9,
+    76.2,
+    547.1,
+    188.7
+   ],
+   "zoom": 5
+  },
+  "mB10-f7": {
+   "mode": "render",
+   "xref": 24,
+   "page": 2,
+   "rect": [
+    470.2,
+    379.0,
+    576.0,
+    538.7
+   ],
+   "zoom": 5
+  },
+  "mB10-f8": {
+   "mode": "render",
+   "xref": 25,
+   "page": 2,
+   "rect": [
+    486.8,
+    572.9,
+    567.8,
+    653.9
+   ],
+   "zoom": 5
+  },
+  "mB10-f9": {
+   "mode": "render",
+   "xref": 28,
+   "page": 3,
+   "rect": [
+    62.2,
+    272.8,
+    261.8,
+    431.8
+   ],
+   "zoom": 5
+  },
+  "mB10-f10": {
+   "mode": "render",
+   "xref": 29,
+   "page": 3,
+   "rect": [
+    157.5,
+    487.9,
+    288.0,
+    580.1
+   ],
+   "zoom": 5
+  }
+ }
+}

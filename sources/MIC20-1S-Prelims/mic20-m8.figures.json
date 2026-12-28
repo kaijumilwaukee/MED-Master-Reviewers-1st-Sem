@@ -1,0 +1,64 @@
+{
+ "source_pdf": "[8] MIC20 - Host-Parasite Interaction and Principles of Disease Transmission.pdf",
+ "slots": {
+  "m8-f1": {
+   "mode": "render",
+   "xref": 14,
+   "page": 1,
+   "rect": [
+    325.5,
+    163.0,
+    577.5,
+    295.0
+   ],
+   "zoom": 5
+  },
+  "m8-f2": {
+   "mode": "render",
+   "xref": 18,
+   "page": 2,
+   "rect": [
+    376.9,
+    148.6,
+    523.1,
+    246.1
+   ],
+   "zoom": 5
+  },
+  "m8-f3": {
+   "mode": "embedded",
+   "xref": 21,
+   "page": 3,
+   "rect": [
+    328.5,
+    278.6,
+    571.5,
+    423.3
+   ]
+  },
+  "m8-f4": {
+   "mode": "render",
+   "xref": 24,
+   "page": 4,
+   "rect": [
+    67.5,
+    65.8,
+    256.5,
+    227.8
+   ],
+   "zoom": 5
+  },
+  "m8-f5": {
+   "mode": "render",
+   "xref": 27,
+   "page": 5,
+   "rect": [
+    379.5,
+    314.2,
+    520.5,
+    512.2
+   ],
+   "zoom": 5
+  }
+ }
+}

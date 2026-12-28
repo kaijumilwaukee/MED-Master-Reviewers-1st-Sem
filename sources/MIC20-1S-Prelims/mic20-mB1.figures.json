@@ -1,0 +1,52 @@
+{
+ "source_pdf": "[B1] MIC20 - Corynebacteria.docx.pdf",
+ "slots": {
+  "mB1-n1": {
+   "mode": "embedded",
+   "xref": 16,
+   "page": 1,
+   "rect": [
+    324.0,
+    133.1,
+    576.0,
+    352.1
+   ]
+  },
+  "mB1-f1": {
+   "mode": "render",
+   "xref": 22,
+   "page": 3,
+   "rect": [
+    108.0,
+    55.5,
+    216.0,
+    180.0
+   ],
+   "zoom": 5
+  },
+  "mB1-f2": {
+   "mode": "render",
+   "xref": 23,
+   "page": 3,
+   "rect": [
+    96.0,
+    214.5,
+    228.0,
+    377.2
+   ],
+   "zoom": 5
+  },
+  "mB1-f3": {
+   "mode": "render",
+   "xref": 24,
+   "page": 3,
+   "rect": [
+    343.5,
+    55.5,
+    516.8,
+    179.2
+   ],
+   "zoom": 5
+  }
+ }
+}

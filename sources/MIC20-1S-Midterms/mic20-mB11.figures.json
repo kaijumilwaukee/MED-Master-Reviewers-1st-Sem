@@ -1,0 +1,144 @@
+{
+ "source_pdf": "[B11] MIC20 - Gram-Negative Anaerobic Bacteria.docx.pdf",
+ "slots": {
+  "mB11-f1": {
+   "mode": "render",
+   "xref": 16,
+   "page": 1,
+   "rect": [
+    347.6,
+    528.8,
+    552.4,
+    630.8
+   ],
+   "zoom": 5
+  },
+  "mB11-f2": {
+   "mode": "embedded",
+   "xref": 19,
+   "page": 2,
+   "rect": [
+    64.1,
+    96.9,
+    259.9,
+    206.4
+   ]
+  },
+  "mB11-f3": {
+   "mode": "render",
+   "xref": 20,
+   "page": 2,
+   "rect": [
+    84.0,
+    375.4,
+    240.0,
+    479.6
+   ],
+   "zoom": 5
+  },
+  "mB11-f4": {
+   "mode": "embedded",
+   "xref": 21,
+   "page": 2,
+   "rect": [
+    83.2,
+    576.2,
+    240.8,
+    691.8
+   ]
+  },
+  "mB11-f5": {
+   "mode": "embedded",
+   "xref": 22,
+   "page": 2,
+   "rect": [
+    375.0,
+    110.4,
+    525.8,
+    215.4
+   ]
+  },
+  "mB11-f6": {
+   "mode": "render",
+   "xref": 24,
+   "page": 2,
+   "rect": [
+    324.0,
+    399.4,
+    462.8,
+    499.9
+   ],
+   "zoom": 5
+  },
+  "mB11-f7": {
+   "mode": "render",
+   "page": 3,
+   "rect": [
+    380.0,
+    265.0,
+    513.0,
+    340.0
+   ],
+   "zoom": 5
+  },
+  "mB11-f8": {
+   "mode": "render",
+   "xref": 27,
+   "page": 3,
+   "rect": [
+    399.8,
+    438.1,
+    500.2,
+    531.8
+   ],
+   "zoom": 5
+  },
+  "mB11-f9": {
+   "mode": "render",
+   "xref": 28,
+   "page": 3,
+   "rect": [
+    369.4,
+    547.2,
+    530.6,
+    655.9
+   ],
+   "zoom": 5
+  },
+  "mB11-f11": {
+   "mode": "embedded",
+   "xref": 34,
+   "page": 4,
+   "rect": [
+    96.8,
+    433.2,
+    228.0,
+    523.2
+   ]
+  },
+  "mB11-f11b": {
+   "mode": "render",
+   "xref": 35,
+   "page": 4,
+   "rect": [
+    405.0,
+    89.5,
+    495.0,
+    179.5
+   ],
+   "zoom": 5
+  },
+  "mB11-f12": {
+   "mode": "render",
+   "xref": 36,
+   "page": 4,
+   "rect": [
+    390.0,
+    267.0,
+    496.5,
+    360.7
+   ],
+   "zoom": 5
+  }
+ }
+}

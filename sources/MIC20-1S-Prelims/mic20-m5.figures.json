@@ -1,0 +1,97 @@
+{
+ "source_pdf": "[5] MIC20 - Introduction to Bacteriology.pdf",
+ "slots": {
+  "m5-f1": {
+   "mode": "render",
+   "xref": 15,
+   "page": 1,
+   "rect": [
+    37.5,
+    554.0,
+    288.0,
+    740.7
+   ],
+   "zoom": 5
+  },
+  "m5-f2": {
+   "mode": "embedded",
+   "xref": 20,
+   "page": 2,
+   "rect": [
+    324.0,
+    81.6,
+    576.0,
+    198.6
+   ]
+  },
+  "m5-f4": {
+   "mode": "embedded",
+   "xref": 25,
+   "page": 3,
+   "rect": [
+    56.2,
+    223.8,
+    257.2,
+    312.3
+   ]
+  },
+  "m5-f5": {
+   "mode": "embedded",
+   "xref": 27,
+   "page": 3,
+   "rect": [
+    37.5,
+    472.2,
+    289.5,
+    562.9
+   ]
+  },
+  "m5-f6": {
+   "mode": "render",
+   "xref": 32,
+   "page": 4,
+   "rect": [
+    71.6,
+    55.5,
+    252.4,
+    268.5
+   ],
+   "zoom": 5
+  },
+  "m5-f7": {
+   "mode": "render",
+   "xref": 33,
+   "page": 4,
+   "rect": [
+    51.0,
+    478.9,
+    273.0,
+    598.9
+   ],
+   "zoom": 5
+  },
+  "m5-f8": {
+   "mode": "render",
+   "xref": 31,
+   "page": 4,
+   "rect": [
+    374.2,
+    317.4,
+    544.5,
+    422.4
+   ],
+   "zoom": 5
+  },
+  "m5-f9": {
+   "mode": "embedded",
+   "xref": 36,
+   "page": 5,
+   "rect": [
+    37.5,
+    535.3,
+    308.2,
+    647.1
+   ]
+  }
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "source_pdf": "[4] MIC20 - Introduction to Virology and Diagnostic Virology.docx.pdf",
+ "slots": {
+  "m4-f1": {
+   "mode": "render",
+   "page": 1,
+   "rect": [
+    372.0,
+    216.0,
+    548.0,
+    346.0
+   ],
+   "zoom": 5
+  },
+  "m4-f3": {
+   "mode": "render",
+   "page": 2,
+   "rect": [
+    60.0,
+    476.0,
+    262.0,
+    640.0
+   ],
+   "zoom": 5
+  },
+  "m4-f4": {
+   "mode": "embedded",
+   "xref": 21,
+   "page": 2,
+   "rect": [
+    343.9,
+    558.8,
+    556.1,
+    629.3
+   ]
+  },
+  "m4-f5": {
+   "mode": "render",
+   "xref": 24,
+   "page": 3,
+   "rect": [
+    47.2,
+    65.8,
+    276.8,
+    185.1
+   ],
+   "zoom": 5
+  },
+  "m4-f6": {
+   "mode": "render",
+   "xref": 25,
+   "page": 3,
+   "rect": [
+    42.0,
+    416.2,
+    282.0,
+    522.7
+   ],
+   "zoom": 5
+  },
+  "m4-f7": {
+   "mode": "embedded",
+   "xref": 26,
+   "page": 3,
+   "rect": [
+    331.5,
+    479.6,
+    568.5,
+    611.3
+   ]
+  }
+ }
+}
