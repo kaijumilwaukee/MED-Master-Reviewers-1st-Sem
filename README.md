@@ -6,9 +6,9 @@
 | PHARM20 | [Prelims](PHARM20-1S-Prelims.html) |  |  |
 | MED20 |  |  |  |
 | SURG20 |  |  |  |
-| MIC20 |  |  |  |
 | PED20 |  |  |  |
-| PFCM21 |  |  |  |
+| MIC20 |  |  |  |
 | PPR21 |  |  |  |
+| PFCM21 |  |  |  |
 
 All subjects: https://kaijumilwaukee.github.io/MED-Master-Reviewers-1st-Sem/
