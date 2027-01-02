@@ -1,0 +1,84 @@
+{
+ "source_pdf": "[12] PFCM21 - Causal Interference and Validation of Diagnostic Test.pdf",
+ "slots": {
+  "m12-f1": {
+   "mode": "render",
+   "xref": 17,
+   "page": 2,
+   "rect": [
+    95.2,
+    169.3,
+    246.8,
+    251.1
+   ],
+   "zoom": 5
+  },
+  "m12-f2": {
+   "mode": "render",
+   "page": 2,
+   "rect": [
+    89.0,
+    446.0,
+    234.0,
+    524.0
+   ],
+   "zoom": 5
+  },
+  "m12-f3": {
+   "mode": "render",
+   "xref": 20,
+   "page": 2,
+   "rect": [
+    393.8,
+    65.8,
+    524.2,
+    179.8
+   ],
+   "zoom": 5
+  },
+  "m12-f5": {
+   "mode": "embedded",
+   "xref": 24,
+   "page": 3,
+   "rect": [
+    37.5,
+    490.2,
+    289.5,
+    619.2
+   ]
+  },
+  "m12-f7": {
+   "mode": "embedded",
+   "xref": 28,
+   "page": 4,
+   "rect": [
+    325.5,
+    352.8,
+    577.5,
+    499.0
+   ]
+  },
+  "m12-f8": {
+   "mode": "render",
+   "page": 5,
+   "rect": [
+    37.0,
+    391.0,
+    268.0,
+    577.0
+   ],
+   "zoom": 5
+  },
+  "m12-f9": {
+   "mode": "render",
+   "page": 5,
+   "rect": [
+    345.0,
+    55.0,
+    555.0,
+    225.0
+   ],
+   "zoom": 5
+  }
+ }
+}

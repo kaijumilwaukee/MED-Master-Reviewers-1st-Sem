@@ -1,0 +1,52 @@
+{
+ "source_pdf": "[6] PFCM21 - Descriptive Studies.docx.pdf",
+ "slots": {
+  "m6-f2": {
+   "mode": "embedded",
+   "xref": 20,
+   "page": 2,
+   "rect": [
+    37.5,
+    86.5,
+    289.5,
+    209.5
+   ]
+  },
+  "m6-f3": {
+   "mode": "render",
+   "xref": 18,
+   "page": 2,
+   "rect": [
+    30.0,
+    360.2,
+    294.0,
+    570.2
+   ],
+   "zoom": 5
+  },
+  "m6-f6": {
+   "mode": "render",
+   "xref": 28,
+   "page": 4,
+   "rect": [
+    339.0,
+    561.8,
+    561.0,
+    698.3
+   ],
+   "zoom": 5
+  },
+  "m6-f8": {
+   "mode": "render",
+   "xref": 39,
+   "page": 6,
+   "rect": [
+    37.5,
+    451.3,
+    289.5,
+    570.5
+   ],
+   "zoom": 5
+  }
+ }
+}
