@@ -1,0 +1,130 @@
+{
+ "source_pdf": "[5] MED20 - Chest Discomfort and Abdominal Pain.docx.pdf",
+ "slots": {
+  "m5-f2": {
+   "mode": "embedded",
+   "xref": 22,
+   "page": 3,
+   "rect": [
+    38.2,
+    397.8,
+    290.2,
+    535.8
+   ]
+  },
+  "m5-f3": {
+   "mode": "render",
+   "page": 3,
+   "rect": [
+    324.0,
+    54.0,
+    580.0,
+    262.0
+   ],
+   "zoom": 5
+  },
+  "m5-f12": {
+   "mode": "render",
+   "xref": 27,
+   "page": 4,
+   "rect": [
+    42.8,
+    605.6,
+    284.2,
+    737.6
+   ],
+   "zoom": 5
+  },
+  "m5-f13": {
+   "mode": "render",
+   "xref": 28,
+   "page": 4,
+   "rect": [
+    330.8,
+    207.1,
+    572.2,
+    321.1
+   ],
+   "zoom": 5
+  },
+  "m5-f14": {
+   "mode": "render",
+   "xref": 31,
+   "page": 5,
+   "rect": [
+    42.8,
+    62.2,
+    284.2,
+    200.2
+   ],
+   "zoom": 5
+  },
+  "m5-f15": {
+   "mode": "embedded",
+   "xref": 36,
+   "page": 6,
+   "rect": [
+    357.8,
+    155.4,
+    542.2,
+    369.9
+   ]
+  },
+  "m5-f16": {
+   "mode": "embedded",
+   "xref": 37,
+   "page": 6,
+   "rect": [
+    359.6,
+    511.0,
+    540.4,
+    690.2
+   ]
+  },
+  "m5-f17": {
+   "mode": "embedded",
+   "xref": 40,
+   "page": 7,
+   "rect": [
+    58.1,
+    262.0,
+    265.9,
+    467.5
+   ]
+  },
+  "m5-f8": {
+   "mode": "render",
+   "page": 11,
+   "rect": [
+    36.0,
+    60.0,
+    284.0,
+    196.0
+   ],
+   "zoom": 5
+  },
+  "m5-f9": {
+   "mode": "embedded",
+   "xref": 53,
+   "page": 11,
+   "rect": [
+    64.1,
+    228.1,
+    259.9,
+    367.6
+   ]
+  },
+  "m5-f10": {
+   "mode": "render",
+   "xref": 54,
+   "page": 11,
+   "rect": [
+    38.2,
+    455.3,
+    290.2,
+    570.1
+   ],
+   "zoom": 5
+  }
+ }
+}

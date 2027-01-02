@@ -1,0 +1,87 @@
+{
+ "source_pdf": "[21] MED20- Dizziness and Vertigo.docx.pdf",
+ "slots": {
+  "m21-f1": {
+   "mode": "render",
+   "xref": 17,
+   "page": 2,
+   "rect": [
+    37.5,
+    55.5,
+    287.2,
+    182.2
+   ],
+   "zoom": 5
+  },
+  "m21-f2": {
+   "mode": "render",
+   "page": 2,
+   "rect": [
+    379.0,
+    562.0,
+    549.0,
+    649.0
+   ],
+   "zoom": 5
+  },
+  "m21-f3": {
+   "mode": "render",
+   "xref": 21,
+   "page": 3,
+   "rect": [
+    91.5,
+    76.2,
+    259.5,
+    191.7
+   ],
+   "zoom": 5
+  },
+  "m21-f4": {
+   "mode": "render",
+   "xref": 22,
+   "page": 3,
+   "rect": [
+    37.5,
+    340.0,
+    283.5,
+    625.0
+   ],
+   "zoom": 5
+  },
+  "m21-f5": {
+   "mode": "render",
+   "xref": 23,
+   "page": 3,
+   "rect": [
+    401.6,
+    323.4,
+    498.4,
+    432.2
+   ],
+   "zoom": 5
+  },
+  "m21-f6": {
+   "mode": "render",
+   "page": 4,
+   "rect": [
+    89.0,
+    60.0,
+    257.0,
+    228.0
+   ],
+   "zoom": 5
+  },
+  "m21-f7": {
+   "mode": "render",
+   "xref": 28,
+   "page": 4,
+   "rect": [
+    61.5,
+    397.7,
+    262.5,
+    607.7
+   ],
+   "zoom": 5
+  }
+ }
+}
