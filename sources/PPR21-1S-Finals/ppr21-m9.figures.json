@@ -1,0 +1,50 @@
+{
+ "source_pdf": "[9] PPR21 - Human Organ Transplantation and Donation.pdf",
+ "slots": {
+  "m9-f2": {
+   "mode": "embedded",
+   "xref": 30,
+   "page": 8,
+   "rect": [
+    35.2,
+    65.8,
+    287.2,
+    177.6
+   ]
+  },
+  "m9-f3a": {
+   "mode": "embedded",
+   "xref": 31,
+   "page": 8,
+   "rect": [
+    16.7,
+    381.3,
+    183.9,
+    509.6
+   ]
+  },
+  "m9-f3b": {
+   "mode": "embedded",
+   "xref": 33,
+   "page": 8,
+   "rect": [
+    140.0,
+    384.4,
+    304.3,
+    517.6
+   ]
+  },
+  "m9-f5": {
+   "mode": "render",
+   "xref": 38,
+   "page": 9,
+   "rect": [
+    389.2,
+    583.3,
+    510.8,
+    746.8
+   ],
+   "zoom": 5
+  }
+ }
+}

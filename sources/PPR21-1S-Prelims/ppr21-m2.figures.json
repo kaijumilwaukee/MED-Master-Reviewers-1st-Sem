@@ -1,0 +1,27 @@
+{
+ "source_pdf": "[2] PPR21 - Principles of Bioethics.pdf",
+ "slots": {
+  "m2-f1": {
+   "mode": "render",
+   "page": 3,
+   "rect": [
+    36.0,
+    54.0,
+    277.0,
+    206.0
+   ],
+   "zoom": 5
+  },
+  "m2-f2": {
+   "mode": "embedded",
+   "xref": 25,
+   "page": 5,
+   "rect": [
+    327.8,
+    293.5,
+    572.2,
+    451.8
+   ]
+  }
+ }
+}
